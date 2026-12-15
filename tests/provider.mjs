@@ -1,0 +1,80 @@
+import assert from "node:assert/strict";
+import {randomUUID} from "node:crypto";
+import {mkdirSync} from "node:fs";
+import {chromium} from "playwright-core";
+import {pool,requireDemo} from "../lib/db.mjs";
+import {account,issueCode,redeem} from "../lib/work.mjs";
+import {addItem,review,checkout} from "../lib/checkout.mjs";
+import {simulatePayout,balances} from "../lib/purchase-finance.mjs";
+import {openPeriod,stepPeriod} from "../lib/periods.mjs";
+import {enroll,providerDesk,signReport,receiveReport} from "../lib/provider.mjs";
+requireDemo();
+if(process.env.DISPOSABLE_CHECKOUT_DB!=="yes")throw Error("Disposable schema required");
+const dir=process.env.SCREENSHOT_DIR||".local/provider",url=process.env.TEST_URL;
+mkdirSync(dir,{recursive:true});
+const browser=await chromium.launch({executablePath:process.env.CHROMIUM_PATH||"/usr/bin/chromium"});
+async function staff(login,width){
+ const token=await redeem(await issueCode(login));assert.equal(account(token),login);
+ const ctx=await browser.newContext({viewport:{width,height:900}});
+ await ctx.addCookies([{name:"folio_staff",value:token,url:url+"/work"}]);
+ const page=await ctx.newPage();await page.goto(url+"/work/finance/provider");
+ return {token,page};
+}
+try{
+ const seller=await staff("paper-team",390),reviewer=await staff("settlement-review",1440),op=await staff("settlement-desk",1440);
+ const other=await redeem(await issueCode("bind-team"));
+ const owner=randomUUID();await addItem(owner,"pm");const cart=await review(owner);await checkout(owner,cart.id,cart.quote);
+ await pool.query("UPDATE seller_order SET stage='Delivered' WHERE purchase_id=$1",[cart.id]);
+ const original=await balances(cart.id);
+ await assert.rejects(simulatePayout(cart.id,"paper"),/needs simulated payout approval/);
+ assert.deepEqual(await balances(cart.id),original);
+ await seller.page.getByRole("button",{name:"Request review"}).press("Enter");
+ await seller.page.getByText("Awaiting independent review.",{exact:false}).waitFor();
+ assert.equal(await seller.page.getByText("Bindery House").count(),0);
+ assert.ok(await seller.page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+ await seller.page.screenshot({path:dir+"/seller-review-390.png",fullPage:true});
+ await assert.rejects(enroll(seller.token,"paper",1,"approve"),/Role/);
+ await assert.rejects(enroll(other,"paper",1,"apply"),/Role/);
+ await assert.rejects(enroll(op.token,"paper",1,"approve"),/Role/);
+ await reviewer.page.reload();await reviewer.page.getByRole("button",{name:"Approve payouts"}).click();
+ await reviewer.page.getByRole("button",{name:"Suspend payouts"}).waitFor();
+ const id=await openPeriod(op.token,"paper",(await pool.query("SELECT clock_timestamp()::text t")).rows[0].t);
+ await stepPeriod(reviewer.token,id,1,"approve");
+ const p=(await pool.query("SELECT * FROM seller_period WHERE id=$1",[id])).rows[0];
+ await enroll(reviewer.token,"paper",2,"suspend");
+ await assert.rejects(stepPeriod(op.token,id,2,"close",p.reference),/needs simulated payout approval/);
+ assert.deepEqual(await balances(cart.id),original);
+ const report={event_id:randomUUID(),seller_id:"paper",batch:"period-"+id,reference:p.reference,amount:p.snapshot.net,currency:"INR",stage:"Confirmed"};
+ const submit=r=>receiveReport(r,signReport(r));
+ await assert.rejects(receiveReport({...report,amount:"1"},signReport(report)),/Unauthenticated/);
+ // A signed report arriving before the internal posting stays unmatched.
+ await submit(report);
+ assert.equal((await providerDesk(op.token)).exceptions.length,1);
+ assert.deepEqual(await balances(cart.id),original);
+ await enroll(seller.token,"paper",3,"apply");await enroll(reviewer.token,"paper",4,"approve");
+ await stepPeriod(op.token,id,2,"close",p.reference);
+ const desk=()=>providerDesk(op.token),status=async()=>(await desk()).transfers.find(t=>t.batch===report.batch).result;
+ assert.equal(await status(),"Confirmed");
+ const posted=await balances(cart.id);
+ await Promise.all([submit(report),submit(report)]).then(values=>assert.deepEqual(values,["Replay","Replay"]));
+ await assert.rejects(submit({...report,amount:"1"}),/Conflicting event ID/);
+ await submit({...report,event_id:randomUUID(),stage:"Submitted"});assert.equal(await status(),"Confirmed");
+ await submit({...report,event_id:randomUUID()});assert.equal(await status(),"Duplicate confirmation");
+ for(const change of [{seller_id:"bind"},{amount:"1"},{currency:"USD"}]){
+  await submit({...report,event_id:randomUUID(),...change});assert.equal(await status(),"Mismatch");
+ }
+ await submit({...report,event_id:randomUUID(),reference:randomUUID()});
+ await submit({...report,event_id:randomUUID(),batch:"period-999999"});
+ assert.equal((await desk()).exceptions.length,2);
+ await addItem(owner,"pm");const later=await review(owner);await checkout(owner,later.id,later.quote);
+ await simulatePayout(later.id,"paper");
+ assert.ok((await desk()).transfers.some(t=>t.batch==="order-"+later.id && t.result==="Missing report"));
+ assert.deepEqual(await balances(cart.id),posted);
+ assert.equal((await providerDesk(other)).transfers.length,0);
+ await op.page.reload();await op.page.locator("summary").filter({hasText:"Reported events"}).click();
+ await op.page.getByRole("heading",{name:"Transfer reconciliation"}).scrollIntoViewIfNeeded();
+ await op.page.getByText("Check currency",{exact:false}).waitFor();
+ await op.page.screenshot({path:dir+"/provider-reconciliation-1440.png",fullPage:true});
+ assert.ok(await op.page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+ console.log("Eligibility, suspension rollback, seller/reviewer isolation, exact signed projection, missing/mismatched/duplicate/early reports and immutable financial history passed.");
+}finally{await browser.close();await pool.end();}

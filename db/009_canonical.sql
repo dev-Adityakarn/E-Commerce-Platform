@@ -1,0 +1,4 @@
+CREATE TABLE product_identity(product_id text PRIMARY KEY REFERENCES market_definition(product_id),maker text NOT NULL,model text NOT NULL,pack_units integer NOT NULL CHECK(pack_units BETWEEN 1 AND 9999));
+CREATE TABLE duplicate_review(id uuid PRIMARY KEY DEFAULT gen_random_uuid(),source text NOT NULL REFERENCES product,target text NOT NULL REFERENCES product,reason text NOT NULL,proposer text NOT NULL REFERENCES staff_account,reviewer text REFERENCES staff_account,state text NOT NULL DEFAULT 'Pending' CHECK(state IN ('Pending','Approved','Declined')),CHECK(source<>target));
+CREATE UNIQUE INDEX one_open_duplicate ON duplicate_review(source) WHERE state='Pending';
+CREATE TABLE product_redirect(source text PRIMARY KEY REFERENCES product,target text NOT NULL REFERENCES product,review_id uuid NOT NULL UNIQUE REFERENCES duplicate_review,CHECK(source<>target));

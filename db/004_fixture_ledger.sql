@@ -1,0 +1,9 @@
+-- Isolated test settlement. Positive cash is a debit; revenue and payables are credits.
+CREATE TABLE fixture_sale(id uuid PRIMARY KEY DEFAULT gen_random_uuid());
+CREATE TABLE fixture_item(sale_id uuid REFERENCES fixture_sale, seller_id text REFERENCES seller, units integer NOT NULL CHECK(units>0), price_paise integer NOT NULL CHECK(price_paise>0), rate_bp integer NOT NULL CHECK(rate_bp IN (0,500)), PRIMARY KEY(sale_id,seller_id));
+CREATE TABLE fixture_event(sale_id uuid REFERENCES fixture_sale, event_key text NOT NULL, version integer NOT NULL CHECK(version>0), kind text NOT NULL CHECK(kind IN ('payment','refund')), seller_id text REFERENCES seller, units integer, PRIMARY KEY(sale_id,event_key), UNIQUE(sale_id,version), CHECK((kind='payment' AND seller_id IS NULL AND units IS NULL) OR (kind='refund' AND seller_id IS NOT NULL AND units IS NOT NULL AND units>0)));
+CREATE TABLE fixture_journal(sale_id uuid NOT NULL,event_key text NOT NULL,seller_id text NOT NULL, cash integer NOT NULL, own_revenue integer NOT NULL, commission integer NOT NULL,payable integer NOT NULL,PRIMARY KEY(sale_id,event_key,seller_id),FOREIGN KEY(sale_id,event_key) REFERENCES fixture_event,FOREIGN KEY(sale_id,seller_id) REFERENCES fixture_item,CHECK(cash::bigint+own_revenue+commission+payable=0));
+CREATE FUNCTION reject_fixture_rewrite() RETURNS trigger LANGUAGE plpgsql AS $$ BEGIN RAISE EXCEPTION 'Fixture history is append-only'; END $$;
+CREATE TRIGGER journal_immutable BEFORE UPDATE OR DELETE OR TRUNCATE ON fixture_journal FOR EACH STATEMENT EXECUTE FUNCTION reject_fixture_rewrite();
+CREATE TRIGGER event_immutable BEFORE UPDATE OR DELETE OR TRUNCATE ON fixture_event FOR EACH STATEMENT EXECUTE FUNCTION reject_fixture_rewrite();
+CREATE TRIGGER item_immutable BEFORE UPDATE OR DELETE OR TRUNCATE ON fixture_item FOR EACH STATEMENT EXECUTE FUNCTION reject_fixture_rewrite();

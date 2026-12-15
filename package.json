@@ -1,0 +1,53 @@
+{
+  "name": "folio-marketplace",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build --webpack",
+    "start": "next start",
+    "lint": "eslint app lib scripts tests",
+    "typecheck": "tsc --noEmit",
+    "db:local": "node scripts/local-db.mjs",
+    "db:setup": "node scripts/setup.mjs",
+    "demo:update": "node scripts/update.mjs",
+    "test": "node tests/verify.mjs",
+    "test:checkout": "node tests/checkout.mjs",
+    "test:work": "node tests/work.mjs",
+    "test:ledger": "node tests/ledger.mjs",
+    "staff:code": "node scripts/staff-code.mjs",
+    "test:finance": "node tests/finance.mjs",
+    "demo:payout": "node scripts/payout.mjs",
+    "test:catalog": "node tests/catalog.mjs",
+    "test:market": "node tests/market.mjs",
+    "test:live": "node tests/live-offers.mjs",
+    "test:versions": "node tests/versions.mjs",
+    "test:discovery": "node tests/discovery.mjs",
+    "test:language": "node tests/language.mjs",
+    "test:seo": "node tests/seo.mjs",
+    "benchmark": "node scripts/benchmark.mjs",
+    "eval:heldout": "node tests/discovery-heldout.mjs",
+    "test:recovery": "node tests/recovery.mjs",
+    "test:quotations": "node tests/quotations.mjs",
+    "test:invoice": "node tests/invoice-snapshot.mjs",
+    "test:quote-discount": "node tests/quote-discount.mjs"
+  },
+  "dependencies": {
+    "next": "^16.5.1",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "playwright-core": "^1.66.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "embedded-postgres": "^19.0.0-beta.20",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.1",
+    "typescript": "^5.9.3"
+  }
+}

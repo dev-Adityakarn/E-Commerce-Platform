@@ -1,0 +1,132 @@
+"use client";
+import {ShopHeader} from "../../shop-header";
+import { add } from "../../cart/actions";
+import { useState } from "react";
+import type { Listing } from "../../../lib/catalog";
+import { copy as t, money } from "../../../lib/en";
+export default function ProductView({
+  name,
+  description,
+  listings, origin, initialVariant,
+}: {
+  name: string;
+  description: string;
+  listings: Listing[]; origin:string; initialVariant?:string;
+}) {
+  const [id, select] = useState((listings.find(o=>o.variant===initialVariant)||listings[0]).id);
+  const current = listings.find((o) => o.id === id)!;
+  const variants = listings.filter(
+    (o, i) => listings.findIndex((v) => v.variant === o.variant) === i,
+  );
+  const offers = listings.filter((o) => o.variant === current.variant);
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({"@context":"https://schema.org","@type":"Product",name,description,url:origin,offers:offers.map(o=>({"@type":"Offer",price:((o.price+o.shipping)/100).toFixed(2),priceCurrency:"INR",seller:{"@type":"Organization",name:o.seller},availability:"https://schema.org/"+(o.stock?"InStock":"OutOfStock")}))}).replace(/</g,"\\u003c")}} />
+      <ShopHeader/>
+      <main>
+        <div className="crumb">
+          {t.department}　/　{t.category}
+        </div>
+        <div className="layout">
+          <div
+            className={"studio " + current.variant}
+            role="img"
+            aria-label={t.art + " · " + current.colour}
+          >
+            <div className="cover">
+              <div className="bookname">
+                Fieldwork<small>NOTEBOOK</small>
+              </div>
+              <div className="stamp">ƒ</div>
+              <div className="bookfoot">FOLIO SUPPLY　 /　 A5</div>
+            </div>
+            <div className="caption">
+              {t.edition}　 /　{current.colour.toUpperCase()}
+            </div>
+          </div>
+          <section>
+            <p className="eyebrow">{t.series}</p>
+            <h1>{name}</h1>
+            <strong className="headline-price">{money(current.price+current.shipping)} <small>delivered</small></strong>
+            <p className="spec">{t.spec}</p>
+            <p className="desc">{description}</p>
+            <fieldset>
+              <legend>{t.cover}</legend>
+              <div className="swatches">
+                {variants.map((v) => (
+                  <label key={v.id}>
+                    <input
+                      type="radio"
+                      name="colour"
+                      checked={v.variant === current.variant}
+                      onChange={() => {
+                        select(v.id);
+                        const url=new URL(window.location.href);
+                        url.searchParams.set("variant",v.variant);
+                        window.history.replaceState(null,"",url);
+                      }}
+                    />
+                    <span>
+                      <i className={v.variant} />
+                      {v.colour}
+                    </span>
+                  </label>
+                ))}
+              </div>
+            </fieldset>
+            <fieldset className="comparison">
+              <legend>{t.compare}</legend>
+              <p>{t.intro}</p>
+              {offers.map((o) => (
+                <label className="row" key={o.id}>
+                  <input
+                    type="radio"
+                    name="seller"
+                    checked={id === o.id}
+                    onChange={() => select(o.id)}
+                  />
+                  <span className="seller">
+                    <strong>{o.seller}</strong>
+                    <small>
+                      {t[o.kind]} · {t[o.condition]}
+                    </small>
+                  </span>
+                  <span className="amount">
+                    <b>{money(o.price + o.shipping)}</b>
+                    <small>{o.stock ? t.eta(o.low, o.high) : t.sold}</small>
+                  </span>
+                </label>
+              ))}
+            </fieldset>
+            <section className="receipt" aria-live="polite" aria-atomic="true">
+              <p className="eyebrow">{t.summary}</p>
+              <div>
+                <b>{current.seller}</b>
+                <strong>{money(current.price + current.shipping)}</strong>
+              </div>
+              <small>
+                {t.item} {money(current.price)} +{" "}
+                {current.shipping
+                  ? t.shipping + " " + money(current.shipping)
+                  : t.free}
+              </small>
+              <hr />
+              <div>
+                <span>{current.stock ? t.units(current.stock) : t.sold}</span>
+                <span>
+                  {current.stock ? t.eta(current.low, current.high) : t.noEta}
+                </span>
+              </div>
+            </section>
+            <form action={add}>
+              <input type="hidden" name="offer" value={id} />
+              <button className="buy" disabled={!current.stock}>
+                Add to cart
+              </button>
+            </form>
+          </section>
+        </div>
+      </main>
+    </>
+  );
+}

@@ -1,0 +1,60 @@
+import assert from "node:assert/strict";
+import {execFileSync} from "node:child_process";
+import {mkdirSync,readFileSync} from "node:fs";
+import {chromium} from "playwright-core";
+import {pool,requireDemo} from "../lib/db.mjs";
+requireDemo();
+if(process.env.DISPOSABLE_CHECKOUT_DB!=="yes") throw Error("Disposable test database required");
+const url=process.env.TEST_URL, dir=process.env.SCREENSHOT_DIR||".local/documents";
+mkdirSync(dir,{recursive:true});
+const browser=await chromium.launch({executablePath:process.env.CHROMIUM_PATH||"/usr/bin/chromium"});
+try {
+ const page=await browser.newPage({viewport:{width:390,height:844}});
+ await page.goto(url+"/products/field-notes");
+ await page.getByRole("button",{name:"Add to cart"}).click();
+ await page.getByRole("link",{name:"Review a fixed-price quotation"}).click();
+ await page.getByRole("button",{name:"Get quotation"}).click();
+ await page.getByRole("heading",{name:"Revision 1"}).waitFor();
+ const basket=page.url().split("/").at(-1);
+ const link=page.getByRole("link",{name:"Download sample quotation PDF"});
+ async function download(link,name){
+   const ready=page.waitForEvent("download");
+   await link.press("Enter");
+   const file=await ready; await file.saveAs(dir+"/"+name+".pdf");
+   return readFileSync(dir+"/"+name+".pdf");
+ }
+ const first=await download(link,"first");
+ await page.getByRole("button",{name:"Request new revision"}).click();
+ await page.locator("summary").filter({hasText:"Superseded"}).click();
+ assert.deepEqual(await download(page.getByRole("link",{name:"Download revision 1 PDF"}),"historical"),first);
+ await page.getByRole("button",{name:"Accept quote and place test order"}).click();
+ await page.waitForURL("**/orders/"+basket);
+ await page.locator("summary").filter({hasText:"Sample invoice"}).first().click();
+ const invoice=page.getByRole("link",{name:"Download sample invoice PDF"}).first();
+ const path=await invoice.getAttribute("href");
+ const outsider=await browser.newPage();
+ assert.equal((await outsider.request.get(url+path)).status(),404);
+ await pool.query("UPDATE seller_order SET seller_name='Rebranded' WHERE purchase_id=$1",[basket]);
+ await pool.query("SELECT issue_demo_invoices($1)",[basket]);
+ const bytes=await download(invoice,"invoice");
+ assert.deepEqual(await download(invoice,"invoice-retry"),bytes);
+ assert.ok(!execFileSync("pdftotext",[dir+"/invoice.pdf","-"],{encoding:"utf8"}).includes("Rebranded"));
+ await invoice.scrollIntoViewIfNeeded();
+ await page.screenshot({path:dir+"/invoice-390.png"});
+ const items=Array.from({length:36},(_,i)=>({id:"SAMPLE-"+String(i+1).padStart(2,"0"),title:"SAMPLE-"+String(i+1).padStart(2,"0")+" · Field journal / यात्रा डायरी",units:2,price_paise:17550,shipping_paise:i===0?5000:0,unit_discount_paise:50,colour:"नीला",seller:"Demo Stationery",seller_id:"demo",condition:"new",eta_min:1,eta_max:2}));
+ const {rows:[fixture]}=await pool.query("INSERT INTO basket(owner_hash) SELECT owner_hash FROM basket WHERE id=$1 RETURNING id",[basket]);
+ const {rows:[q]}=await pool.query("INSERT INTO quotation(basket_id,revision,lines) VALUES($1,1,$2) RETURNING id",[fixture.id,JSON.stringify(items)]);
+ await page.goto(url+"/quotations/"+fixture.id);
+ assert.equal((await outsider.request.get(url+"/documents/quote/"+q.id)).status(),404);
+ await page.setViewportSize({width:1440,height:900});
+ await page.screenshot({path:dir+"/quote-1440.png"});
+ await download(link,"bilingual-36");
+ const extracted=execFileSync("pdftotext",["-layout",dir+"/bilingual-36.pdf","-"],{encoding:"utf8"});
+ assert.deepEqual(extracted.match(/SAMPLE-\d\d/g),items.map(i=>i.id));
+ assert.equal((extracted.match(/यात्रा डायरी/g)||[]).length,36);
+ const pages=extracted.split("\f").filter(p=>p.trim());
+ assert.ok(pages.length>=2);
+ for(const p of pages){assert.match(p,/Delivered/);assert.match(p,/12,700.00/);}
+ for(const amount of ["12,636.00","100.00","36.00","12,700.00"])assert.ok(extracted.includes(amount));
+ console.log("Verified signed downloads, history, invoice retry, rebrand, 36 ordered SKUs, totals and repeated headers across",pages.length,"pages.");
+} finally {await browser.close();await pool.end();}
