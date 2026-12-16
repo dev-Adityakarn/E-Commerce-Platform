@@ -21,11 +21,12 @@ export type Line = {
 };
 export const total = (lines: Line[]) =>
   lines.reduce((n, l) => n + l.units * (l.price_paise + l.shipping_paise), 0);
-export function Shell({ children,home=false,query="" }: { children: ReactNode; home?:boolean; query?:string }) {
+export function Shell({ children,home=false,query="",footer }: { children: ReactNode; home?:boolean; query?:string; footer?:ReactNode }) {
   return (
     <>
       <ShopHeader home={home} query={query}/>
       <main className="orderpage">{children}</main>
+      {footer}
     </>
   );
 }

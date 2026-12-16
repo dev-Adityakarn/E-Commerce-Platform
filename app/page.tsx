@@ -2,6 +2,7 @@ import { publicPage } from "../lib/seo";
 import { categories, discover } from "../lib/discovery.mjs";
 import Link from "next/link";
 import { Shell } from "./cart/order-view";
+import { StorefrontFooter } from "./storefront-footer";
 
 import { money } from "../lib/en";
 export async function generateMetadata({searchParams}:{searchParams: Promise<Record<string,unknown>>}) {
@@ -28,7 +29,7 @@ export default async function Home({
   ]);
   const {products, state} = result;
   return (
-    <Shell home query={q}>
+    <Shell home query={q} footer={<StorefrontFooter categories={shops} />}>
       <nav className="chips" aria-label="Shop categories">
         {shops.map((c) => (
           <Link key={c.id} href={"/categories/" + c.id}>
