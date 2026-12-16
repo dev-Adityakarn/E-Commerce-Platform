@@ -11,6 +11,7 @@ export default async function Work({
 }) {
   const data = await queue((await cookies()).get("folio_staff")?.value);
   if (!data) redirect("/work/sign-in");
+  if (data.actor.role==="return_support") redirect("/work/returns");
   if (["finance_operator","finance_approver"].includes(data.actor.role)) redirect("/work/finance");
   if (["employee", "moderator"].includes(data.actor.role))
     redirect("/work/catalog");
@@ -24,7 +25,10 @@ export default async function Work({
           <button className="textbutton">Sign out</button>
         </form>
       </div>
-      <h1>Fulfillment queue</h1>
+      <h1>Fulfillment queue</h1>{["seller","operator"].includes(data.actor.role)&&<p><Link href="/work/support">Seller support</Link></p>}
+      {data.actor.role==="admin" && <p><Link href="/work/operations">Seller trading status</Link></p>}
+      {["operator","seller"].includes(data.actor.role) && <p><Link href="/work/returns">Warehouse returns</Link></p>}
+      {["operator","seller"].includes(data.actor.role) && <p><Link href="/work/parcels">Packages and support</Link></p>}
       {data.actor.role==="seller" && <p><Link href="/work/finance">Seller statement</Link></p>}
       {["admin", "seller", "operator"].includes(data.actor.role) && (
         <Link href="/work/market">Manage marketplace catalog</Link>
@@ -53,7 +57,8 @@ export default async function Work({
           )}
           <div className="sum">
             <b>{r.stage}</b>
-            {r.stage in nextStage && (
+            {r.split&&<span>Updated by individual package scans</span>}
+            {!r.split && r.stage in nextStage && (
               <form action={move}>
                 <input type="hidden" name="id" value={r.id} />
                 <input type="hidden" name="stage" value={r.stage} />

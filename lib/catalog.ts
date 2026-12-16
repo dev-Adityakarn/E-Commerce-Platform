@@ -18,7 +18,7 @@ export async function getNotebook() {
  jsonb_agg(jsonb_build_object('id',o.id,'variant',v.id,'colour',v.colour,'seller',s.name,'kind',s.kind,
  'condition',o.condition,'price',o.price_paise,'shipping',o.shipping_paise,'stock',COALESCE(q.units,0),'low',o.eta_min,'high',o.eta_max)
  ORDER BY (v.id='moss') DESC,(s.kind='first_party') DESC,COALESCE(q.units,0)>0 DESC,o.id) listings
- FROM product p JOIN variant v ON v.product_id=p.id JOIN offer o ON o.variant_id=v.id JOIN seller s ON s.id=o.seller_id
+ FROM product p JOIN variant v ON v.product_id=p.id JOIN purchasable_offer o ON o.variant_id=v.id JOIN seller s ON s.id=o.seller_id
  LEFT JOIN (SELECT offer_id,sum(quantity) units FROM stock GROUP BY offer_id) q ON q.offer_id=o.id
  WHERE p.id=$1 GROUP BY p.id`,
     ["field-notes"],

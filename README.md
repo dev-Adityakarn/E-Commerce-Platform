@@ -252,3 +252,84 @@ Use `node tests/provider.mjs` on a fresh disposable schema with the browser test
 environment. Run the stock-consuming period, settlement and purchase-finance tests
 on separate fresh schemas. Their setup applies and approves the demo sellers through
 the enrollment service.
+
+### Package tracking and delivery support
+
+Open **Track your packages** on a buyer receipt. **Packages and support** on the seller
+work queue opens the same tracking history scoped to that store. This simulator uses
+one package per seller delivery group. A buyer can request help for an affected
+package; its seller can claim and review the case. Reviewing a case leaves the
+physical package status intact.
+
+For a local scan, use `node scripts/parcel-scan.mjs scan.json` with the loopback
+demo database environment. Supply `event_id` (a unique UUID), `suborder_id`,
+`kind` and `occurred_at` (ISO timestamp with timezone). Supported kinds are
+Label created, Picked up, Delayed, Delivered, Feed unavailable and Feed restored.
+The database records receipt time separately. Scans older than 48 hours are stale
+for undelivered packages. Previously recorded fulfillment stages remain readable
+when there is no historical scan timestamp.
+
+Run `node tests/parcels.mjs` on a **fresh disposable database** with the checkout
+browser test environment and app running. It creates a six-day-old synthetic
+mixed-seller purchase via checkout, records historical scans, and exercises the
+buyer and seller tracking pages. The test writes screenshot files to `SCREENSHOT_DIR`.
+
+### Physical returns and item refunds
+
+Open **Warehouse returns** from a seller's work queue. For a delivered purchase line,
+select the purchased unit and its receiving warehouse. Units can arrive in any
+order. Receipt keeps each unit outside sellable stock until inspection. Restock
+adds one to that seller’s receiving warehouse. Quarantine adds none.
+
+The seller can initiate an independent simulated refund for each received unit. The invoice line
+and unit ordinal identify the entitlement, including its original price and freight. A separate
+`returns-support` account can take over that same pending case in `/work/returns`.
+Only the current handler can settle it. Use `npm run staff:code -- returns-support`
+for a local sign-in code. Buyers open **Returns and refunds** from their receipt to
+review inspection and money separately. The original invoice stays available.
+
+Run `node tests/returns.mjs` with the disposable checkout browser-test environment
+on a fresh database schema. It uses checkout, two independent sellers and the
+first-party store; it creates a synthetic receiving warehouse and updates fixture stock.
+
+### Operations review
+
+Open `/work/operations` after signing in with a local development staff code. The platform administrator can pause or restore a seller’s new sales and record the reason. The finance operator claims a reconciliation exception and submits findings. A separate finance approver closes the review. Use **Compare projected and reported transfers** for the signed simulator observations. Payout eligibility has its own review under `/work/finance/provider`.
+
+Run `node tests/operations.mjs` using the disposable PostgreSQL and browser environment described above. Give it a fresh schema and start the app against the same schema.
+
+### Split a seller delivery
+
+In the seller’s **Packages and support** queue, open **Split package** on an unscanned, reserved multi-unit package. Select an item and enter the quantity to move. At least one unit must remain in the original package. Subsequent scans target the individual package UUID. The simulator’s existing JSON field `suborder_id` accepts this UUID; the first package retains the original delivery group UUID for historical integrations. Buyer tracking is linked from the original order receipt. A seller delivery is complete when all its packages have delivery evidence.
+
+Run `node tests/split-packages.mjs` against an isolated fresh schema and a production app using that same schema. Set the disposable checkout, test URL and screenshot variables as for the parcel regression.
+
+### Replace a defective unit
+
+From the order receipt, open **Returns and refunds** and request a like-for-like replacement for a delivered unit. The seller uses **Warehouse returns** to record simulated reverse pickup, receive and quarantine the original, reserve the same offer from sellable stock, and dispatch the replacement. The buyer confirms receipt on the original returns page. A sibling package may still be in transit. If the original seller lacks a spare, the case waits for stock. Each step is a local simulation.
+
+Run `node tests/replacements.mjs` with the disposable checkout browser environment and a fresh schema. The test replenishes one synthetic seller spare after verifying the out-of-stock state.
+
+### Cancel before dispatch
+
+Open the order receipt and follow **Returns and refunds**. Each eligible unit shows its original paid amount and a cancellation button. The local simulator accepts an unshipped unit in preparation or with a label, while an unavailable feed or ambiguous delay requires review. After cancellation, download its sample credit note from the unit or the receipt. The warehouse queue and dispatch scans count only the units still to ship.
+
+Run `node tests/cancellations.mjs` with a fresh disposable checkout schema, the production app on that schema, and the standard browser-test environment variables.
+
+### Simulate a missed reverse pickup
+
+On a delivered unit, open **Returns and refunds**, choose the next demo day’s morning or afternoon window in IST and select **Book pickup**. The optional fictional inspection note is private to this return. In **Warehouse returns**, the owning seller can simulate a missed attempt. The buyer can then book another window. Confirming collection unlocks the seller’s existing warehouse intake and inspection actions. Recording a missed or collected attempt advances the simulated event time to the window boundary; no courier is contacted.
+
+Run `node tests/reverse-pickup.mjs` on a fresh disposable schema. Set `DISPOSABLE_CHECKOUT_DB=yes` and `DEMO_PICKUP_CLOCK=2027-01-10T03:00:00Z` **on the test app server** as well as the test process. Use the usual `TEST_URL`, `DATABASE_URL` and screenshot settings. The fictional evidence selector accepts a predefined plain-text sample; arbitrary user documents are outside this demo.
+
+### Quote a different variant
+
+After the original seller receives and quarantines a defective unit, open **Returns and refunds** on the buyer’s receipt. Under **Alternative variant**, select a different variant and review its price. The quote shows the original net item price and one fixed INR difference. Accept, decline, or simulate a failed collection on a higher-priced alternative. A pending quote pauses like-for-like reservation while the buyer decides. The seller dispatches an accepted exchange through the replacement queue; the buyer confirms receipt.
+
+This local policy permits only the same seller, shared product and condition. It retains original freight, adds no exchange freight or tax, and requires an unsettled sale. Production exchange terms and documentation need separate review. Use `node tests/variant-exchange.mjs` against a fresh disposable schema and the production app pointed at that schema.
+
+### Order support conversations
+
+Open **Get help with this order** from the receipt. Choose the seller’s package or an individual unit and use fictional details to describe the issue. Existing conversations show their current owner, latest update, next action and timestamped history. Sellers open **Seller support** from their work queue. A seller can claim a case, reply, resolve it, or hand it to platform support with a reason.
+
+From the local returns-support account open **Support conversations**. **Route cases older than 24 hours** applies the simulator’s aging rule. Platform reviewers can claim escalated cases and review the linked unit’s existing evidence. Delivery and item support do not initiate payments or refunds. Run `node tests/support.mjs` against a fresh disposable schema and production app with the same browser test settings as the fulfillment suite.

@@ -13,6 +13,7 @@ export default async function Cart({
   const session=await owner();
   const cart=await review(session);
   const attempt=await latestAttempt(session,cart?.id || null);
+  const paused=cart?.lines.filter(row=>row.trading_paused).map(row=>row.seller) ?? [];
   const msg = (await searchParams).message;
   return (
     <Shell>
@@ -42,6 +43,7 @@ export default async function Cart({
               <strong>{money(total(cart.lines))}</strong>
             </div>
             {attempt?.detail && <p className="notice" role="alert">{attempt.detail}</p>}
+            {paused.length>0 && <p role="status" className="notice">{Array.from(new Set(paused)).join(", ")} has paused sales. Remove the affected items or try again later.</p>}
             <PaymentForm>
               <input type="hidden" name="attempt" value={randomUUID()}/>
               <input type="hidden" name="cart" value={cart.id} />
@@ -54,10 +56,10 @@ export default async function Cart({
                   <option value="decline">Simulate decline</option>
                 </select>
               </label>
-              <button className="buy">Place test order</button>
+              <button disabled={paused.length>0} className="buy">Place test order</button>
             </PaymentForm>
             <small>Local simulation. No money moves.</small>
-            <Link href={"/quotations/"+cart.id}>Review a fixed-price quotation</Link>
+            {!paused.length&&<Link href={"/quotations/"+cart.id}>Review a fixed-price quotation</Link>}
           </aside>
         </div>
       ) : (

@@ -742,3 +742,10 @@ main:has(.layout){margin:20px auto;background:#fff;border-radius:14px;padding:20
 @media(min-width:761px){.hero-art{background-size:auto 113%;background-repeat:no-repeat;background-color:#e2d9f1}}
 @media(max-width:760px){.product-art{aspect-ratio:1}.studio.moss{background-size:contain;background-repeat:no-repeat;background-color:#e4dcf2}}
 .quote-discount{display:flex;align-items:center;gap:8px;min-height:44px;margin:8px 0}.quote-discount input{width:18px;height:18px}
+
+.packagegrid{display:grid;gap:16px;align-items:start}
+.packagegrid .packagecard{margin:0;min-width:0}
+.packagecard[data-attention="true"]{border-top:3px solid #9b5700}
+.packagecard summary{padding-block:12px;cursor:pointer}
+@media(min-width:900px){.packagegrid{grid-template-columns:repeat(auto-fit,minmax(265px,1fr))}}
+.returnunit{border-top:1px solid #d4dce7;padding-block:8px}.returnunit form button{margin:2px 4px 4px 0}

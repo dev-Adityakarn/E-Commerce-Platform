@@ -35,7 +35,7 @@ export default async function Product({
   const {
     rows: [p],
   } = await pool.query(
-    `SELECT p.name,p.description,n.format,n.pages,v.colour,o.id,s.name seller,o.price_paise,o.shipping_paise,o.eta_min,o.eta_max,(SELECT sum(quantity) FROM stock WHERE offer_id=o.id) units FROM product p JOIN notebook_attributes n ON n.product_id=p.id JOIN variant v ON v.product_id=p.id JOIN offer o ON o.variant_id=v.id JOIN seller s ON s.id=o.seller_id WHERE p.id=$1 ORDER BY o.id LIMIT 1`,
+    `SELECT p.name,p.description,n.format,n.pages,v.colour,o.id,s.name seller,o.price_paise,o.shipping_paise,o.eta_min,o.eta_max,(SELECT sum(quantity) FROM stock WHERE offer_id=o.id) units FROM product p JOIN notebook_attributes n ON n.product_id=p.id JOIN variant v ON v.product_id=p.id JOIN purchasable_offer o ON o.variant_id=v.id JOIN seller s ON s.id=o.seller_id WHERE p.id=$1 ORDER BY o.id LIMIT 1`,
     [id],
   );
   if (!p) notFound();

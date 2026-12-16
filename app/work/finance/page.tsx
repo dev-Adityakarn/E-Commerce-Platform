@@ -13,6 +13,7 @@ export default async function Finance({searchParams}:{searchParams:Promise<{mess
  const orders=Array.from(new Set<string>(rows.map(r=>r.purchase_id)));
  return <Shell><div className="sum"><p className="eyebrow">Settlement simulator · INR</p><form action={logout}><button className="textbutton">Sign out</button></form></div>
  <h1>{who.role==="seller"?"Seller statement":"Settlement batches"}</h1>
+ {who.role!=="seller"&&<p><a href="/work/operations">Review reconciliation exceptions</a></p>}
  <p>{who.role==="seller"?"Your store’s commission, outstanding balance and simulated payments.":who.role==="finance_operator"?"Prepare batches and run approved payments in the simulator.":"Review seller amounts before authorizing a simulated batch."}</p>
  <p><a href="/work/finance/periods">Settlement periods</a></p>
  <p><a href="/work/finance/provider">Payout eligibility and reconciliation</a></p>

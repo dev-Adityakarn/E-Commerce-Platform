@@ -1,0 +1,52 @@
+import assert from "node:assert/strict";
+import {randomUUID} from "node:crypto";
+import {mkdirSync} from "node:fs";
+import {chromium} from "playwright-core";
+import {pool,requireDemo} from "../lib/db.mjs";
+import {recordScan,buyerPackages,staffPackages,splitPackage,openHelp} from "../lib/parcels.mjs";
+import {issueCode,redeem,advance} from "../lib/work.mjs";
+requireDemo();
+if(process.env.DISPOSABLE_CHECKOUT_DB!=="yes")throw Error("Disposable DB required");
+const url=process.env.TEST_URL,dir=process.env.SCREENSHOT_DIR||".local/parcels";mkdirSync(dir,{recursive:true});
+const browser=await chromium.launch({executablePath:process.env.CHROMIUM_PATH||"/usr/bin/chromium"});
+try{
+ const buyer=await browser.newPage({viewport:{width:390,height:844},hasTouch:true});
+ await pool.query("UPDATE stock SET quantity=3 WHERE offer_id='bm'");
+ for(const name of ["Folio Supply","Paper & Pencil","Paper & Pencil"]){
+  await buyer.goto(url+"/products/field-notes");await buyer.getByRole("radio",{name:new RegExp(name)}).check();
+  await buyer.getByRole("button",{name:"Add to cart"}).click();await buyer.waitForURL("**/cart");
+ }
+ await buyer.getByRole("button",{name:"Place test order"}).click();await buyer.waitForURL("**/orders/*");
+ const order=buyer.url().split("/").at(-1);
+ const {rows:[{owner_hash:owner}]}=await pool.query("SELECT owner_hash FROM basket WHERE id=$1",[order]);
+ const read=()=>buyerPackages(owner,order);
+ const original=await read(),paper=original.find(p=>p.seller_id==="paper"),folio=original.find(p=>p.seller_id==="folio");
+ const line=paper.items[0].line,token=await redeem(await issueCode("paper-team")),other=await redeem(await issueCode("store-ops"));
+ await assert.rejects(splitPackage(other,paper.id,line,1),/unavailable/);
+ await assert.rejects(splitPackage(token,paper.id,line,3),/available quantity/);
+ const ctx=await browser.newContext({viewport:{width:1440,height:900}});await ctx.addCookies([{name:"folio_staff",value:token,url:url+"/work"}]);
+ const staff=await ctx.newPage();await staff.goto(url+"/work/parcels");await staff.getByText("Split package",{exact:true}).press("Enter");
+ await staff.getByLabel("Units to move").fill("1");await staff.getByRole("button",{name:"Create separate package"}).press("Enter");
+ await staff.getByText(/Package split\. Review/).waitFor();
+ const rows=await read(),second=rows.find(p=>p.sequence===2);
+ assert.equal(rows.length,3);assert.deepEqual(rows.filter(p=>p.seller_id==="paper").map(p=>p.items[0].units),[1,1]);
+ await assert.rejects(splitPackage(token,paper.id,line,1),/original package/);
+ const stamp=(id,kind)=>({suborder_id:id,kind,event_id:randomUUID(),occurred_at:new Date(Date.now()-3600000).toISOString()});
+ await recordScan(stamp(paper.id,"Delivered"));const late={...stamp(paper.id,"Picked up"),occurred_at:new Date(Date.now()-7200000).toISOString()};
+ assert.deepEqual((await Promise.all([recordScan(late),recordScan(late)])).sort(),[false,true]);
+ await assert.rejects(recordScan({...late,suborder_id:second.id}),/Conflicting/);
+ await recordScan(stamp(second.id,"Delayed"));assert.equal(await advance(token,paper.id,"Reserved"),false);
+ assert.deepEqual((await read()).find(p=>p.id===folio.id),folio);
+ assert.equal((await read()).find(p=>p.id===paper.id).status,"Delivered");
+ assert.equal((await staffPackages(other)).length,1);assert.equal((await staffPackages(token)).length,2);
+ await buyer.getByRole("link",{name:"Track your packages"}).click();await buyer.getByText("3 packages in this order · 1 delivered").waitFor();
+ await buyer.getByRole("button",{name:"Request delivery help"}).press("Enter");await buyer.getByText("Support case · Open").waitFor();
+ assert.equal(await openHelp(owner,order,paper.id),false);
+ const observed=(await pool.query("SELECT case_review_due('Open',t,t+interval '24 hours'-interval '1 second') early,case_review_due('Investigating',t,t+interval '24 hours') due,case_review_due('Reviewed',t,t+interval '25 hours') closed FROM (SELECT timestamptz '2030-01-01 00:00+00' t) clock")).rows[0];
+ assert.deepEqual(observed,{early:false,due:true,closed:false});
+ await staff.reload();await staff.getByRole("button",{name:"Assign case to me"}).press("Enter");await staff.getByText("Support case · Investigating").waitFor();
+ await buyer.reload();await buyer.screenshot({path:dir+"/split-buyer-390.png",fullPage:true});await staff.screenshot({path:dir+"/split-seller-1440.png",fullPage:true});
+ for(const p of [buyer,staff])assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+ await recordScan(stamp(second.id,"Delivered"));assert.equal((await pool.query("SELECT stage FROM seller_order WHERE id=$1",[paper.id])).rows[0].stage,"Delivered");
+ console.log("Same-seller split, distinct allocations, protected seller scope, package-specific replay, partial delivery, delayed case and complete delivery passed.");
+}finally{await browser.close();await pool.end();}

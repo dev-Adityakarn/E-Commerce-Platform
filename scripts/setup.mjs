@@ -33,6 +33,16 @@ try {
     "020_settlements.sql",
     "021_settlement_period.sql",
     "022_provider_simulator.sql",
+    "023_parcel_tracking.sql",
+    "024_returns.sql",
+    "025_unit_remedies.sql",
+    "026_operations.sql",
+    "027_split_packages.sql",
+    "028_replacement.sql",
+    "029_cancellation.sql",
+    "030_reverse_pickup.sql",
+    "031_variant_exchange.sql",
+    "032_support.sql",
   ]) {
     const marker = await client.query(
       "INSERT INTO schema_history VALUES($1) ON CONFLICT DO NOTHING RETURNING version",

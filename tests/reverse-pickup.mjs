@@ -1,0 +1,68 @@
+import assert from "node:assert/strict";
+import {randomUUID} from "node:crypto";
+import {mkdirSync} from "node:fs";
+import {chromium} from "playwright-core";
+import {pool,requireDemo} from "../lib/db.mjs";
+import {recordScan,buyerPackages,splitPackage} from "../lib/parcels.mjs";
+import {issueCode,redeem} from "../lib/work.mjs";
+import {pickup,readEvidence,validatedEvidence,sampleEvidence} from "../lib/pickups.mjs";
+import {refundOne} from "../lib/purchase-finance.mjs";
+import {returnAction} from "../lib/returns.mjs";
+requireDemo();
+if(process.env.DISPOSABLE_CHECKOUT_DB!=="yes")throw Error("Disposable DB required");
+const url=process.env.TEST_URL,dir=process.env.SCREENSHOT_DIR||".local/parcels";mkdirSync(dir,{recursive:true});
+const browser=await chromium.launch({executablePath:process.env.CHROMIUM_PATH||"/usr/bin/chromium"});
+try{
+ const buyer=await browser.newPage({viewport:{width:390,height:844},hasTouch:true});
+ await pool.query("UPDATE stock SET quantity=2 WHERE offer_id='pm'");
+ for(const name of ["Folio Supply","Paper & Pencil","Paper & Pencil"]){
+  await buyer.goto(url+"/products/field-notes");await buyer.getByRole("radio",{name:new RegExp(name)}).check();
+  await buyer.getByRole("button",{name:"Add to cart"}).click();await buyer.waitForURL("**/cart");
+ }
+ await buyer.getByRole("button",{name:"Place test order"}).click();await buyer.waitForURL("**/orders/*");
+ const order=buyer.url().split("/").at(-1);
+ const {rows:[{owner_hash:owner}]}=await pool.query("SELECT owner_hash FROM basket WHERE id=$1",[order]);
+ const paper=(await buyerPackages(owner,order)).find(p=>p.seller_id==="paper"),line=paper.items[0].line;
+ const token=await redeem(await issueCode("paper-team")),outside=await redeem(await issueCode("store-ops"));
+ const sibling=await splitPackage(token,paper.id,line,1);
+ for(const [id,kind] of [[paper.id,"Delivered"],[sibling,"Picked up"]])await recordScan({event_id:randomUUID(),suborder_id:id,kind,occurred_at:new Date().toISOString()});
+ const placements=await buyerPackages(owner,order);
+ const args={owner,token,order,parcel:paper.id,line,ordinal:1,slot:"morning",evidence:null};
+ const clock=new Date("2027-01-10T03:00:00Z");
+ const act=(revision,action,extra={})=>pickup({...args,revision,action,...extra},clock);
+ const financial=async()=>(await pool.query("SELECT * FROM fixture_journal ORDER BY sale_id,event_key,seller_id")).rows;
+ const inventory=async()=>(await pool.query("SELECT * FROM stock ORDER BY offer_id,warehouse_id")).rows;
+ const money=await financial(),stock=await inventory();
+ await assert.rejects(act(0,"Booked",{parcel:sibling}),/unavailable/);await assert.rejects(act(0,"Booked",{owner:randomUUID()}),/unavailable/);
+ for(const [mime,bytes] of [["image/png",Buffer.from(sampleEvidence)],["text/plain",Buffer.alloc(257)],["text/plain",Buffer.from("unreviewed content")]])assert.throws(()=>validatedEvidence(mime,bytes),/supported fictional/);
+ // Fix the booking clock; later simulated outcomes use the booked window boundary.
+ await buyer.getByRole("link",{name:"Returns and refunds"}).click();
+ await buyer.getByLabel("Attach fictional carton inspection note").check();
+ await buyer.getByRole("button",{name:"Book pickup",exact:true}).press("Enter");
+ await buyer.getByText("Booked",{exact:true}).waitFor();
+ assert.equal(await act(0,"Booked"),false);const booked=(await pool.query("SELECT * FROM pickup_event")).rows[0];assert.equal(booked.window_start.toISOString(),"2027-01-11T04:30:00.000Z");
+ await assert.rejects(act(1,"Missed",{token:outside}),/unavailable/);
+ const ctx=await browser.newContext({viewport:{width:1440,height:900}});await ctx.addCookies([{name:"folio_staff",value:token,url:url+"/work"}]);const staff=await ctx.newPage();await staff.goto(url+"/work/returns");
+ await staff.getByRole("button",{name:"Simulate missed pickup"}).press("Enter");await staff.getByText("Missed",{exact:true}).waitFor();
+ assert.equal(await act(1,"Missed"),false);await assert.rejects(returnAction(token,line,"receive",{ordinal:1,warehouse:"p-del"}),/Confirm pickup/);await assert.rejects(refundOne(owner,order,line,0),/unit-specific/);
+ assert.deepEqual(await inventory(),stock);assert.deepEqual(await financial(),money);
+ await buyer.reload();await buyer.getByText("Choose a new pickup window.").waitFor();await buyer.screenshot({path:dir+"/missed-pickup-390.png",fullPage:true});
+ await buyer.getByLabel(/Next demo day/).selectOption("afternoon");await buyer.getByRole("button",{name:"Reschedule pickup"}).press("Enter");await buyer.getByText("Booked",{exact:true}).waitFor();
+ const rescheduled=(await pool.query("SELECT window_start FROM pickup_event WHERE revision=3")).rows[0];assert.equal(rescheduled.window_start.toISOString(),"2027-01-12T08:30:00.000Z");
+ await assert.rejects(act(1,"Collected"),/Pickup changed/);await staff.reload();
+ await staff.getByRole("button",{name:"Confirm simulated collection"}).press("Enter");await staff.getByText("Collected",{exact:true}).waitFor();
+ assert.equal(await act(3,"Collected"),false);await assert.rejects(act(3,"Missed"),/Pickup changed/);
+ await staff.getByText("Pickup history",{exact:true}).press("Enter");await staff.screenshot({path:dir+"/collected-pickup-1440.png",fullPage:true});
+ const evidence=(await pool.query("SELECT id FROM pickup_evidence")).rows[0].id;
+ const support=await redeem(await issueCode("returns-support"));
+ assert.equal(await readEvidence(evidence,null,support),undefined);assert.equal(await readEvidence(evidence,null,outside),undefined);
+ const link=url+"/evidence/"+evidence;const authorized=await buyer.request.get(link);assert.equal(await authorized.text(),sampleEvidence);assert.match(authorized.headers()["cache-control"],/no-store/);assert.equal((await staff.request.get(link)).status(),200);
+ const anon=await browser.newContext();assert.equal((await anon.request.get(link)).status(),404);
+ await assert.rejects(returnAction(token,line,"receive",{ordinal:1,warehouse:"f-blr"}),/Warehouse/);
+ await staff.getByRole("button",{name:"Receive unit 1"}).press("Enter");await staff.getByText("Awaiting inspection",{exact:true}).waitFor();
+ assert.equal(await returnAction(token,line,"receive",{ordinal:1,warehouse:"p-del"}),false);
+ await returnAction(token,line,"initiate",{ordinal:1});await returnAction(support,line,"takeover",{ordinal:1});assert.equal((await readEvidence(evidence,null,support)).bytes.toString(),sampleEvidence);
+ assert.deepEqual(await financial(),money);assert.deepEqual(await inventory(),stock);assert.deepEqual(await buyerPackages(owner,order),placements);
+ for(const p of [buyer,staff])assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+ console.log("Fixed-window booking, missed pickup, reschedule, once-only collection/intake, private evidence and unchanged stock, packages and ledger passed.");
+}finally{await browser.close();await pool.end();}
