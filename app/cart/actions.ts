@@ -1,5 +1,7 @@
 "use server";
+import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
+import { getCurrentAccount } from "../../lib/auth.mjs";
 import { owner } from "../../lib/session";
 import {
   addItem,
@@ -9,7 +11,9 @@ import {
 } from "../../lib/checkout.mjs";
 export async function add(form: FormData) {
   try {
-    await addItem(await owner(true), String(form.get("offer")));
+    const account = await getCurrentAccount();
+    await addItem(await owner(true), String(form.get("offer")), account?.id || null);
+    revalidatePath("/", "layout");
   } catch (e) {
     if (e instanceof CheckoutError)
       redirect("/cart?message=" + encodeURIComponent(e.message));
@@ -19,6 +23,7 @@ export async function add(form: FormData) {
 }
 export async function remove(form: FormData) {
   await removeItem(await owner(), String(form.get("offer")));
+  revalidatePath("/", "layout");
   redirect("/cart");
 }
 export async function place(form: FormData) {

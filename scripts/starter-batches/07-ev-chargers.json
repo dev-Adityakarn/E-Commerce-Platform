@@ -1,0 +1,239 @@
+{
+  "products": [
+    {
+      "categorySlug": "ac-ev-chargers",
+      "title": "ABB Terra AC Wallbox EV Charger (up to 22kW Type 2)",
+      "brand": "ABB",
+      "brandCountry": "Switzerland",
+      "brandWebsite": "https://global.abb",
+      "mpn": "TERRA-AC-WALLBOX",
+      "genericName": "AC EV Wallbox Charger",
+      "hsnCode": "85044030",
+      "shortDescription": "Compact connected AC EV wallbox charger by ABB featuring built-in metering, load management, and IEC Type 2 connector support.",
+      "keyFeatures": [
+        "Smart AC EV wallbox designed for residential, commercial, and fleet parking",
+        "Integrated energy meter and OCPP smart connectivity"
+      ],
+      "specs": {
+        "connector": [
+          "Type 2"
+        ],
+        "vehicle type": [
+          "2W",
+          "4W"
+        ]
+      },
+      "sourceLinks": [
+        "https://resources.news.e.abb.com/attachments/published/104487/en-US/97FF6DC7F167/9akk107680a2257_rev-d_terra_ac_wallbox_brochure.pdf"
+      ]
+    },
+    {
+      "categorySlug": "ac-ev-chargers",
+      "title": "Wallbox Pulsar Plus 7.4kW / 22kW Smart AC EV Charger",
+      "brand": "Wallbox",
+      "brandCountry": "Spain",
+      "brandWebsite": "https://wallbox.com",
+      "mpn": "PULSAR-PLUS",
+      "genericName": "AC EV Wallbox Charger",
+      "hsnCode": "85044030",
+      "shortDescription": "Compact Type 2 smart AC EV charger available in 7.4 kW (1-phase 230 V 32 A), 11 kW (3-phase 16 A), and 22 kW (3-phase 32 A) models.",
+      "keyFeatures": [
+        "Available in 7.4 kW (230 V 1-phase 32 A), 11 kW (400 V 3-phase 16 A), and 22 kW (400 V 3-phase 32 A)",
+        "Wi-Fi and Bluetooth smart app control for scheduling and dynamic load balancing"
+      ],
+      "specs": {
+        "power (kW)": 7.4,
+        "connector": [
+          "Type 2"
+        ],
+        "vehicle type": [
+          "4W"
+        ]
+      },
+      "sourceLinks": [
+        "https://support.wallbox.com/wp-content/uploads/2021/12/EN_Pulsar_Plus_Datasheet_English.pdf"
+      ]
+    },
+    {
+      "categorySlug": "ac-ev-chargers",
+      "title": "Tata Power EZ Charge 7.4kW Single-Phase AC EV Charger",
+      "brand": "Tata Power",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.tatapower.com",
+      "mpn": "EZ-CHARGE-7.4KW-AC",
+      "genericName": "AC Home EV Charger",
+      "hsnCode": "85044030",
+      "shortDescription": "Single-phase 230 V 32 A 7.4 kW Type 2 AC EV charger from Tata Power EZ Charge for residential and captive fleet bays.",
+      "keyFeatures": [
+        "7.4 kW single-phase 230 V AC output at up to 32 A",
+        "Part of the Tata Power EZ Charge smart charging network"
+      ],
+      "specs": {
+        "power (kW)": 7.4,
+        "connector": [
+          "Type 2"
+        ],
+        "vehicle type": [
+          "4W"
+        ]
+      },
+      "sourceLinks": [
+        "https://www.tatapower.com/content/dam/tatapoweraemsitesprogram/tatapower/ez-charge/ez-charge-overview/green-allies/EZ%20Charge%20information%20Booklet_R2%20copy%20final%20pdf.pdf"
+      ]
+    },
+    {
+      "categorySlug": "dc-fast-chargers",
+      "title": "Delta Electronics DC Wallbox 50kW EV Fast Charger",
+      "brand": "Delta Electronics",
+      "brandCountry": "Taiwan",
+      "brandWebsite": "https://www.deltaww.com",
+      "mpn": "DC-WALLBOX-50",
+      "genericName": "50 kW DC Fast EV Charger",
+      "hsnCode": "85044030",
+      "shortDescription": "Wall-mountable or pedestal 50 kW DC fast EV charger by Delta Electronics engineered for commercial fleets and highway stops.",
+      "keyFeatures": [
+        "50 kW DC fast charging output with compact wallbox/pedestal footprint"
+      ],
+      "specs": {
+        "power (kW)": 50,
+        "connector": [
+          "CCS2"
+        ],
+        "vehicle type": [
+          "4W"
+        ]
+      },
+      "sourceLinks": [
+        "https://www.deltaww.com/en-GB/products/EV-Charging/DC-Wallbox-50"
+      ]
+    },
+    {
+      "categorySlug": "dc-fast-chargers",
+      "title": "Zevpoint Nova 60kW DC Fast EV Charging Station",
+      "brand": "Zevpoint",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.zevpoint.com",
+      "mpn": "NOVA-60",
+      "genericName": "60 kW DC Fast Charger",
+      "hsnCode": "85044030",
+      "shortDescription": "60 kW CCS2 commercial DC fast EV charger engineered by Zevpoint for high-utilization public and highway charging hubs.",
+      "keyFeatures": [
+        "60 kW high-power DC fast charging output for passenger EVs and commercial fleets"
+      ],
+      "specs": {
+        "power (kW)": 60,
+        "connector": [
+          "CCS2"
+        ],
+        "vehicle type": [
+          "4W"
+        ]
+      },
+      "sourceLinks": [
+        "https://www.zevpoint.com/products/nova-60"
+      ]
+    },
+    {
+      "categorySlug": "dc-fast-chargers",
+      "title": "ABB Terra 54 50kW DC Fast Charging Station",
+      "brand": "ABB",
+      "brandCountry": "Switzerland",
+      "brandWebsite": "https://global.abb",
+      "mpn": "TERRA-54",
+      "genericName": "50 kW DC Fast Charger",
+      "hsnCode": "85044030",
+      "shortDescription": "Commercial 50 kW DC fast charger by ABB offering continuous full-power EV charging across commercial parking and highway locations.",
+      "keyFeatures": [
+        "50 kW continuous DC fast charging for fleet and public charging hubs"
+      ],
+      "specs": {
+        "power (kW)": 50,
+        "connector": [
+          "CCS2"
+        ],
+        "vehicle type": [
+          "4W"
+        ]
+      },
+      "sourceLinks": [
+        "https://library.e.abb.com/public/a66cecb9781e481e9de1dceaef8ddec3/Terra54_NA_Data-Sheet_D.pdf?x-sign=oeuhURDBnxjBWnfzJRvpPMlWtFQLv2cr1NYv3KrmCIx+mDCp6Hl5q6kVHGVDCH7g"
+      ]
+    },
+    {
+      "categorySlug": "portable-ev-chargers",
+      "title": "Exicom Spin Free 3.3kW Portable AC EV Charger",
+      "brand": "Exicom",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.exicom.com",
+      "mpn": "SPIN-FREE-3.3KW",
+      "genericName": "Portable EV Charger",
+      "hsnCode": "85044030",
+      "shortDescription": "3.3 kW 16 A single-phase AC EV charger from Exicom built for 2-wheelers, 3-wheelers, and standard 16 A EV sockets.",
+      "keyFeatures": [
+        "3.3 kW single-phase 16 A output",
+        "Compact weather-sealed construction for residential and workplace EV points"
+      ],
+      "specs": {
+        "power (kW)": 3.3,
+        "vehicle type": [
+          "2W",
+          "3W",
+          "4W"
+        ]
+      },
+      "sourceLinks": [
+        "https://marketplace.exicom.com/product/spin-free-4/3244?power=3.3kW"
+      ]
+    },
+    {
+      "categorySlug": "ev-charging-cables-connectors",
+      "title": "Phoenix Contact CHARX PT2H-DC800 High-Power DC Charging Cable",
+      "brand": "Phoenix Contact",
+      "brandCountry": "Germany",
+      "brandWebsite": "https://www.phoenixcontact.com",
+      "mpn": "CHARX-PT2H-DC800-1820938",
+      "genericName": "CCS2 DC EV Charging Cable",
+      "hsnCode": "85444299",
+      "shortDescription": "IEC-compliant CHARX DC fast-charging cable assembly by Phoenix Contact with replaceable mating faces and integrated temperature sensing up to 1000 V DC.",
+      "keyFeatures": [
+        "Rated to 1000 V DC with integrated temperature sensors in contact area",
+        "Modular replaceable mating faces built to IEC charging standards"
+      ],
+      "specs": {
+        "connector": [
+          "CCS2"
+        ],
+        "vehicle type": [
+          "4W"
+        ]
+      },
+      "sourceLinks": [
+        "https://www.phoenixcontact.com/en-in/products/dc-charging-cable-charx-pt2h-dc800-50mec00p-1820938"
+      ]
+    },
+    {
+      "categorySlug": "battery-swapping-stations",
+      "title": "Gogoro GoStation Automated Smart Battery Swapping Kiosk",
+      "brand": "Gogoro",
+      "brandCountry": "Taiwan",
+      "brandWebsite": "https://www.gogoro.com",
+      "mpn": "GOSTATION",
+      "genericName": "Automated EV Battery Swapping Station",
+      "hsnCode": "85044030",
+      "shortDescription": "Automated modular Gogoro GoStation battery-swapping kiosk with NFC authentication, touchscreen interface, and cloud health diagnostics.",
+      "keyFeatures": [
+        "Modular multi-slot automated swapping station for Gogoro Smart Batteries",
+        "NFC, interactive touchscreen, and cloud-monitored cell health diagnostics"
+      ],
+      "specs": {
+        "vehicle type": [
+          "2W"
+        ]
+      },
+      "sourceLinks": [
+        "https://www.gogoro.com/product-information/",
+        "https://www.gogoro.com/gogoro-network/"
+      ]
+    }
+  ]
+}

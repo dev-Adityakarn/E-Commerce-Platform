@@ -1,0 +1,1 @@
+ALTER TABLE admin_activity_log DROP CONSTRAINT IF EXISTS admin_activity_log_actor_id_fkey;

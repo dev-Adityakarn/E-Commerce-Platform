@@ -1,0 +1,303 @@
+{
+  "categoryGroup": "Battery Pack Components & Materials",
+  "products": [
+    {
+      "categorySlug": "kapton-tape",
+      "title": "3M 5413 Polyimide Film (Kapton) High-Temp Tape, 2.7 mil",
+      "brand": "3M",
+      "brandCountry": "USA",
+      "brandWebsite": "https://www.3m.com",
+      "mpn": "5413",
+      "genericName": "Polyimide Insulation Tape",
+      "hsnCode": "39199090",
+      "shortDescription": "Flame-retardant DuPont Kapton polyimide film tape with silicone adhesive rated up to 260 C for cell group insulation and BMS harness securing.",
+      "keyFeatures": [
+        "1.0 mil Kapton polyimide backing + 1.7 mil silicone adhesive (2.7 mil total)",
+        "Operating temperature -73 C to 260 C",
+        "Adhesion to steel 24 N/100 mm; tensile 578 N/100 mm"
+      ],
+      "specs": {
+        "Temperature range": "-73 C to 260 C",
+        "Dimensions": "2.7 mil (0.07 mm) total thickness"
+      },
+      "sourceLinks": [
+        "https://multimedia.3m.com/mws/media/136011O/3m-polyimide-film-tape-5413-tds.pdf"
+      ]
+    },
+    {
+      "categorySlug": "thermal-pads",
+      "title": "Bergquist Gap Pad TGP 12000ULM Ultra-Soft Thermal Interface Pad",
+      "brand": "Henkel Bergquist",
+      "brandCountry": "Germany",
+      "brandWebsite": "https://www.henkel.com",
+      "mpn": "TGP-12000ULM",
+      "genericName": "Thermally Conductive Gap Pad",
+      "hsnCode": "39199090",
+      "shortDescription": "Ultra-conformal high-conductivity 12.0 W/m-K silicone gap pad providing dielectric isolation (> 5000 VAC) between battery cells and cold plates.",
+      "keyFeatures": [
+        "Thermal conductivity 12.0 W/m-K",
+        "Continuous operating temperature -60 C to 200 C",
+        "Electrical isolation > 5000 VAC"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://datasheets.tdx.henkel.com/BERGQUIST-GAP-PAD-TGP-12000ULM-en_GL.pdf"
+      ]
+    },
+    {
+      "categorySlug": "potting-compound",
+      "title": "DOWSIL TC-6010 Two-Part Thermally Conductive Battery Encapsulant",
+      "brand": "Dow (DOWSIL)",
+      "brandCountry": "USA",
+      "brandWebsite": "https://www.dow.com",
+      "mpn": "DOWSIL-TC-6010",
+      "genericName": "Silicone Potting Encapsulant",
+      "hsnCode": "39100090",
+      "shortDescription": "Flowable two-part thermally conductive liquid silicone encapsulant for deep-void battery module and power electronics potting.",
+      "keyFeatures": [
+        "Two-part flowable silicone potting compound",
+        "Enhances thermal dissipation and vibration dampening"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://www.dow.com/en-us/pdp.dowsil-tc-6010-thermally-conductive-encapsulant.511947z.html"
+      ]
+    },
+    {
+      "categorySlug": "server-rack-battery-boxes",
+      "title": "Seplos Mason 280L 51.2V 280Ah DIY LiFePO4 Battery Enclosure Kit",
+      "brand": "Seplos",
+      "brandCountry": "China",
+      "brandWebsite": "https://seplos.com",
+      "mpn": "MASON-280L",
+      "genericName": "ESS Battery Enclosure Kit",
+      "hsnCode": "85381090",
+      "shortDescription": "Floor-standing DIY LiFePO4 cabinet kit compatible with 16S 280Ah/304Ah/314Ah prismatic cells featuring BMS 3.0 and wheels.",
+      "keyFeatures": [
+        "Supports 16S prismatic cells (280Ah-314Ah / 14.336 kWh)",
+        "Includes Seplos BMS 3.0 with CAN & RS485 ports",
+        "Expandable up to 32 units in parallel"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://seplos.com/seplos-mason-280l-your-ideal-lifepo4-battery-for-solar-energy-storage.html"
+      ]
+    },
+    {
+      "categorySlug": "anderson-connectors",
+      "title": "Anderson Power SB50 50A 600V Genderless High-Current Battery Connector",
+      "brand": "Anderson Power",
+      "brandCountry": "USA",
+      "brandWebsite": "https://www.andersonpower.com",
+      "mpn": "SB50",
+      "genericName": "Anderson SB50 Battery Connector",
+      "hsnCode": "85366990",
+      "shortDescription": "UL 94V-0 genderless quick-disconnect connector rated up to 50 A (53 A on 8 AWG) and 600 V AC/DC with silver-plated copper contacts.",
+      "keyFeatures": [
+        "50 A rating (tested to 53 A with 8 AWG), 600 V AC/DC",
+        "Silver-plated solid copper contacts, UL 94V-0 polycarbonate housing"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://www.andersonpower.com/en-in/product-lines/sb-connector-series/"
+      ]
+    },
+    {
+      "categorySlug": "anderson-connectors",
+      "title": "Anderson Power PP75 Powerpole 75A 600V DC Connector",
+      "brand": "Anderson Power",
+      "brandCountry": "USA",
+      "brandWebsite": "https://www.andersonpower.com",
+      "mpn": "PP75",
+      "genericName": "Anderson Powerpole Connector",
+      "hsnCode": "85366990",
+      "shortDescription": "Modular silver-plated copper Powerpole connector supporting #16 AWG to #6 AWG conductors up to 75 A and 10,000 mating cycles.",
+      "keyFeatures": [
+        "Up to 75 A rating, #16 to #6 AWG wire support",
+        "Operating temperature -20 C to 105 C"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://www.andersonpower.com/en-in/product/powerpole-75-55a-right-angle-mini-powerclaw-pcb-contacts-silver-plated-2/"
+      ]
+    },
+    {
+      "categorySlug": "xt60-xt90-connectors",
+      "title": "Amass XT60 / XT90 Gold-Plated 500V DC High-Current Connectors",
+      "brand": "Amass",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.china-amass.com",
+      "mpn": "XT60H-M",
+      "genericName": "XT60 DC Battery Connector",
+      "hsnCode": "85366990",
+      "shortDescription": "Gold-plated brass XT-series DC connectors rated 30 A continuous / 60 A peak (XT60) at 500 V DC for LEVs, drones, and robotics.",
+      "keyFeatures": [
+        "XT60: 30 A continuous (60 A peak) @ 500 V DC",
+        "Gold-plated brass contacts, -20 C to 120 C temperature range"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://www.china-amass.com/public/upload/20240620/94b600a6a4c042646bc89646abc8ea85.pdf"
+      ]
+    },
+    {
+      "categorySlug": "charging-sockets",
+      "title": "Chogori Mate Series IP67 E-Mobility Power & Signal Battery Connector",
+      "brand": "Chogori",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.chogori-tech.com",
+      "mpn": "CG-MATE60",
+      "genericName": "IP67 EV Battery Connector",
+      "hsnCode": "85366990",
+      "certifications": "IP67, IPXXB",
+      "shortDescription": "Waterproof IP67 mixed power + signal e-mobility charging/discharge connector for electric scooters and swappable packs.",
+      "keyFeatures": [
+        "30 A to 100 A+ mixed power/signal contact options",
+        "IP67 waterproof (mated) and IPXXB finger-safe housing"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://www.chogori-tech.com/product/list.aspx?lcid=45"
+      ]
+    },
+    {
+      "categorySlug": "charging-sockets",
+      "title": "DEGSON 1500V DC 350A IP67 Energy Storage Battery Connector",
+      "brand": "DEGSON",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.degson.com",
+      "mpn": "ESS-350A",
+      "genericName": "High-Voltage ESS Connector",
+      "hsnCode": "85366990",
+      "certifications": "IP67, UL94-V0",
+      "shortDescription": "1500 V DC IP67 UL94-V0 high-current battery rack and EV connector engineered for 50 A to 350 A continuous duty.",
+      "keyFeatures": [
+        "Rated up to 1500 V DC and 350 A+",
+        "IP67 sealed UL94-V0 flame-retardant housing"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://www.degson.com/index.php?a=downloadProPDF&id=4930184"
+      ]
+    },
+    {
+      "categorySlug": "dc-fuses-fuse-holders",
+      "title": "Littelfuse MEGA High-Power Bolt-Down DC Fuse (40A-500A, 70VDC)",
+      "brand": "Littelfuse",
+      "brandCountry": "USA",
+      "brandWebsite": "https://www.littelfuse.com",
+      "mpn": "SF51-MEGA-70V",
+      "genericName": "High-Current DC MEGA Fuse",
+      "hsnCode": "85361090",
+      "shortDescription": "Time-delay Diffusion Pill MEGA bolt-down DC fuse protecting battery cables up to 500 A (60-70 V DC high-breaking series).",
+      "keyFeatures": [
+        "40 A to 500 A current ratings; 2000-5000 A interrupting capacity",
+        "Operating range -40 C to +125 C; M8 torque 12-20 Nm"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://www.littelfuse.com/assetdocs/littelfuse_datasheet_998_mega_hp_70v_sf51_r2.4.pdf?assetguid=01891f75-4b5c-40fe-900a-f1b91afc557a"
+      ]
+    },
+    {
+      "categorySlug": "dc-fuses-fuse-holders",
+      "title": "Mersen EVpack-Fuse MEV50 500VDC Automotive EV Battery Fuse",
+      "brand": "Mersen",
+      "brandCountry": "France",
+      "brandWebsite": "https://www.mersen.com",
+      "mpn": "MEV50",
+      "genericName": "EV Pack DC Protection Fuse",
+      "hsnCode": "85361090",
+      "certifications": "IEC 60269-4, ISO 8820-8, IATF 16949",
+      "shortDescription": "500 V DC EVpack main path protection fuse with 30 kA interrupting rating designed for BDU contactor coordination.",
+      "keyFeatures": [
+        "500 V DC rated voltage, 30 kA interrupting rating",
+        "Conforms to IEC 60269-4, ISO 8820-8, and JASO D622"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://www.mersen.com/sites/default/files/files_imported_ep/DS-EVpack-Fuse-MEV50-500VDC-EN.pdf"
+      ]
+    },
+    {
+      "categorySlug": "dc-mcbs",
+      "title": "Schneider Electric Acti9 C60H-DC 2P 500VDC Miniature Circuit Breaker",
+      "brand": "Schneider Electric",
+      "brandCountry": "France",
+      "brandWebsite": "https://www.se.com",
+      "mpn": "C60H-DC",
+      "genericName": "DC Miniature Circuit Breaker",
+      "hsnCode": "85362040",
+      "shortDescription": "Polarized DC MCB rated 0.5 A - 63 A up to 500 V DC (2P in series) with 10-20 kA breaking capacity for battery banks and solar strings.",
+      "keyFeatures": [
+        "1P (up to 250 V DC) and 2P (up to 500 V DC)",
+        "0.5 A to 63 A C-curve ratings; up to 20 kA Icu",
+        "3000 electrical / 20000 mechanical cycles"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://www.se.com/in/en/product-range/61095-acti-9-c60hdc-c60pvdc/"
+      ]
+    },
+    {
+      "categorySlug": "dc-contactors",
+      "title": "TE Connectivity KILOVAC EV200AAANA 900VDC 500A HV DC Contactor",
+      "brand": "TE Connectivity",
+      "brandCountry": "USA",
+      "brandWebsite": "https://www.te.com",
+      "mpn": "EV200AAANA",
+      "genericName": "High-Voltage DC Contactor",
+      "hsnCode": "85364900",
+      "shortDescription": "Hermetically sealed ceramic arc-chamber DC contactor carrying 500 A continuous up to 900 V DC with 1.7 W PWM coil economizer.",
+      "keyFeatures": [
+        "12-900 V DC contact switching, 500 A continuous carry @ 85 C",
+        "2000 A interrupt @ 320 V DC; 9-36 V DC economized coil",
+        "Hermetically sealed for harsh/explosive EV environments"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://www.rec-bms.com/datasheet/Technical_datasheet_Kilovac.pdf"
+      ]
+    },
+    {
+      "categorySlug": "shunts-current-sensors",
+      "title": "Victron Energy SmartShunt 500A/50mV Bluetooth Battery Monitor Shunt",
+      "brand": "Victron Energy",
+      "brandCountry": "Netherlands",
+      "brandWebsite": "https://www.victronenergy.com",
+      "mpn": "SHU050150050",
+      "genericName": "Smart Battery Shunt",
+      "hsnCode": "90303390",
+      "shortDescription": "6.5-70 V DC smart battery current shunt with < 1 mA draw, Bluetooth VictronConnect telemetry, VE.Direct port, and 0.1% SOC resolution.",
+      "keyFeatures": [
+        "Available in 300 A, 500 A, 1000 A, and 2000 A ratings",
+        "6.5 V - 70 V DC supply; +/- 0.4% current & +/- 0.3% voltage accuracy",
+        "Bluetooth + VE.Direct port + secondary aux voltage/temp terminal"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://www.victronenergy.com/upload/documents/Datasheet-SmartShunt-EN.pdf"
+      ]
+    },
+    {
+      "categorySlug": "cooling-fans",
+      "title": "Delta Electronics PFB/EFB Dual Ball Bearing Industrial DC Cooling Fan",
+      "brand": "Delta Electronics",
+      "brandCountry": "Taiwan",
+      "brandWebsite": "https://www.delta-fan.com",
+      "mpn": "PFB1212-24-48",
+      "genericName": "Industrial DC Cooling Fan",
+      "hsnCode": "84145990",
+      "shortDescription": "High-static-pressure 12V/24V/48V dual-ball-bearing DC axial cooling fan with optional PWM control, tachometer output, and IP68 ratings.",
+      "keyFeatures": [
+        "12 V, 24 V, and 48 V DC dual ball bearing construction",
+        "80x80x25 mm, 120x120x38 mm, up to 200x70 mm frame options",
+        "PWM speed control, FG tach signal, and locked-rotor protection"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://www.delta-fan.com/newspost/industrial-dc-fans.html"
+      ]
+    }
+  ]
+}

@@ -3,6 +3,7 @@ import Link from "next/link";
 export type FooterCategory = {
   id: string;
   name: string;
+  href?: string;
 };
 
 type FooterLinkItem = {
@@ -65,6 +66,7 @@ const FOOTER_CONFIG = {
       { label: "Terms Of Use" },
       { label: "Security" },
       { label: "Privacy" },
+      { label: "How we rank search results", href: "/how-we-rank-search-results" },
       { label: "Sitemap", href: "/sitemap.xml", external: true },
       { label: "Grievance Redressal" },
     ] as FooterLinkItem[],
@@ -171,11 +173,14 @@ export function StorefrontFooter({
 }) {
   const categoryItems: FooterLinkItem[] =
     categories.length > 0
-      ? categories.slice(0, 3).map((c) => ({
-          label: c.name,
-          href: "/categories/" + encodeURIComponent(c.id),
-        }))
-      : FOOTER_CONFIG.fallbackCategories;
+      ? [
+          ...categories.slice(0, 5).map((c) => ({
+            label: c.name,
+            href: c.href || "/categories",
+          })),
+          { label: "View all categories", href: "/categories" },
+        ]
+      : [...FOOTER_CONFIG.fallbackCategories, { label: "View all categories", href: "/categories" }];
 
   const navColumns: FooterColumn[] = [
     FOOTER_CONFIG.about,

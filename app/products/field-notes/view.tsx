@@ -1,17 +1,19 @@
 "use client";
+import Link from "next/link";
 import {ShopHeader} from "../../shop-header";
-import { add } from "../../cart/actions";
+import { AddToCartForm } from "../../components/add-to-cart-button";
 import { useState } from "react";
 import type { Listing } from "../../../lib/catalog";
 import { copy as t, money } from "../../../lib/en";
 export default function ProductView({
   name,
   description,
-  listings, origin, initialVariant,
+  listings, origin, initialVariant, breadcrumbs = [],
 }: {
   name: string;
   description: string;
   listings: Listing[]; origin:string; initialVariant?:string;
+  breadcrumbs?: { name: string; href: string }[];
 }) {
   const [id, select] = useState((listings.find(o=>o.variant===initialVariant)||listings[0]).id);
   const current = listings.find((o) => o.id === id)!;
@@ -24,9 +26,20 @@ export default function ProductView({
       <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({"@context":"https://schema.org","@type":"Product",name,description,url:origin,offers:offers.map(o=>({"@type":"Offer",price:((o.price+o.shipping)/100).toFixed(2),priceCurrency:"INR",seller:{"@type":"Organization",name:o.seller},availability:"https://schema.org/"+(o.stock?"InStock":"OutOfStock")}))}).replace(/</g,"\\u003c")}} />
       <ShopHeader/>
       <main>
-        <div className="crumb">
-          {t.department}　/　{t.category}
-        </div>
+        <nav className="crumb" aria-label="Breadcrumb">
+          <Link href="/">Home</Link>
+          {breadcrumbs.length > 0 ? (
+            breadcrumbs.map((b) => (
+              <span key={b.href}>
+                {" / "}
+                <Link href={b.href}>{b.name}</Link>
+              </span>
+            ))
+          ) : (
+            <span> / {t.department} / {t.category}</span>
+          )}
+          <span> / <span aria-current="page">{name}</span></span>
+        </nav>
         <div className="layout">
           <div
             className={"studio " + current.variant}
@@ -118,12 +131,7 @@ export default function ProductView({
                 </span>
               </div>
             </section>
-            <form action={add}>
-              <input type="hidden" name="offer" value={id} />
-              <button className="buy" disabled={!current.stock}>
-                Add to cart
-              </button>
-            </form>
+            <AddToCartForm offerId={id} disabled={!current.stock} />
           </section>
         </div>
       </main>

@@ -1,0 +1,272 @@
+{
+  "categoryGroup": "Battery Manufacturing Machines",
+  "products": [
+    {
+      "categorySlug": "portable-spot-welders",
+      "title": "FNIRSI SWM-10 Dual-Pulse Portable Battery Spot Welder, 1200A 0.25mm",
+      "brand": "FNIRSI",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.fnirsi.com",
+      "mpn": "SWM-10",
+      "genericName": "Portable Battery Spot Welder",
+      "hsnCode": "85152900",
+      "shortDescription": "Handheld dual-pulse spot welder featuring a 1.8-inch color TFT screen, 5000 mAh power cell, and 1200 A peak current up to 0.25 mm nickel.",
+      "keyFeatures": [
+        "1200 A max welding current; 0.1-0.25 mm nickel/iron/steel",
+        "5000 mAh internal Li-ion battery with USB power bank output",
+        "1.8-inch HD TFT display and thermal probe protection",
+        "Dimensions 155 x 82 x 28 mm, weight ~0.56 kg"
+      ],
+      "specs": {
+        "automation": "manual",
+        "cell type": ["cylindrical"],
+        "welding method": "capacitor",
+        "max nickel thickness (mm)": 0.25,
+        "Weight": 560,
+        "Dimensions": "155 x 82 x 28 mm"
+      },
+      "sourceLinks": [
+        "https://www.fnirsi.com/products/swm-10"
+      ]
+    },
+    {
+      "categorySlug": "portable-spot-welders",
+      "title": "KeenLab kWeld Complete Capacitor Spot Welder Kit, 0.3mm Pure Nickel",
+      "brand": "KeenLab",
+      "brandCountry": "Germany",
+      "brandWebsite": "https://www.keenlab.de",
+      "mpn": "kWeld",
+      "genericName": "Capacitor Battery Spot Welder",
+      "hsnCode": "85152900",
+      "shortDescription": "Precision energy-calibrated modular spot welder engineered in Germany for up to 0.3 mm pure nickel strips via kCap or high-rate LiPo.",
+      "keyFeatures": [
+        "Up to 0.3 mm pure nickel welding capacity (0.25 mm nominal sweet spot)",
+        "Joule-regulated energy delivery for repeatable cell welds",
+        "Compatible with KeenLab kCap ultracapacitor or LiPo supply"
+      ],
+      "specs": {
+        "automation": "manual",
+        "cell type": ["cylindrical"],
+        "welding method": "capacitor",
+        "max nickel thickness (mm)": 0.3
+      },
+      "sourceLinks": [
+        "https://www.keenlab.de/index.php/product/kweld-complete-kit/"
+      ]
+    },
+    {
+      "categorySlug": "benchtop-spot-welders",
+      "title": "Glitter 801D Benchtop Capacitor Energy Storage Spot Welder, 14.5kW",
+      "brand": "Glitter",
+      "brandCountry": "China",
+      "brandWebsite": "https://glitterwelder.com",
+      "mpn": "801D",
+      "genericName": "Capacitor Energy Storage Spot Welder",
+      "hsnCode": "85152900",
+      "shortDescription": "14.5 kW benchtop farad-capacitor spot welder supporting 0.05-0.3 mm pure nickel and 0.1-0.4 mm nickel-plated steel without tripping mains.",
+      "keyFeatures": [
+        "14.5 kW peak pulse power, farad capacitor energy storage",
+        "0.05 - 0.3 mm pure nickel & 0.1 - 0.4 mm nickel-plated steel",
+        "Supports 0.05 - 0.15 mm aluminum-nickel LFP terminal welding"
+      ],
+      "specs": {
+        "automation": "semi-automatic",
+        "cell type": ["cylindrical", "prismatic"],
+        "welding method": "capacitor",
+        "max nickel thickness (mm)": 0.3
+      },
+      "sourceLinks": [
+        "https://glitterwelder.com/glitter-801d-battery-spot-welder-capacitor-energy-storage-pulse-welding-machine/"
+      ]
+    },
+    {
+      "categorySlug": "benchtop-spot-welders",
+      "title": "Glitter 811A Industrial 36kW 6000A Capacitor Spot Welder, 0.5mm",
+      "brand": "Glitter",
+      "brandCountry": "China",
+      "brandWebsite": "https://glitterwelder.com",
+      "mpn": "811A",
+      "genericName": "Industrial Capacitor Spot Welder",
+      "hsnCode": "85152900",
+      "shortDescription": "36 kW (720 J / 6000 A) industrial supercapacitor spot welder capable of welding up to 0.5 mm pure nickel and 0.3 mm pure copper.",
+      "keyFeatures": [
+        "36 kW peak pulse power, 6000 A max current, 720 J energy",
+        "Up to 0.5 mm pure nickel & 0.3 mm pure copper (with flux)",
+        "Wide AC 100-240 V input; 0-99 digital energy levels"
+      ],
+      "specs": {
+        "automation": "semi-automatic",
+        "cell type": ["cylindrical", "prismatic"],
+        "welding method": "capacitor",
+        "max nickel thickness (mm)": 0.5
+      },
+      "sourceLinks": [
+        "https://glitterwelder.com/glitter-811a-battery-spot-welder-capacitor-energy-storage-pulse-welding-machine-industrial-intelligent-spot-welder-specially-designed-for-welding-copper-aluminum-and-nickel-conversion/"
+      ]
+    },
+    {
+      "categorySlug": "pneumatic-spot-welding-machines",
+      "title": "Tmax Pneumatic Double-Point Battery Pack Spot Welding Machine",
+      "brand": "Tmax",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.tmaxcn.com",
+      "mpn": "TMAX-ARP30",
+      "genericName": "Pneumatic Battery Spot Welder",
+      "hsnCode": "85152190",
+      "shortDescription": "Compressed-air pneumatic battery spot welder with independent dual-needle force adjustment for repeatable cylindrical module assembly.",
+      "keyFeatures": [
+        "0.1 - 0.8 MPa pneumatic head pressure control",
+        "Microcontroller current adjustment (0-99%)",
+        "Supports 0.02 - 0.5 mm Ni/Cu/Al tab welding"
+      ],
+      "specs": {
+        "automation": "semi-automatic",
+        "cell type": ["cylindrical"],
+        "welding method": "AC transformer",
+        "max nickel thickness (mm)": 0.5
+      },
+      "sourceLinks": [
+        "https://www.tmaxcn.com/spot-welding-machine_sp"
+      ]
+    },
+    {
+      "categorySlug": "automatic-laser-welding-machines",
+      "title": "Tmax 1500W/2000W Automatic Battery Tab & Cap Laser Welding Machine",
+      "brand": "Tmax",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.tmaxcn.com",
+      "mpn": "TMAX-LW-2000",
+      "genericName": "Battery Laser Welding Machine",
+      "hsnCode": "85158090",
+      "shortDescription": "Fiber laser workstation (1500 W / 2000 W) with water chiller and CNC gantry strokes (800 x 600 mm) for aluminum/copper busbar welding.",
+      "keyFeatures": [
+        "1500 W / 2000 W fiber laser source for Al/Cu busbars",
+        "800 mm x 600 mm axis stroke with industrial water chiller"
+      ],
+      "specs": {
+        "automation": "fully automatic",
+        "cell type": ["cylindrical", "prismatic"],
+        "welding method": "laser"
+      },
+      "sourceLinks": [
+        "https://www.tmaxcn.com/laser-welder_c223"
+      ]
+    },
+    {
+      "categorySlug": "cell-sorting-machines",
+      "title": "Tmax Automatic Multi-Channel Cylindrical Cell Sorting Machine",
+      "brand": "Tmax",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.tmaxcn.com",
+      "mpn": "TMAX-FN",
+      "genericName": "Automatic Cell Sorting Machine",
+      "hsnCode": "90303900",
+      "shortDescription": "High-speed PLC + PC cylindrical cell sorter (18650/21700/26650/32650) grading by OCV and AC internal resistance at >= 80 PPM.",
+      "keyFeatures": [
+        ">= 80 PPM (~5000 cells/hr) OCV + ACIR automatic sorting",
+        "Supports 18650, 21700, 26650, and 32650 cells",
+        "AC 220V ~850 W; 0.5-1.0 MPa air supply; weight ~280 kg"
+      ],
+      "specs": {
+        "automation": "fully automatic",
+        "cell type": ["cylindrical"],
+        "Weight": 280000,
+        "Dimensions": "1320 x 880 x 1450 mm"
+      },
+      "sourceLinks": [
+        "https://www.tmaxcn.com/products_23"
+      ]
+    },
+    {
+      "categorySlug": "electrode-coating-machines",
+      "title": "Tmax Continuous Roll-to-Roll Electrode Coating Machine",
+      "brand": "Tmax",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.tmaxcn.com",
+      "mpn": "TMAX-JCT-150",
+      "genericName": "Electrode Coating Machine",
+      "hsnCode": "84798999",
+      "shortDescription": "Slot-die / transfer roll-to-roll electrode coater with integrated drying oven zones for pilot cathode/anode slurry manufacturing.",
+      "keyFeatures": [
+        "Slot-die or transfer roll coating onto Al/Cu foils",
+        "Dimensions ~1800 x 350 x 580 mm, net weight ~130 kg",
+        "CE certified continuous/intermittent coating"
+      ],
+      "specs": {
+        "automation": "fully automatic",
+        "Weight": 130000,
+        "Dimensions": "1800 x 350 x 580 mm"
+      },
+      "sourceLinks": [
+        "https://www.tmaxcn.com/continuous-roll-to-roll-coating-machine-for-lithium-battery-electrode-making-with-optional-length-oven_p1927.html",
+        "https://www.tmaxcn.com/laboratory-slot-die-coating-machine-for-battery-electrode-coating_p3777.html"
+      ]
+    },
+    {
+      "categorySlug": "formation-grading-systems",
+      "title": "Tmax Multi-Channel Cell Formation & Capacity Grading Cabinet",
+      "brand": "Tmax",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.tmaxcn.com",
+      "mpn": "TMAX-EF128",
+      "genericName": "Cell Formation Grading System",
+      "hsnCode": "90303900",
+      "shortDescription": "True 4-wire formation and capacity grading cabinet (128-512 channels) with pneumatic cell clamping for 50-220 mm cells.",
+      "keyFeatures": [
+        "128 to 512 independent 4-wire charge/discharge channels",
+        "Pneumatic press clamping for 50-220 mm cells"
+      ],
+      "specs": {
+        "automation": "fully automatic",
+        "cell type": ["cylindrical", "prismatic"]
+      },
+      "sourceLinks": [
+        "https://www.tmaxcn.com/cell-grading-machine_sp"
+      ]
+    },
+    {
+      "categorySlug": "coin-cell-lab-equipment",
+      "title": "MTI Corp MSK-110 Hydraulic Coin Cell Crimping Machine (8 Ton)",
+      "brand": "MTI Corp",
+      "brandCountry": "USA",
+      "brandWebsite": "https://mtixtl.com",
+      "mpn": "MSK-110",
+      "genericName": "Hydraulic Coin Cell Crimper",
+      "hsnCode": "84798999",
+      "shortDescription": "Compact laboratory hydraulic crimper exerting up to 8 metric tons for CR2032/CR2025/CR2016 coin cell sealing inside gloveboxes.",
+      "keyFeatures": [
+        "Up to 8 metric tons hydraulic sealing pressure",
+        "Standard CR2032/2025/2016 dies (optional CR2450)",
+        "Fits standard laboratory gloveboxes"
+      ],
+      "specs": {
+        "automation": "manual"
+      },
+      "sourceLinks": [
+        "https://mtixtl.com/en-internon/products/msk-110"
+      ]
+    },
+    {
+      "categorySlug": "cylindrical-cell-pack-lines",
+      "title": "Gelon LIB Turnkey Cylindrical Cell & Battery Pack Assembly Line",
+      "brand": "Gelon LIB",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.gelon-lib.com",
+      "mpn": "GL-CYL-LINE",
+      "genericName": "Cylindrical Battery Assembly Line",
+      "hsnCode": "84798999",
+      "shortDescription": "Integrated R&D, pilot, and factory assembly line systems from Shandong Gelon LIB covering cylindrical cell and pack manufacturing.",
+      "keyFeatures": [
+        "Covers cylindrical, coin, and pouch manufacturing & pack lines",
+        "Layout engineering and pilot equipment packages"
+      ],
+      "specs": {
+        "automation": "fully automatic",
+        "cell type": ["cylindrical"]
+      },
+      "sourceLinks": [
+        "https://www.gelon-lib.com/supplier-3648380-battery-manufacturing-machine"
+      ]
+    }
+  ]
+}

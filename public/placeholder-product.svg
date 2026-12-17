@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Product image coming soon">
+  <rect width="800" height="800" fill="#f3f5f8"/>
+  <rect x="160" y="180" width="480" height="360" rx="24" fill="#ffffff" stroke="#d5dce6" stroke-width="4"/>
+  <path d="M240 460l96-112 88 92 64-72 72 92H240z" fill="#d9e2ef"/>
+  <circle cx="316" cy="284" r="32" fill="#d9e2ef"/>
+  <text x="400" y="616" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="28" font-weight="600" fill="#475569">Image coming soon</text>
+</svg>

@@ -1,0 +1,230 @@
+{
+  "products": [
+    {
+      "categorySlug": "home-inverters",
+      "title": "Luminous Zelio+ 1100 900VA Pure Sine Wave Home Inverter",
+      "brand": "Luminous",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.luminousindia.com",
+      "mpn": "ZELIO-PLUS-1100",
+      "genericName": "Pure Sine Wave Home Inverter",
+      "hsnCode": "85044090",
+      "shortDescription": "32-bit DSP pure sine wave home UPS rated 900 VA (756 W max bulb load) on a single 12 V tubular, flat-plate, or SMF battery with intelligent backup-time display.",
+      "keyFeatures": [
+        "900 VA rated capacity (756 W max bulb load) running on 1 x 12 V battery",
+        "Pure Sine Wave 32-bit DSP inverter with UPS (180-260 V) and Eco regulation modes",
+        "Digital backup-time display and MCB protection"
+      ],
+      "specs": {
+        "voltage": 12,
+        "power (W)": 756
+      },
+      "sourceLinks": [
+        "https://www.luminousindia.com/home-inverters/zelio-1100"
+      ]
+    },
+    {
+      "categorySlug": "home-inverters",
+      "title": "Luminous Eco Volt Neo 850 Pure Sine Wave Home Inverter",
+      "brand": "Luminous",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.luminousindia.com",
+      "mpn": "ECO-VOLT-NEO-850",
+      "genericName": "Pure Sine Wave Home Inverter",
+      "hsnCode": "85044090",
+      "shortDescription": "Microprocessor-controlled pure sine wave home inverter featuring Adaptive Battery Charging Control (ABCC) for extended battery life.",
+      "keyFeatures": [
+        "Pure Sine Wave output with Adaptive Battery Charging Control (ABCC)"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://www.luminousindia.com/home-inverters/eco-volt-neo-850"
+      ]
+    },
+    {
+      "categorySlug": "home-inverters",
+      "title": "Microtek Heavy Duty Jumbo JM SW 3000/24V Pure Sine Inverter",
+      "brand": "Microtek",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.microtek.in",
+      "mpn": "JM-SW-3000-24V",
+      "genericName": "High-Capacity Home/Commercial Inverter",
+      "hsnCode": "85044090",
+      "shortDescription": "2.5 kVA / 2000 W 24 V heavy-duty DSC-controlled pure sine wave UPS designed for air-conditioning, water motors, and commercial backup loads.",
+      "keyFeatures": [
+        "2.5 kVA / 2000 W heavy-duty pure sine wave capacity on 24 V battery bank",
+        "Boost PWM multistage ATM charging with static LCD status panel and thermal/overload safeguards"
+      ],
+      "specs": {
+        "voltage": 24,
+        "power (W)": 2000
+      },
+      "sourceLinks": [
+        "https://www.microtek.in/product/power-backup-solutions/best-home-ups-india/listing/jumbo-home-ups-model-jm-sw-300024v-working-power-25kva2000w"
+      ]
+    },
+    {
+      "categorySlug": "lithium-inverters",
+      "title": "Luminous Li-ON 1250 1100VA Integrated 1280Wh Lithium Inverter",
+      "brand": "Luminous",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.luminousindia.com",
+      "mpn": "LI-ON-1250",
+      "genericName": "Integrated Lithium Home Inverter",
+      "hsnCode": "85044090",
+      "shortDescription": "All-in-one 1100 VA / ~880 W pure sine wave inverter with built-in 1280 Wh lithium-ion battery and BMS eliminating external acid batteries.",
+      "keyFeatures": [
+        "1100 VA (1.1 kVA, ~880 W load) Pure Sine Wave output",
+        "Built-in 1280 Wh lithium-ion battery pack with intelligent BMS",
+        "Compact wall/floor unit offering 3x faster charging than lead-acid batteries"
+      ],
+      "specs": {
+        "voltage": 12,
+        "power (W)": 880
+      },
+      "sourceLinks": [
+        "https://www.luminousindia.com/home-inverters/li-1250"
+      ]
+    },
+    {
+      "categorySlug": "online-ups",
+      "title": "Microtek Max+ 3KVA 72V High-Frequency Double-Conversion Online UPS",
+      "brand": "Microtek",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.microtek.in",
+      "mpn": "MAX-PLUS-3KVA-72V",
+      "genericName": "Online Double-Conversion UPS",
+      "hsnCode": "85044090",
+      "shortDescription": "3 kVA IGBT double-conversion Online UPS delivering pure sine wave output (< 3% THD linear loads) across a wide 110 V-300 V input window on a 72 V DC battery bus.",
+      "keyFeatures": [
+        "True double-conversion IGBT topology delivering zero transfer time and < 3% THD",
+        "72 V DC external battery bus with wide 110 V-300 V AC input voltage acceptance"
+      ],
+      "specs": {
+        "voltage": 72
+      },
+      "sourceLinks": [
+        "https://www.microtek.in/product/critical-power-backup-solution/online-ups/listing/on-line-ups-3kva-1ph1ph-72v-ib-max"
+      ]
+    },
+    {
+      "categorySlug": "online-ups",
+      "title": "Eaton 9E-IN 6-10kW Double-Conversion Online UPS",
+      "brand": "Eaton",
+      "brandCountry": "Ireland",
+      "brandWebsite": "https://www.eaton.com",
+      "mpn": "9E-IN-6-10KW",
+      "genericName": "Industrial Online UPS",
+      "hsnCode": "85044090",
+      "shortDescription": "Industrial true online double-conversion UPS featuring 100-300 V wide input window, ~0.99 input PF, conformal-coated PCBA, OVCD, and up to 98% ECO efficiency.",
+      "keyFeatures": [
+        "Online double-conversion topology with ~0.99 active input PF and up to 98% ECO efficiency",
+        "100-300 V / 110-300 V harsh-grid window with Over Voltage Cut-Off Device (OVCD) and conformal-coated PCBA"
+      ],
+      "specs": {
+        "efficiency (%)": 98
+      },
+      "sourceLinks": [
+        "https://www.eaton.com/in/en-us/catalog/backup-power-ups-surge-it-power-distribution/eaton-9e-in-online-ups-6-10kw.html"
+      ]
+    },
+    {
+      "categorySlug": "computer-ups",
+      "title": "APC Back-UPS 600VA 360W (BX600C-IN) 3-Socket Desktop UPS",
+      "brand": "APC (Schneider Electric)",
+      "brandCountry": "France",
+      "brandWebsite": "https://www.se.com",
+      "mpn": "BX600C-IN",
+      "genericName": "Desktop Line-Interactive UPS",
+      "hsnCode": "85044090",
+      "shortDescription": "600 VA / 360 W desktop Back-UPS with 145-290 V Automatic Voltage Regulation, 230 V output, 3 India 2/3-pin 6 A sockets, 12 V 7.2 Ah battery, and 255 J surge suppression.",
+      "keyFeatures": [
+        "600 VA / 360 W capacity with 3 battery-backed + surge-protected India 6 A sockets",
+        "145 V-290 V AVR window, 255 J surge rating, ~6 h recharge (12 V 7.2 Ah SLA)"
+      ],
+      "specs": {
+        "power (W)": 360
+      },
+      "sourceLinks": [
+        "https://www.se.com/in/en/product/BX600C-IN/apc-backups-600va-230v-without-auto-shutdown-software-3-india-outlets/"
+      ]
+    },
+    {
+      "categorySlug": "computer-ups",
+      "title": "APC Back-UPS 1100VA 660W (BX1100C-IN / BX1100I-IN) 5-Socket UPS",
+      "brand": "APC (Schneider Electric)",
+      "brandCountry": "France",
+      "brandWebsite": "https://www.se.com",
+      "mpn": "BX1100C-IN",
+      "genericName": "Workstation Line-Interactive UPS",
+      "hsnCode": "85044090",
+      "shortDescription": "1100 VA / 660 W workstation Back-UPS with 145-290 V AVR input, 230 V 50 Hz output, 5 India 6 A sockets, dual 12 V 7.2 Ah SLA batteries, and resettable circuit breaker.",
+      "keyFeatures": [
+        "1100 VA / 660 W output backing 5 India 3-pin 6 A sockets",
+        "145 V-290 V AVR range, 255 J surge suppression, ~6 h recharge (2 x 12 V 7.2 Ah)"
+      ],
+      "specs": {
+        "power (W)": 660
+      },
+      "sourceLinks": [
+        "https://www.se.com/in/en/product/BX1100I-IN/apc-backups-1100va-tower-230v-5-india-3pin-6a-outlets-avr-w-o-auto-shutdown-software/"
+      ]
+    },
+    {
+      "categorySlug": "voltage-stabilizers",
+      "title": "V-Guard VGMW 300 Plus 9A 90V-300V Mainline Voltage Stabilizer",
+      "brand": "V-Guard",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.vguard.in",
+      "mpn": "VGMW-300-PLUS",
+      "genericName": "Mainline Household Voltage Stabilizer",
+      "hsnCode": "90328910",
+      "shortDescription": "9 A metal-cabinet mainline household voltage stabilizer regulating 90 V-300 V AC grids with low/high voltage cut-off, fail-safe circuit, 4-6 s delay, and digital display.",
+      "keyFeatures": [
+        "Wide 90 V-300 V AC input working range at 9 A capacity",
+        "Low/high voltage cut-off, fail-safe circuit protection, and 4-6 s initial turn-on delay"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://www.vguard.in/product-details/vgmw-300-plus-mainline-stabilizers"
+      ]
+    },
+    {
+      "categorySlug": "voltage-stabilizers",
+      "title": "V-Guard Digi 200 6A Smart TV Voltage Stabilizer",
+      "brand": "V-Guard",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.vguard.in",
+      "mpn": "DIGI-200",
+      "genericName": "TV & Home Theatre Voltage Stabilizer",
+      "hsnCode": "90328910",
+      "shortDescription": "6 A primary-switching TV stabilizer regulating 140 V-295 V AC with digital input/output readout, thermal overload, spike protection, and 4-6 s delay.",
+      "keyFeatures": [
+        "140 V-295 V AC operating window (6 A capacity) for large LED/OLED TVs and audio racks",
+        "Thermal overload, spike protection, and 4-6 s start-up delay"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://www.vguard.in/product-details/digi-200"
+      ]
+    },
+    {
+      "categorySlug": "servo-stabilizers",
+      "title": "Microtek Microprocessor Servo Voltage Stabilizer",
+      "brand": "Microtek",
+      "brandCountry": "India",
+      "brandWebsite": "https://microtekpower.com",
+      "mpn": "MICROTEK-SERVO",
+      "genericName": "Servo Voltage Stabilizer",
+      "hsnCode": "90328910",
+      "shortDescription": "Microprocessor-controlled motor-driven variable transformer servo voltage stabilizer for commercial equipment and sensitive AC loads.",
+      "keyFeatures": [
+        "Continuous motor-driven variable transformer voltage regulation with microprocessor control"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://microtekpower.com/servo-stabilizer/"
+      ]
+    }
+  ]
+}

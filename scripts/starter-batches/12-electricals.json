@@ -1,0 +1,245 @@
+{
+  "products": [
+    {
+      "categorySlug": "house-wires",
+      "title": "Finolex FR-LSH 1.5 sq.mm 1100V Single-Core Copper House Wire",
+      "brand": "Finolex Cables",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.finolex.com",
+      "mpn": "FRLSH-1.5SQMM",
+      "genericName": "FR-LSH Insulated Copper House Wire",
+      "hsnCode": "85441190",
+      "shortDescription": "1.5 sq.mm electrolytic bare copper Class 5 flexible single-core house wire rated 1100 V (IS 694 / IS 8130), max 13.3 Ohm/km @ 20 C, ~16 A rating, >29% oxygen index.",
+      "keyFeatures": [
+        "1.5 sq.mm Class 5 multi-strand bare electrolytic copper (max 13.3 Ohm/km @ 20 C)",
+        "PVC Type-D FR/FR-LSH insulation rated to 1100 V, min 29% oxygen index, min 250 C temp index",
+        "Conforms to IS 694:2010 and IS 8130"
+      ],
+      "specs": {
+        "voltage": 1100
+      },
+      "sourceLinks": [
+        "https://www.finolex.com/UploadedDocs/FRLSH.pdf",
+        "https://www.finolex.com/UploadedDocs/FR_Gold.pdf"
+      ]
+    },
+    {
+      "categorySlug": "house-wires",
+      "title": "Polycab FR-LSH 1100V Annealed Electrolytic Copper House Wire",
+      "brand": "Polycab",
+      "brandCountry": "India",
+      "brandWebsite": "https://polycab.com",
+      "mpn": "POLYCAB-FRLSH-HW",
+      "genericName": "FR-LSH Building Wire",
+      "hsnCode": "85441190",
+      "shortDescription": "1100 V AC PVC Type-D FR-LSH single-core annealed electrolytic copper building wire conforming to IS 694, IS 8130, IEC 60332-1, and ASTM D 2843 (>29% O2 index).",
+      "keyFeatures": [
+        "1100 V AC rated annealed electrolytic copper (IS 8130 Class 2/5) with Type-D FR-LSH PVC",
+        "Oxygen index > 29%; compliant with IS 694, IS 5831, IEC 60332-1, IEC 60754-1, and ASTM D 2843"
+      ],
+      "specs": {
+        "voltage": 1100
+      },
+      "sourceLinks": [
+        "https://cms.polycab.com/media/l4roi0wr/ishw00110_ds_01.pdf",
+        "https://cms.polycab.com/media/g2zdkhsd/ldis09cyuayf001c006sd002s_spec_01.pdf"
+      ]
+    },
+    {
+      "categorySlug": "modular-switches",
+      "title": "Legrand Mylinc 16A SP 1-Way 1-Module Modular Switch",
+      "brand": "Legrand",
+      "brandCountry": "France",
+      "brandWebsite": "https://www.legrand.co.in",
+      "mpn": "MYLINC-16A-1M",
+      "genericName": "Modular Electrical Switch",
+      "hsnCode": "85365090",
+      "shortDescription": "16 AX / 230 V AC ISI-marked modular switch tested to 100,000 cycles, 850 C glow-wire self-extinguishing polycarbonate body, silver-plated brass contacts, LINC-LOC mount.",
+      "keyFeatures": [
+        "16 AX at 230 V AC, tested for 100,000 operations (IS 3854 / ISI marked)",
+        "Self-extinguishing polycarbonate (850 C glow-wire tested), silver-plated brass contacts, LINC-LOC alignment"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://shop.legrand.co.in/mylinc-16a-switch-sp-1-way-1-module-white",
+        "https://www.legrand.co.in/mylinc"
+      ]
+    },
+    {
+      "categorySlug": "modular-switches",
+      "title": "Havells Crabtree Architectural Modular Switch Series",
+      "brand": "Havells",
+      "brandCountry": "India",
+      "brandWebsite": "https://havells.com",
+      "mpn": "CRABTREE-MODULAR",
+      "genericName": "Premium Modular Switch Series",
+      "hsnCode": "85365090",
+      "shortDescription": "Crabtree residential and commercial modular switches with safety shutters, silver-alloy contacts, and fire-retardant polycarbonate housings.",
+      "keyFeatures": [
+        "High-grade polycarbonate housings with safety shutters and silver-alloy contacts"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://havells.com/media/wysiwyg/Brochure-and-pricelist/Switches/Havells_Crabtree_Switches.pdf"
+      ]
+    },
+    {
+      "categorySlug": "modular-switches",
+      "title": "Havells REO Modular Residential Switch Range",
+      "brand": "REO (Havells)",
+      "brandCountry": "India",
+      "brandWebsite": "https://havells.com",
+      "mpn": "REO-MODULAR",
+      "genericName": "Residential Modular Switch",
+      "hsnCode": "85365090",
+      "shortDescription": "BIS-compliant REO modular switches engineered by Havells for dependable residential and commercial wiring installations.",
+      "keyFeatures": [
+        "BIS-compliant residential wiring device series from Havells"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://havells.com/reo/switches.html"
+      ]
+    },
+    {
+      "categorySlug": "mcbs",
+      "title": "Schneider Electric Acti9 xC60 1P C-Curve 10A MCB",
+      "brand": "Schneider Electric",
+      "brandCountry": "France",
+      "brandWebsite": "https://eshop.se.com",
+      "mpn": "ACTI9-XC60-1P-C10A",
+      "genericName": "Miniature Circuit Breaker (MCB)",
+      "hsnCode": "85362020",
+      "shortDescription": "Single-pole 10 A C-curve DIN-rail MCB conforming to IS/IEC 60898-1 (10 kA breaking capacity) with low-voltage biconnect tunnel terminals.",
+      "keyFeatures": [
+        "10 A rated current, C-curve magnetic trip (5-10 In), 1-Pole DIN mount",
+        "10 kA breaking capacity per IS/IEC 60898-1 with biconnect tunnel terminals"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://eshop.se.com/in/acti9-xc60-1p-c-10a-mcb-is-iec-60898-1.html"
+      ]
+    },
+    {
+      "categorySlug": "mcbs",
+      "title": "Legrand DX3 SP C-Curve 16A AC Miniature Circuit Breaker",
+      "brand": "Legrand",
+      "brandCountry": "France",
+      "brandWebsite": "https://shop.legrand.co.in",
+      "mpn": "DX3-SP-C16A",
+      "genericName": "Miniature Circuit Breaker (MCB)",
+      "hsnCode": "85362020",
+      "shortDescription": "Legrand DX3 single-pole C16 (16 A) AC MCB for overcurrent and short-circuit protection in distribution boards.",
+      "keyFeatures": [
+        "Single-pole 16 A C-curve AC protection breaker for residential/commercial DBs"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://shop.legrand.co.in/sp-c16a-ac-mcb"
+      ]
+    },
+    {
+      "categorySlug": "rccbs",
+      "title": "Schneider Electric Acti9 iID DIN-Rail Residual Current Circuit Breaker",
+      "brand": "Schneider Electric",
+      "brandCountry": "France",
+      "brandWebsite": "https://www.se.com",
+      "mpn": "ACTI9-IID",
+      "genericName": "Residual Current Circuit Breaker (RCCB)",
+      "hsnCode": "85362090",
+      "shortDescription": "2P / 4P Acti9 iID DIN-rail RCCB up to 100 A providing earth-leakage shock protection and VisiTrip mechanical fault indication.",
+      "keyFeatures": [
+        "Earth-leakage shock protection in 2P/4P frames up to 100 A",
+        "VisiTrip front window for rapid fault identification"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://www.se.com/in/en/product-range/7559-acti-9-iid/"
+      ]
+    },
+    {
+      "categorySlug": "distribution-boards",
+      "title": "Havells X7 TPN Double Door Metal Distribution Board",
+      "brand": "Havells",
+      "brandCountry": "India",
+      "brandWebsite": "https://havells.com",
+      "mpn": "DHDPTHODXW04",
+      "genericName": "TPN Double Door Distribution Board",
+      "hsnCode": "85371000",
+      "shortDescription": "CRCA powder-coated sheet steel TPN double-door distribution board conforming to IEC 61439-3, IS 13032, and IS 8623 with raised neutral link and cement guard.",
+      "keyFeatures": [
+        "CRCA powder-painted steel double-door frame rated to 100 A busbar",
+        "IEC 61439-3, IS 13032, IS 8623 compliant with detachable neutral bars and cement guard"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://havells.com/home-electricals/switchgears/distribution-board/x7-dd-db-tpn-dhdpthodxw04.html"
+      ]
+    },
+    {
+      "categorySlug": "led-bulbs",
+      "title": "Philips Ace Saver 9W B22/E27 LED Bulb",
+      "brand": "Philips Lighting (Signify)",
+      "brandCountry": "Netherlands",
+      "brandWebsite": "https://www.lighting.philips.co.in",
+      "mpn": "ACESAVER-9W",
+      "genericName": "9W LED Lamp",
+      "hsnCode": "85395200",
+      "shortDescription": "9 W energy-saving LED bulb offered in B22 bayonet and E27 Edison screw bases for residential and office indoor fixtures.",
+      "keyFeatures": [
+        "9 W everyday indoor LED lamp available in B22 and E27 cap variants"
+      ],
+      "specs": {
+        "power (W)": 9
+      },
+      "sourceLinks": [
+        "https://www.lighting.philips.co.in/consumer/p/led-led-acesaver-9w-cw-b22-sc/8718696544167",
+        "https://www.lighting.philips.co.in/consumer/p/led-acesaver-9w-ww-e27-sc/8718699625719"
+      ]
+    },
+    {
+      "categorySlug": "street-lights",
+      "title": "Crompton 20W Optistar Cool Daylight LED Street Light",
+      "brand": "Crompton",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.crompton.co.in",
+      "mpn": "OPTISTAR-20W-CDL",
+      "genericName": "20W LED Street Light",
+      "hsnCode": "94054290",
+      "shortDescription": "20 W Cool Daylight (6500 K) die-cast aluminum LED street light featuring IP65/IP66 ingress protection and integrated surge protection.",
+      "keyFeatures": [
+        "20 W Cool Daylight outdoor LED street light in die-cast aluminum housing",
+        "IP65/IP66 weather resistance and built-in surge protection"
+      ],
+      "specs": {
+        "power (W)": 20,
+        "IP rating": "IP65"
+      },
+      "sourceLinks": [
+        "https://www.crompton.co.in/products/20w-optistar-led-street-light-cdl"
+      ]
+    },
+    {
+      "categorySlug": "insulation-tapes",
+      "title": "3M Scotch Super 33+ Vinyl Electrical Insulation Tape (7 mil)",
+      "brand": "3M",
+      "brandCountry": "United States",
+      "brandWebsite": "https://www.3mindia.in",
+      "mpn": "SUPER-33-PLUS",
+      "genericName": "All-Weather Vinyl Electrical Tape",
+      "hsnCode": "39191000",
+      "shortDescription": "7 mil (0.178 mm) elastomeric PVC primary electrical insulation tape rated up to 600 V UL / 1000 V CSA across -18 C to +105 C with UV, acid, and abrasion resistance.",
+      "keyFeatures": [
+        "7 mil (0.178 mm) elastic PVC backing with non-corrosive rubber-resin adhesive",
+        "UL 510 listed (600 V) & CSA certified (1000 V); rated -18 C to +105 C, flame-retardant & RoHS"
+      ],
+      "specs": {
+        "voltage": 600
+      },
+      "sourceLinks": [
+        "https://multimedia.3m.com/mws/media/104792O/scotch-super-33-vinyl-electrical-tape-pdf-27-3kb.pdf",
+        "https://www.3mindia.in/3M/en_IN/p/dc/v000084936/"
+      ]
+    }
+  ]
+}

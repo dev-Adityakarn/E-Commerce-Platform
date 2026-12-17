@@ -1,0 +1,397 @@
+{
+  "products": [
+    {
+      "categorySlug": "topcon-solar-panels",
+      "title": "Waaree Elite WEL-EPD 565W-600W N-Type TOPCon Bifacial Solar Panel",
+      "brand": "Waaree Energies",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.waaree.com",
+      "mpn": "WEL-EPD-565-600",
+      "genericName": "N-Type TOPCon Bifacial Solar Module",
+      "hsnCode": "85414300",
+      "shortDescription": "144-cell M10 N-type TOPCon dual-glass bifacial PV module spanning 565 Wp-600 Wp bins with up to 23.23% efficiency, 2278x1134x33 mm frame, and 32.5 kg weight.",
+      "keyFeatures": [
+        "144 half-cut N-Type TOPCon cells rated 565 Wp to 600 Wp (up to 23.23% efficiency)",
+        "Dual-glass framed bifacial build (2 mm front / 2 mm back semi-tempered glass)",
+        "Dimensions 2278 x 1134 x 33 mm, weight 32.5 kg, -0.30 %/C Pmax temperature coefficient",
+        "12-year product warranty and 30-year linear power output warranty"
+      ],
+      "specs": {
+        "power (W)": 600,
+        "efficiency (%)": 23.23,
+        "weight (kg)": 32.5,
+        "dimensions": "2278 x 1134 x 33 mm"
+      },
+      "sourceLinks": [
+        "https://www.waaree.com/upload/media/elite_series_bin_08_565_600_wel_epd_565_600_144_bin_hc_09_03012025_1756378918.pdf"
+      ]
+    },
+    {
+      "categorySlug": "mono-perc-solar-panels",
+      "title": "Adani Solar Eternal Shine 540Wp P-Type Mono PERC Solar Panel",
+      "brand": "Adani Solar",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.adanisolar.com",
+      "mpn": "ETERNAL-SHINE-540",
+      "genericName": "Mono PERC Solar Module",
+      "hsnCode": "85414300",
+      "shortDescription": "144 half-cut cell Ga-doped multi-busbar 540 Wp Mono PERC solar module delivering ~21.00% efficiency with 12-year product warranty.",
+      "keyFeatures": [
+        "540 Wp nominal output from 144 half-cut MBB Ga-doped P-Type PERC cells",
+        "Module efficiency ~21.00% with 12-year product and 25-30 year performance warranty"
+      ],
+      "specs": {
+        "power (W)": 540,
+        "efficiency (%)": 21
+      },
+      "sourceLinks": [
+        "https://www.adanisolar.com/-/media/project/adanisolar/downloads/pdf/datasheet2/de852bd0-b865-4d1d-b66e-2782334da624.pdf"
+      ]
+    },
+    {
+      "categorySlug": "bifacial-solar-panels",
+      "title": "Vikram Solar Paradea Bifacial Dual-Glass Solar Module",
+      "brand": "Vikram Solar",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.vikramsolar.com",
+      "mpn": "PARADEA-BIFACIAL",
+      "genericName": "Bifacial Solar Panel",
+      "hsnCode": "85414300",
+      "shortDescription": "Multi-busbar dual-glass bifacial solar PV module by Vikram Solar engineered for higher utility and C&I energy yield.",
+      "keyFeatures": [
+        "Glass-glass multi-busbar bifacial architecture for rear-side albedo energy harvest"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://www.vikramsolar.com/pv-modules/paradea/"
+      ]
+    },
+    {
+      "categorySlug": "bifacial-solar-panels",
+      "title": "Tata Power Solar Dual-Glass Bifacial PV Module Series",
+      "brand": "Tata Power Solar",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.tatapower.com",
+      "mpn": "TPS-BIFACIAL",
+      "genericName": "Bifacial Solar Panel",
+      "hsnCode": "85414300",
+      "shortDescription": "Tata Power Solar commercial and utility dual-glass bifacial solar photovoltaic module family.",
+      "keyFeatures": [
+        "Engineered by Tata Power Solar manufacturing for ground-mount and elevated rooftops"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://www.tatapower.com/solar-manufacturing/bifacial-modules-flyer.pdf"
+      ]
+    },
+    {
+      "categorySlug": "on-grid-solar-inverters",
+      "title": "Sungrow SG3.0RS 3kW Single-Phase Grid-Tied Solar Inverter",
+      "brand": "Sungrow",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.sungrowpower.com",
+      "mpn": "SG3.0RS",
+      "genericName": "Single-Phase On-Grid String Inverter",
+      "hsnCode": "85044090",
+      "shortDescription": "3000 W / 3000 VA residential single-phase on-grid solar inverter with 2 MPPTs (40-560 V), 600 V max DC, 97.8% max efficiency, Type II DC/AC SPD, AFCI, and IP65 housing.",
+      "keyFeatures": [
+        "3000 W rated AC output with 4.5 kWp max recommended PV array and 2 independent MPPTs",
+        "40 V-560 V wide MPPT voltage range (50 V start-up), 600 V max DC, 32 A max input current",
+        "97.8%-97.9% max efficiency, IP65 enclosure, Type II DC/AC SPD, built-in AFCI and PID Zero"
+      ],
+      "specs": {
+        "power (W)": 3000,
+        "efficiency (%)": 97.9,
+        "IP rating": "IP65"
+      },
+      "sourceLinks": [
+        "https://www.sungrowpower.com/in/en/products/string-inverter/b-sg3-0rs-l"
+      ]
+    },
+    {
+      "categorySlug": "on-grid-solar-inverters",
+      "title": "Havells Enviro GT Grid-Tie Solar String Inverter",
+      "brand": "Havells",
+      "brandCountry": "India",
+      "brandWebsite": "https://havells.com",
+      "mpn": "ENVIRO-GT",
+      "genericName": "On-Grid Solar Inverter",
+      "hsnCode": "85044090",
+      "shortDescription": "Havells Enviro GT transformerless grid-tie residential and commercial solar string inverter series.",
+      "keyFeatures": [
+        "Grid-synchronized transformerless string inverter compliant with Indian rooftop net-metering standards"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://havells.com/media/wysiwyg/Manuals/Solar_Grid-Tie_Inverter.pdf"
+      ]
+    },
+    {
+      "categorySlug": "off-grid-solar-inverters",
+      "title": "Growatt SPF 5000 ES 5kW 48V Off-Grid Solar Inverter",
+      "brand": "Growatt",
+      "brandCountry": "China",
+      "brandWebsite": "https://en.growatt.com",
+      "mpn": "SPF-5000-ES",
+      "genericName": "Off-Grid Solar Inverter",
+      "hsnCode": "85044090",
+      "shortDescription": "5000 W / 5000 VA 48 V DC pure sine wave off-grid solar inverter with 5500 W max PV input, 100 A MPPT charger, 80 A AC charger, battery-less mode, and 6-unit parallel scaling.",
+      "keyFeatures": [
+        "5000 W / 5000 VA continuous pure sine output on 48 V DC lithium or lead-acid packs",
+        "120-430 V DC MPPT range (450 V Voc max), 5500 W max PV, 100 A solar + 80 A AC charge",
+        "Can run with or without a battery; scalable up to 6 parallel units (30 kW); 485x330x135 mm, 12 kg"
+      ],
+      "specs": {
+        "voltage": 48,
+        "power (W)": 5000,
+        "weight (kg)": 12,
+        "dimensions": "485 x 330 x 135 mm"
+      },
+      "sourceLinks": [
+        "https://us.growatt.com/products/spf-3000-5000-es"
+      ]
+    },
+    {
+      "categorySlug": "hybrid-solar-inverters",
+      "title": "Deye SUN-3.6K-SG04LP1 3.6kW 48V Hybrid Solar Inverter",
+      "brand": "Deye",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.deyeinverter.com",
+      "mpn": "SUN-3.6K-SG04LP1",
+      "genericName": "Single-Phase Hybrid Solar Inverter",
+      "hsnCode": "85044090",
+      "shortDescription": "3600 W low-voltage (40-60 V) single-phase hybrid inverter featuring dual MPPTs, 120 A battery charge/discharge current, color touch LCD, IP65 body, and 16-unit parallel support.",
+      "keyFeatures": [
+        "3600 W rated output supporting 40 V-60 V Li-ion or lead-acid batteries at up to 120 A",
+        "Dual MPPT trackers handling 4500 W-5200 W PV array input",
+        "IP65 outdoor-rated chassis with color touch LCD and up to 16 parallel units"
+      ],
+      "specs": {
+        "voltage": 48,
+        "power (W)": 3600,
+        "IP rating": "IP65"
+      },
+      "sourceLinks": [
+        "https://www.deyeinverter.com/deyeinverter/2024/02/03/datasheet_sun-3-6k-sg04lp1-au_240203_au.pdf"
+      ]
+    },
+    {
+      "categorySlug": "home-battery-storage",
+      "title": "Tesla Powerwall 3 13.5kWh Integrated Solar & Home Battery",
+      "brand": "Tesla",
+      "brandCountry": "United States",
+      "brandWebsite": "https://www.tesla.com",
+      "mpn": "POWERWALL-3",
+      "genericName": "Home Energy Storage System",
+      "hsnCode": "85076000",
+      "shortDescription": "13.5 kWh AC usable residential battery with integrated solar inverter (up to 6 MPPTs and 20 kW DC solar input), 185 LRA motor start capability, and 4-unit expandability.",
+      "keyFeatures": [
+        "13.5 kWh usable AC battery energy expandable up to 4 units",
+        "Integrated solar inverter supporting up to 20 kW DC solar input across 6 MPPTs",
+        "185 Locked Rotor Amps (LRA) heavy-load starting capability"
+      ],
+      "specs": {
+        "battery capacity (kWh)": 13.5
+      },
+      "sourceLinks": [
+        "https://energylibrary.tesla.com/docs/Public/EnergyStorage/Powerwall/3/Datasheet/en-au/Powerwall-3-Datasheet-AU-EN.pdf"
+      ]
+    },
+    {
+      "categorySlug": "portable-power-stations",
+      "title": "Anker SOLIX C1000 Gen 2 1024Wh LiFePO4 Power Station (2000W)",
+      "brand": "Anker SOLIX",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.ankersolix.com",
+      "mpn": "SOLIX-C1000-GEN2",
+      "genericName": "LiFePO4 Portable Power Station",
+      "hsnCode": "85076000",
+      "shortDescription": "1024 Wh 4000-cycle LFP power station delivering 2000 W continuous AC (3000 W surge), 10 ports, 49-min HyperFlash 1600 W AC charge, 600 W solar input, 10 ms UPS, and 11.3 kg weight.",
+      "keyFeatures": [
+        "1024 Wh LFP battery rated to 4,000 cycles to 80%+ capacity; ~10 ms UPS switchover",
+        "2,000 W continuous AC output (3,000 W peak surge) across 10 total output ports",
+        "1,600 W AC HyperFlash full recharge in ~49 min; 600 W (60 V max) solar in ~1.8 h",
+        "Dimensions 384 x 208 x 244 mm; net weight 11.3 kg"
+      ],
+      "specs": {
+        "power (W)": 2000,
+        "weight (kg)": 11.3,
+        "dimensions": "384 x 208 x 244 mm"
+      },
+      "sourceLinks": [
+        "https://support.ankersolix.com/s/article/What-are-the-basic-specifications-of-Anker-SOLIX-C1000-Gen-2"
+      ]
+    },
+    {
+      "categorySlug": "portable-power-stations",
+      "title": "EcoFlow DELTA 2 1024Wh LiFePO4 Portable Power Station",
+      "brand": "EcoFlow",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.ecoflow.com",
+      "mpn": "DELTA-2",
+      "genericName": "LiFePO4 Portable Power Station",
+      "hsnCode": "85076000",
+      "shortDescription": "1,024 Wh LiFePO4 portable power station supporting 0-80% fast AC charging in ~50 minutes and Wi-Fi/Bluetooth smart monitoring.",
+      "keyFeatures": [
+        "1,024 Wh LiFePO4 battery with 0-80% AC fast charging in ~50 minutes",
+        "Wi-Fi and Bluetooth smart app control"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://www.ecoflow.com/us/delta-2-portable-power-station"
+      ]
+    },
+    {
+      "categorySlug": "portable-power-stations",
+      "title": "Bluetti AC180 1152Wh Portable Power Station (1800W)",
+      "brand": "Bluetti",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.bluettipower.com",
+      "mpn": "AC180",
+      "genericName": "Portable Power Station",
+      "hsnCode": "85076000",
+      "shortDescription": "1,152 Wh portable power station providing 1,800 W continuous pure sine wave AC output (2,700 W Power Lifting) with turbo charging.",
+      "keyFeatures": [
+        "1,152 Wh storage with 1,800 W continuous pure sine wave output (2,700 W Power Lifting)",
+        "High-speed turbo charging for backup and field instrumentation"
+      ],
+      "specs": {
+        "power (W)": 1800
+      },
+      "sourceLinks": [
+        "https://www.bluettipower.com/products/ac180"
+      ]
+    },
+    {
+      "categorySlug": "mppt-charge-controllers",
+      "title": "Victron Energy SmartSolar MPPT 100/30 Solar Charge Controller",
+      "brand": "Victron Energy",
+      "brandCountry": "Netherlands",
+      "brandWebsite": "https://www.victronenergy.com",
+      "mpn": "SCC110030210",
+      "genericName": "MPPT Solar Charge Controller",
+      "hsnCode": "85044090",
+      "shortDescription": "12 V / 24 V auto-select 30 A MPPT solar charge controller supporting 100 V max Voc (440 W / 880 W PV), 98% peak efficiency, built-in Bluetooth, and VE.Direct port.",
+      "keyFeatures": [
+        "12 V / 24 V auto-detect, 30 A rated charge current, 100 V max PV open-circuit voltage",
+        "440 W (12 V) / 880 W (24 V) nominal PV power; 35 A max PV short-circuit current",
+        "98% maximum conversion efficiency with Bluetooth (VictronConnect) and VE.Direct",
+        "Dimensions 130 x 186 x 70 mm, weight 1.3 kg"
+      ],
+      "specs": {
+        "voltage": 24,
+        "efficiency (%)": 98,
+        "weight (kg)": 1.3,
+        "dimensions": "130 x 186 x 70 mm"
+      },
+      "sourceLinks": [
+        "https://www.victronenergy.com/media/pg/Manual_SmartSolar_MPPT_100-30__100-50/en/technical-specifications.html"
+      ]
+    },
+    {
+      "categorySlug": "pwm-charge-controllers",
+      "title": "Luminous SCC 1210NM 10A 12V/24V PWM Solar Charge Controller",
+      "brand": "Luminous",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.luminousindia.com",
+      "mpn": "SCC-1210NM",
+      "genericName": "PWM Solar Charge Controller",
+      "hsnCode": "85044090",
+      "shortDescription": "Automatic 12 V / 24 V 10 A PWM solar charge controller featuring overcharge protection, night reverse-current blocking, and built-in USB port.",
+      "keyFeatures": [
+        "10 A PWM solar regulation with automatic 12 V / 24 V battery detection",
+        "Overcharge and night reverse-current protection plus integrated USB output"
+      ],
+      "specs": {
+        "voltage": 24
+      },
+      "sourceLinks": [
+        "https://www.luminousindia.com/solar-charge-controllers-retrofits/all-products"
+      ]
+    },
+    {
+      "categorySlug": "solar-water-pumps",
+      "title": "Shakti Pumps Stainless Steel Solar Water Pump System",
+      "brand": "Shakti Pumps",
+      "brandCountry": "India",
+      "brandWebsite": "https://shaktipumps.com",
+      "mpn": "SHAKTI-SOLAR-PUMP",
+      "genericName": "Solar Submersible/Surface Water Pump",
+      "hsnCode": "84137010",
+      "shortDescription": "100% stainless steel hydraulic solar water pump set with dedicated soft-start DC/AC solar controller offering dry-run, overload, and short-circuit protections.",
+      "keyFeatures": [
+        "100% stainless steel pump hydraulic assembly for corrosion-free agricultural discharge",
+        "Soft-start DC/AC controller with dry-run, overload, short-circuit, and overheat protections"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://shaktipumps.com/wp-content/uploads/2025/04/Shakti_Solar_leaflet_English_L7_21Sept2023.pdf",
+        "https://shaktipumps.com/wp-content/uploads/2025/09/FINAL_Solar-DCSMP-Catalog_L9_08-Jul-2025.pdf"
+      ]
+    },
+    {
+      "categorySlug": "solar-street-lights",
+      "title": "Signify Philips SmartBright BRP110 G2 All-in-One Solar Street Light",
+      "brand": "Philips (Signify)",
+      "brandCountry": "Netherlands",
+      "brandWebsite": "https://www.signify.com",
+      "mpn": "BRP110-G2",
+      "genericName": "All-in-One Solar Street Light",
+      "hsnCode": "94054290",
+      "shortDescription": "All-in-one solar LED street luminaire combining MPPT controller, replaceable 2000-cycle LiFePO4 battery, 150-185 lm/W LED engine (5700K, CRI > 70), and microwave sensor.",
+      "keyFeatures": [
+        "Integrated luminaire, MPPT solar controller, PV panel, and replaceable LiFePO4 battery (~2,000 cycles)",
+        "150-185 lm/W LED efficacy at ~5700K (CRI > 70); independently tilt-able module",
+        "Microwave motion sensor, 500-hour salt-spray compliance, 0 C to +50 C operation"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://www.signify.com/api/assets/v1/file/Signify/content/LP_CF_8001992_EU.en_AA.PROF.CF/Localized_commercial_leaflet_SmartBright_All_in_one_Solar_Street_Light_en_AA.pdf"
+      ]
+    },
+    {
+      "categorySlug": "solar-dc-cables",
+      "title": "Polycab H1Z2Z2-K 1.5kV DC Electron-Beam Cross-Linked Solar Cable",
+      "brand": "Polycab",
+      "brandCountry": "India",
+      "brandWebsite": "https://polycab.com",
+      "mpn": "SOLAR-H1Z2Z2-K",
+      "genericName": "1.5kV DC Photovoltaic Cable",
+      "hsnCode": "85444999",
+      "shortDescription": "BS EN 50618 / TUV-approved electron-beam cross-linked halogen-free flame-retardant solar DC cable rated to 1.5 kV DC for string-to-AJB runs.",
+      "keyFeatures": [
+        "Rated 1.5 kV DC per BS EN 50618 (H1Z2Z2-K) and TUV photovoltaic standards",
+        "Electron-beam cross-linked (EBXL), UV-resistant, halogen-free flame-retardant insulation"
+      ],
+      "specs": {
+        "voltage": 1500
+      },
+      "sourceLinks": [
+        "https://cms.polycab.com/media/4w5lnkuy/solar-cable.pdf"
+      ]
+    },
+    {
+      "categorySlug": "mc4-connectors",
+      "title": "Staubli Original MC4 PV Cable Coupler (1100V/1500V DC)",
+      "brand": "Staubli",
+      "brandCountry": "Switzerland",
+      "brandWebsite": "https://www.staubli.com",
+      "mpn": "SOL-MC4",
+      "genericName": "MC4 Photovoltaic Connector",
+      "hsnCode": "85366990",
+      "shortDescription": "Original Staubli MC4 PV coupler using MULTILAM contacts rated to 1100 V DC IEC (1500 V DC UL), < 0.25 mOhm resistance, IP68 when mated, and up to 10 mm2 conductors.",
+      "keyFeatures": [
+        "Rated to 1100 V DC (IEC) / 1500 V DC (UL) using MULTILAM contact technology",
+        "Contact resistance < 0.25 mOhm; supports conductor cross-sections up to 10 mm2 (8 AWG)",
+        "IP68 (1 m, 1 h) mated protection; ambient operating range -40 C to +85 C (upper limit 105 C)"
+      ],
+      "specs": {
+        "voltage": 1500,
+        "IP rating": "IP68"
+      },
+      "sourceLinks": [
+        "https://www.staubli.com/content/dam/ecs/catalogs-brochures/RE/SOL-MC4-11014112-en.pdf"
+      ]
+    }
+  ]
+}

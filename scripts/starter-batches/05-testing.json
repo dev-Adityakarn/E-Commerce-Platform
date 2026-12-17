@@ -1,0 +1,104 @@
+{
+  "categoryGroup": "Battery Testing Equipment",
+  "products": [
+    {
+      "categorySlug": "internal-resistance-testers",
+      "title": "Hioki BT3554-50 Battery Internal Resistance & Voltage Tester",
+      "brand": "Hioki",
+      "brandCountry": "Japan",
+      "brandWebsite": "https://www.hioki.com",
+      "mpn": "BT3554-50",
+      "genericName": "AC Internal Resistance Tester",
+      "hsnCode": "90303390",
+      "shortDescription": "Industrial 4-terminal 1 kHz AC battery tester measuring 3 mOhm - 3 Ohm and +/- 60 V DC with PASS/WARN/FAIL diagnosis and 6000-set storage.",
+      "keyFeatures": [
+        "1 kHz AC 4-terminal resistance 3 mOhm to 3 Ohm (1 uOhm resolution)",
+        "DC voltage +/- 6 V to +/- 60 V (+/- 0.08% accuracy)",
+        "6000-record memory & wireless Z3210 GENNECT Cross support"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://www.hioki.com/in-en/products/resistance-meters/battery/id_6828"
+      ]
+    },
+    {
+      "categorySlug": "battery-analyzers-charge-discharge-testers",
+      "title": "Neware BTS4000 Multi-Channel High-Precision Battery Cycler (5V6A)",
+      "brand": "Neware",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.neware.net",
+      "mpn": "BTS4000-5V6A",
+      "genericName": "Multi-Channel Battery Cycler",
+      "hsnCode": "90303900",
+      "shortDescription": "Laboratory 4-range auto-switching battery analyzer delivering +/- 0.05% FS precision and up to 1000 Hz sampling for cycle-life & HPPC testing.",
+      "keyFeatures": [
+        "5 V range with 4 auto-switching current ranges (0.2 mA - 6 A)",
+        "+/- 0.02-0.05% FS accuracy; 16-bit to 24-bit resolution",
+        "Designed for coin, 18650/21700 cylindrical, and pouch cell research"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://www.neware.net/news/neware-battery-test-equipment-manufacturer/230/90.html"
+      ]
+    },
+    {
+      "categorySlug": "battery-load-testers",
+      "title": "ITECH IT8511+ Programmable DC Electronic Load (150W / 120V / 30A)",
+      "brand": "ITECH",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.itechate.com",
+      "mpn": "IT8511+",
+      "genericName": "Programmable DC Electronic Load",
+      "hsnCode": "90303900",
+      "shortDescription": "Benchtop programmable DC electronic load offering CC/CV/CR/CW modes, dedicated battery discharge cutoff mode, and 1 mV / 0.1 mA resolution.",
+      "keyFeatures": [
+        "150 W / 0-120 V / 0-30 A input ratings (1 mV / 0.1 mA resolution)",
+        "CC, CV, CR, CW, and Battery Discharge Test cutoff modes",
+        "OCP, OVP, OPP, OTP, and reverse polarity protections"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://www.itechate.com/uploadfiles/2020/04/202004290928362836.pdf"
+      ]
+    },
+    {
+      "categorySlug": "battery-pack-testers",
+      "title": "UNI-T UT210E True-RMS 100A AC/DC Mini Clamp Meter",
+      "brand": "UNI-T",
+      "brandCountry": "China",
+      "brandWebsite": "https://meters.uni-trend.com",
+      "mpn": "UT210E",
+      "genericName": "AC/DC Battery Clamp Meter",
+      "hsnCode": "90303100",
+      "shortDescription": "True-RMS 2000-count mini AC/DC current clamp meter with ZERO DC current mode, VFC, NCV, and 600 V measurement for EV pack diagnostics.",
+      "keyFeatures": [
+        "2 A / 20 A / 100 A AC & DC current measurement (17 mm jaw)",
+        "600 V AC/DC, 20 MOhm resistance, 20 mF capacitance",
+        "True-RMS, Zero DC mode, VFC, and NCV"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://meters.uni-trend.com/product/ut210-series/"
+      ]
+    },
+    {
+      "categorySlug": "insulation-hi-pot-testers",
+      "title": "Chroma 19032-P 5kV AC / 6kV DC Hipot & Insulation Safety Analyzer",
+      "brand": "Chroma ATE",
+      "brandCountry": "Taiwan",
+      "brandWebsite": "https://www.chromaate.com",
+      "mpn": "19032-P",
+      "genericName": "Electrical Hi-Pot Safety Analyzer",
+      "hsnCode": "90303900",
+      "shortDescription": "500 VA 5-in-1 electrical safety analyzer combining AC/DC Hi-Pot (to 5 kV AC / 6 kV DC), IR to 50+ GOhm, Ground Bond, and Leakage testing.",
+      "keyFeatures": [
+        "0.05-5 kV AC & 0.05-6 kV DC Hi-Pot withstanding test",
+        "Ground Bond up to 30-40 A AC; GFI safety + Flashover ARC detection"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://www.chromaate.com/en/product/electrical_safety_analyzer_19032_629"
+      ]
+    }
+  ]
+}

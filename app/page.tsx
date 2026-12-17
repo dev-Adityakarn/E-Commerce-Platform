@@ -1,85 +1,133 @@
-import { publicPage } from "../lib/seo";
-import { categories, discover } from "../lib/discovery.mjs";
 import Link from "next/link";
+import { preconnect, prefetchDNS } from "react-dom";
+import { redirect } from "next/navigation";
+import {
+  getFooterCategories,
+  getHomeCategorySections,
+  getHomeMerchandisingData,
+} from "../lib/catalog-read.mjs";
+import { publicPage } from "../lib/seo";
+import { getImageBaseUrl, getSiteName } from "../lib/site-config.mjs";
+import { CategoryIconBadge } from "./admin/components/category-icon";
 import { Shell } from "./cart/order-view";
+import { HomeCategoryStrip } from "./components/home-category-strip";
+import { HomeMainCarousel } from "./components/home-main-carousel";
 import { StorefrontFooter } from "./storefront-footer";
 
-import { money } from "../lib/en";
-export async function generateMetadata({searchParams}:{searchParams: Promise<Record<string,unknown>>}) {
+export const dynamic = "force-dynamic";
+
+export async function generateMetadata({
+  searchParams,
+}: {
+  searchParams: Promise<Record<string, unknown>>;
+}) {
   const params = await searchParams;
-  const meta = publicPage("Shop the collection","/","Compare products and delivered prices from participating stores.");
-  if(Object.keys(params).some(key=>!key.startsWith("utm_"))) meta.robots={index:false,follow:true};
+  const siteName = getSiteName();
+  const meta = publicPage(
+    `Shop the collection | ${siteName}`,
+    "/",
+    "Compare products, manufacturers, and delivered prices across India.",
+    { rawTitle: true },
+  );
+  if (Object.keys(params).some((key) => !key.startsWith("utm_") && key !== "ref")) {
+    meta.robots = { index: false, follow: true };
+  }
   return meta;
 }
-const catalogArt:Record<string,number>={"field-notes":0,"tara-flask":1,"aangan-light":2,"safar-pack":3};
+
 export default async function Home({
   searchParams,
 }: {
-  searchParams: Promise<{ q?: string; colour?: string; budget?: string; capacity?: string }>;
+  searchParams: Promise<Record<string, string | string[] | undefined>>;
 }) {
   const params = await searchParams;
-  const value = (x:unknown) => typeof x === "string" ? x : "";
-  const q = value(params.q), colour = value(params.colour), budget = value(params.budget);
-  const capacity = value(params.capacity);
-  const filters = {colour,budget,capacity};
-  const labels = {colour:"Colour",budget:"Max ₹",capacity:"Capacity (ml)"};
-  const [result, shops] = await Promise.all([
-    discover(q, colour, budget, capacity).catch(() => ({state:"failure", products:[]})),
-    categories().catch(() => [])
+  const filterKeys = ["q", "colour", "budget", "capacity", "category"];
+  const hasSearchOrFilter = filterKeys.some((k) => {
+    const v = params[k];
+    return typeof v === "string" && v.trim() !== "";
+  });
+  if (hasSearchOrFilter) {
+    const qs = new URLSearchParams();
+    for (const [k, v] of Object.entries(params)) {
+      if (typeof v === "string" && v.trim() !== "") qs.set(k, v);
+    }
+    redirect(`/search?${qs.toString()}`);
+  }
+
+  const [sections, footerCats, merchandising] = await Promise.all([
+    getHomeCategorySections(),
+    getFooterCategories(),
+    getHomeMerchandisingData(),
   ]);
-  const {products, state} = result;
+  const imageBaseUrl = getImageBaseUrl();
+  if (imageBaseUrl) {
+    prefetchDNS(imageBaseUrl);
+    preconnect(imageBaseUrl);
+  }
+
   return (
-    <Shell home query={q} footer={<StorefrontFooter categories={shops} />}>
-      <nav className="chips" aria-label="Shop categories">
-        {shops.map((c) => (
-          <Link key={c.id} href={"/categories/" + c.id}>
-            {c.name}
+    <Shell home footer={<StorefrontFooter categories={footerCats} />}>
+      <HomeCategoryStrip items={merchandising.stripItems} />
+
+      <HomeMainCarousel slides={merchandising.carouselSlides as never[]} />
+
+      <section className="home-cats" aria-labelledby="home-cats-heading">
+        <div className="home-cats-header">
+          <h2 id="home-cats-heading" className="browse-title">
+            Product Categories
+          </h2>
+          <Link href="/categories" className="home-cats-viewall-top">
+            View all categories →
           </Link>
+        </div>
+
+        {sections.map((group) => (
+          <div key={group.id} className="home-cat-group">
+            <h3 className="home-group-heading">{group.name}</h3>
+            <div className="home-cat-grid">
+              {group.categories.map((cat: {
+                id: string;
+                name: string;
+                icon: string | null;
+                href: string;
+                subcategories: { id: string; name: string; href: string }[];
+              }) => (
+                <article key={cat.id} className="home-cat-card">
+                  <Link href={cat.href} className="home-cat-tile-link">
+                    <span className="home-cat-icon" aria-hidden="true">
+                      <CategoryIconBadge
+                        icon={cat.icon}
+                        alt=""
+                        size={26}
+                        imageBaseUrl={imageBaseUrl}
+                      />
+                    </span>
+                    <span className="home-cat-name">{cat.name}</span>
+                  </Link>
+
+                  <ul className="home-cat-sublist">
+                    {cat.subcategories.map((sub) => (
+                      <li key={sub.id}>
+                        <Link href={sub.href}>{sub.name}</Link>
+                      </li>
+                    ))}
+                  </ul>
+
+                  <Link href={cat.href} className="home-cat-viewall">
+                    View all
+                  </Link>
+                </article>
+              ))}
+            </div>
+          </div>
         ))}
-      </nav>
-      {!q && !Object.values(filters).some(Boolean) && <section className="shophero">
-        <div><p>Stationery collection</p><h2>Fieldwork Notebook</h2>
-        <span>Clothbound cover. 192 dot-grid pages.</span><Link href="/products/field-notes">Shop notebook →</Link></div>
-        <div className="hero-art" aria-hidden="true"/></section>}
-      <div className="browse-title"><h1>{q ? "Search results" : "Shop the collection"}</h1></div>
-      <div className="filterbar">
-        <label>Variant colour<input form="catalog-search" name="colour" defaultValue={colour} placeholder="Any colour" /></label>
-        <label>Max delivered price (₹)<input form="catalog-search" type="number" min="0" step="0.01" name="budget" defaultValue={budget} placeholder="Any price" /></label>
-        <label>Capacity (ml)<input form="catalog-search" type="number" min="1" max="1000000" name="capacity" defaultValue={capacity} placeholder="Any capacity" /></label>
-        <button form="catalog-search" className="stagebutton">Apply filters</button>
-      </div>
-      <nav className="chips" aria-label="Applied filters">
-        {(Object.keys(filters) as (keyof typeof filters)[]).filter(key => filters[key]).map(key => {
-          const kept = new URLSearchParams({q,...filters});
-          kept.delete(key);
-          return <Link key={key} href={"/?"+kept} aria-label={"Remove " + labels[key] + " " + filters[key]}>{labels[key]} {filters[key]} ×</Link>;
-        })}
-      </nav>
-      {state === "invalidCapacity" && <p role="alert">Enter a whole capacity between 1 and 1,000,000 ml.</p>}
-      {"expansion" in result && result.expansion && <p role="status">{result.expansion.note} · {result.expansion.term}</p>}
-      <section className="shelf">
-        {products.map((p) => (
-          <article key={p.id}>
-            {Object.hasOwn(catalogArt,p.id) && <Link aria-hidden="true" tabIndex={-1} href={"/products/"+p.id} className="product-art" style={{backgroundImage:"url(/catalog-"+catalogArt[p.id]+".webp)"}}/>}
-            <p className="eyebrow">
-              {p.category || p.format + " · " + p.pages + " pages"}
-            </p>
-            <h2>
-              <Link href={"/products/" + p.id}>{p.name}</Link>
-            </h2>
-            <p>{p.description}</p>
-            <b>
-              {p.price
-                ? "From " + money(Number(p.price)) + " delivered"
-                : "Sold out"}
-            </b>
-          </article>
-        ))}
+
+        <div className="home-cats-footer">
+          <Link href="/categories" className="btn-secondary-link">
+            View all categories
+          </Link>
+        </div>
       </section>
-      {state === "empty" && <p role="status">No products match this search.</p>}
-      {state === "ineligible" && <p role="status">Matching products have no in-stock offer within these filters.</p>}
-      {state === "invalid" && <p role="alert">Enter a valid maximum price in rupees with up to two decimal places.</p>}
-      {state === "failure" && <p role="alert">Catalog lookup failed. Please try your search again.</p>}
     </Shell>
   );
 }

@@ -6,6 +6,7 @@ import {
   timingSafeEqual,
 } from "node:crypto";
 import { readFileSync } from "node:fs";
+import { accountCartOwner, getCurrentAccount } from "./auth.mjs";
 const key = () =>
   process.env.CART_SESSION_SECRET ||
   readFileSync(".local/cart-session-key", "utf8");
@@ -13,7 +14,8 @@ const sign = (token: string) =>
   createHmac("sha256", key())
     .update("cart-session-v1:" + token)
     .digest("hex");
-export async function owner(create = false) {
+
+export async function guestOwner(create = false) {
   const jar = await cookies();
   const raw = jar.get("folio_cart")?.value || "";
   let [token, signature] = raw.split(".");
@@ -33,4 +35,12 @@ export async function owner(create = false) {
     });
   }
   return createHash("sha256").update(token).digest("hex");
+}
+
+export async function owner(create = false) {
+  const account = await getCurrentAccount();
+  if (account) {
+    return accountCartOwner(account.id);
+  }
+  return guestOwner(create);
 }

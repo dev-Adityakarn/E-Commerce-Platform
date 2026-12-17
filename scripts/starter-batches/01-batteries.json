@@ -1,0 +1,2942 @@
+{
+  "categoryGroup": "Batteries",
+  "products": [
+    {
+      "categorySlug": "18650-cells",
+      "title": "Molicel INR-18650-P28A 18650 NMC Cell, 2800mAh 3.6V 35A",
+      "brand": "Molicel",
+      "brandCountry": "Taiwan",
+      "brandWebsite": "https://www.molicel.com",
+      "mpn": "INR-18650-P28A",
+      "genericName": "18650 Lithium-Ion Rechargeable Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "High-power 18650 NMC cylindrical lithium-ion cell from Molicel engineered for 35 A continuous discharge in power tools, light electric vehicles, and high-rate packs.",
+      "keyFeatures": [
+        "Typical capacity 2800 mAh (minimum 2600 mAh / 10.3 Wh)",
+        "Nominal voltage 3.6 V, maximum charge voltage 4.20 V",
+        "Continuous discharge current up to 35 A",
+        "Low AC 1 kHz internal impedance <= 20 mOhm",
+        "Wide discharge temperature rating down to -40 C"
+      ],
+      "specs": {
+        "chemistry": "NMC",
+        "capacity": 2800,
+        "Rated capacity": 2600,
+        "voltage": 3.6,
+        "Charge voltage": 4.2,
+        "Max discharge": 35,
+        "Max charge current": 6,
+        "Internal resistance": 20,
+        "Weight": 48,
+        "Cycle life": "Standard 2.8A charge to 4.2V / 10A discharge to 2.5V profile (cycle life reduced at 35A)",
+        "Operating temperature": "Charge: 0 C to 60 C; Discharge: -40 C to 60 C"
+      },
+      "sourceLinks": [
+        "https://www.molicel.com/wp-content/uploads/INR18650P28A-V1-80093.pdf"
+      ]
+    },
+    {
+      "categorySlug": "18650-cells",
+      "title": "Molicel INR-18650-P26A 18650 NMC Cell, 2600mAh 3.6V 35A",
+      "brand": "Molicel",
+      "brandCountry": "Taiwan",
+      "brandWebsite": "https://www.molicel.com",
+      "mpn": "INR-18650-P26A",
+      "genericName": "18650 Lithium-Ion Rechargeable Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "High-drain 18650 NMC cylindrical cell rated for 35 A continuous output with sub-zero discharge capability down to -40 C.",
+      "keyFeatures": [
+        "Typical capacity 2600 mAh (minimum 2500 mAh / 9.5 Wh)",
+        "Nominal voltage 3.6 V, charge cut-off 4.20 V",
+        "Continuous discharge rating 35 A, max charge 6.0 A",
+        "AC 1 kHz internal impedance <= 20 mOhm"
+      ],
+      "specs": {
+        "chemistry": "NMC",
+        "capacity": 2600,
+        "Rated capacity": 2500,
+        "voltage": 3.6,
+        "Charge voltage": 4.2,
+        "Max discharge": 35,
+        "Max charge current": 6,
+        "Internal resistance": 20,
+        "Weight": 50,
+        "Cycle life": "Standard 2.6A charge to 4.2V / 10A discharge cycle profile",
+        "Operating temperature": "Charge: 0 C to 60 C; Discharge: -40 C to 60 C"
+      },
+      "sourceLinks": [
+        "https://www.molicel.com/wp-content/uploads/INR18650P26A-V2-80087.pdf"
+      ]
+    },
+    {
+      "categorySlug": "18650-cells",
+      "title": "Molicel INR-18650-M35A 18650 NMC Cell, 3500mAh 3.6V 10A",
+      "brand": "Molicel",
+      "brandCountry": "Taiwan",
+      "brandWebsite": "https://www.molicel.com",
+      "mpn": "INR-18650-M35A",
+      "genericName": "18650 Lithium-Ion Rechargeable Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "High-energy-density 18650 cylindrical lithium-ion cell delivering up to 3500 mAh typical capacity and 10 A continuous discharge.",
+      "keyFeatures": [
+        "Typical capacity 3500 mAh (minimum 3350 mAh)",
+        "Nominal voltage 3.6 V, max charge voltage 4.20 V",
+        "Continuous discharge current 10 A, max charge 1.7 A",
+        "High volumetric energy density (700 Wh/L)"
+      ],
+      "specs": {
+        "chemistry": "NMC",
+        "capacity": 3500,
+        "Rated capacity": 3350,
+        "voltage": 3.6,
+        "Charge voltage": 4.2,
+        "Max discharge": 10,
+        "Max charge current": 1.7,
+        "Weight": 48,
+        "Cycle life": "Tested at 1.7A charge to 4.2V and 1.7A-6.0A discharge",
+        "Operating temperature": "Charge: 0 C to 60 C; Discharge: -40 C to 60 C"
+      },
+      "sourceLinks": [
+        "https://www.molicel.com/wp-content/uploads/INR18650M35A-V2-80096.pdf"
+      ]
+    },
+    {
+      "categorySlug": "18650-cells",
+      "title": "DMEGC INR18650-26E 18650 NMC Cell, 2600mAh 3.6V 7.8A",
+      "brand": "DMEGC",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.chinadmegc.com",
+      "mpn": "INR18650-26E",
+      "genericName": "18650 Lithium-Ion Rechargeable Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "Long-cycle energy-series 18650 NMC cell from DMEGC designed for e-bikes, light electric vehicles, and portable energy storage.",
+      "keyFeatures": [
+        "Nominal capacity 2600 mAh (minimum 2500 mAh at 0.2C)",
+        "Max continuous discharge 3C (7.8 A)",
+        "AC internal resistance < 25 mOhm",
+        "Cycle life >= 1000 cycles (80% capacity retention at 0.5C/1C)"
+      ],
+      "specs": {
+        "chemistry": "NMC",
+        "capacity": 2600,
+        "Rated capacity": 2500,
+        "voltage": 3.6,
+        "Charge voltage": 4.2,
+        "Max discharge": 7.8,
+        "Max charge current": 2.6,
+        "Internal resistance": 25,
+        "Weight": 45,
+        "Dimensions": "18.25 +/- 0.20 x 64.95 +/- 0.20 mm",
+        "Cycle life": ">= 1000 cycles (0.5C charge / 1.0C discharge, >= 80% retention)",
+        "Operating temperature": "Charge: 0 C to 50 C; Discharge: -20 C to 60 C"
+      },
+      "sourceLinks": [
+        "https://dmegc.com.cn/product/details/63.html?lang=en"
+      ]
+    },
+    {
+      "categorySlug": "18650-cells",
+      "title": "DMEGC INR18650-29E 18650 NMC Cell, 2900mAh 3.7V 8.7A",
+      "brand": "DMEGC",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.chinadmegc.com",
+      "mpn": "INR18650-29E",
+      "genericName": "18650 Lithium-Ion Rechargeable Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "Higher-capacity 2900 mAh energy-series 18650 cell from DMEGC rated for 1000-cycle service in e-bikes and portable power packs.",
+      "keyFeatures": [
+        "Nominal capacity 2900 mAh (minimum 2750 mAh at 0.2C)",
+        "Continuous discharge up to 3C (~8.7 A)",
+        "AC internal resistance < 28 mOhm",
+        "1000 cycles retaining >= 80% capacity"
+      ],
+      "specs": {
+        "chemistry": "NMC",
+        "capacity": 2900,
+        "Rated capacity": 2750,
+        "voltage": 3.7,
+        "Charge voltage": 4.2,
+        "Max discharge": 8.7,
+        "Max charge current": 2.9,
+        "Internal resistance": 28,
+        "Weight": 44,
+        "Dimensions": "18.25 +/- 0.20 x 64.95 +/- 0.20 mm",
+        "Cycle life": ">= 1000 cycles (>= 80% retention)",
+        "Operating temperature": "Charge: 0 C to 50 C; Discharge: -20 C to 60 C"
+      },
+      "sourceLinks": [
+        "https://www.chinadmegc.com/product/details/64.html?lang=en"
+      ]
+    },
+    {
+      "categorySlug": "18650-cells",
+      "title": "DMEGC INR18650-25P 18650 NMC Cell, 2500mAh 3.7V 30A",
+      "brand": "DMEGC",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.chinadmegc.com",
+      "mpn": "INR18650-25P",
+      "genericName": "18650 Lithium-Ion Rechargeable Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "Power-series 18650 cell from DMEGC delivering 30 A continuous discharge and low impedance for cordless power tools and high-drain scooters.",
+      "keyFeatures": [
+        "Nominal capacity 2500 mAh, 3.7 V nominal voltage",
+        "High continuous discharge rating up to 30 A (12C)",
+        "Fast-charge capability up to 6 A",
+        "AC internal impedance <= 18 mOhm"
+      ],
+      "specs": {
+        "chemistry": "NMC",
+        "capacity": 2500,
+        "voltage": 3.7,
+        "Charge voltage": 4.2,
+        "Max discharge": 30,
+        "Max charge current": 6,
+        "Internal resistance": 18,
+        "Weight": 48,
+        "Cycle life": "300 cycles at 4A/20A (>= 80% retention); 250 cycles at 6A/30A (>= 60%)",
+        "Operating temperature": "Charge: 0 C to 50 C; Discharge: -20 C to 80 C"
+      },
+      "sourceLinks": [
+        "https://www.chinadmegc.com/product/details/61.html?lang=en"
+      ]
+    },
+    {
+      "categorySlug": "18650-cells",
+      "title": "Samsung SDI INR18650-25R 18650 NMC Cell, 2500mAh 3.6V 20A",
+      "brand": "Samsung SDI",
+      "brandCountry": "South Korea",
+      "brandWebsite": "https://www.samsungsdi.com",
+      "mpn": "INR18650-25R",
+      "genericName": "18650 Lithium-Ion Rechargeable Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "Classic high-drain 18650 power cell from Samsung SDI rated at 2500 mAh and 20 A continuous discharge for cordless tools and high-load battery packs.",
+      "keyFeatures": [
+        "Rated capacity 2500 mAh at 0.2C",
+        "Max continuous discharge 20 A, rapid charge 4.0 A",
+        "Initial AC impedance <= 18 mOhm",
+        "Max weight 45.0 g"
+      ],
+      "specs": {
+        "chemistry": "NMC",
+        "capacity": 2500,
+        "Rated capacity": 2500,
+        "voltage": 3.6,
+        "Charge voltage": 4.2,
+        "Max discharge": 20,
+        "Max charge current": 4,
+        "Internal resistance": 18,
+        "Weight": 45,
+        "Dimensions": "18.33 x 64.85 mm (max 18.40 x 65.00 mm)",
+        "Cycle life": "250 cycles >= 60% capacity (4A charge, 20A discharge to 2.5V)",
+        "Operating temperature": "Charge: 0 C to 45 C; Discharge: -20 C to 60 C (75 C max cell surface)"
+      },
+      "sourceLinks": [
+        "https://www.samsungsdi.com/"
+      ]
+    },
+    {
+      "categorySlug": "18650-cells",
+      "title": "Samsung SDI INR18650-30Q 18650 NMC Cell, 3000mAh 3.6V 15A",
+      "brand": "Samsung SDI",
+      "brandCountry": "South Korea",
+      "brandWebsite": "https://www.samsungsdi.com",
+      "mpn": "INR18650-30Q",
+      "genericName": "18650 Lithium-Ion Rechargeable Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "Hybrid high-capacity, high-drain 18650 cell from Samsung SDI combining 3000 mAh capacity with 15 A continuous discharge.",
+      "keyFeatures": [
+        "Typical capacity 3000 mAh (minimum 2950 mAh)",
+        "15 A continuous discharge rating, 4.0 A rapid charge",
+        "AC impedance <= 18 mOhm",
+        "Compact max cell weight 48.0 g"
+      ],
+      "specs": {
+        "chemistry": "NMC",
+        "capacity": 3000,
+        "Rated capacity": 2950,
+        "voltage": 3.6,
+        "Charge voltage": 4.2,
+        "Max discharge": 15,
+        "Max charge current": 4,
+        "Internal resistance": 18,
+        "Weight": 48,
+        "Dimensions": "18.33 x 64.85 mm (max 18.40 x 65.00 mm)",
+        "Cycle life": "250 cycles >= 60% capacity (4A charge, 15A discharge to 2.5V)",
+        "Operating temperature": "Charge: 0 C to 50 C; Discharge: -20 C to 75 C"
+      },
+      "sourceLinks": [
+        "https://www.samsungsdi.com/"
+      ]
+    },
+    {
+      "categorySlug": "18650-cells",
+      "title": "Samsung SDI INR18650-35E 18650 NMC Cell, 3500mAh 3.6V 8A",
+      "brand": "Samsung SDI",
+      "brandCountry": "South Korea",
+      "brandWebsite": "https://www.samsungsdi.com",
+      "mpn": "INR18650-35E",
+      "genericName": "18650 Lithium-Ion Rechargeable Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "Energy-focused 18650 cell from Samsung SDI designed for extended runtime packs in e-bikes and backup systems.",
+      "keyFeatures": [
+        "Minimum capacity 3350 mAh, typical 3450-3500 mAh",
+        "8 A continuous discharge current rating",
+        "Max charge current 2.0 A to 4.2 V",
+        "Initial internal impedance <= 35 mOhm"
+      ],
+      "specs": {
+        "chemistry": "NMC",
+        "capacity": 3500,
+        "Rated capacity": 3350,
+        "voltage": 3.6,
+        "Charge voltage": 4.2,
+        "Max discharge": 8,
+        "Max charge current": 2,
+        "Internal resistance": 35,
+        "Weight": 50,
+        "Dimensions": "max 18.55 x 65.25 mm",
+        "Cycle life": "500 cycles under standard 0.5C/1C cycling",
+        "Operating temperature": "Charge: 0 C to 45 C; Discharge: -10 C to 60 C"
+      },
+      "sourceLinks": [
+        "https://www.samsungsdi.com/"
+      ]
+    },
+    {
+      "categorySlug": "18650-cells",
+      "title": "LG Energy Solution INR18650HG2 18650 NMC Cell, 3000mAh 3.6V 20A",
+      "brand": "LG Energy Solution",
+      "brandCountry": "South Korea",
+      "brandWebsite": "https://www.lgensol.com",
+      "mpn": "INR18650HG2",
+      "genericName": "18650 Lithium-Ion Rechargeable Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "High-power 3000 mAh 18650 cell from LG Energy Solution supporting 20 A continuous discharge for power tools and mobility packs.",
+      "keyFeatures": [
+        "Nominal capacity 3000 mAh, 3.6 V nominal voltage",
+        "Max continuous discharge current 20 A",
+        "AC 1 kHz impedance <= 20 mOhm",
+        "300 cycles at 10 A discharge to >= 70% retention"
+      ],
+      "specs": {
+        "chemistry": "NMC",
+        "capacity": 3000,
+        "voltage": 3.6,
+        "Charge voltage": 4.2,
+        "Max discharge": 20,
+        "Max charge current": 4,
+        "Internal resistance": 20,
+        "Weight": 48,
+        "Dimensions": "18.3 x 65.0 mm (max 18.5 x 65.2 mm)",
+        "Cycle life": ">= 300 cycles at 10A discharge (or 200 cycles at 20A) with 4A charge",
+        "Operating temperature": "Charge: 0 C to 50 C; Discharge: -20 C to 75 C"
+      },
+      "sourceLinks": [
+        "https://www.lgensol.com/assets/file/LGES_spec_sheet_cells_2024.pdf"
+      ]
+    },
+    {
+      "categorySlug": "18650-cells",
+      "title": "LG Energy Solution INR18650MJ1 18650 NMC Cell, 3500mAh 3.63V 10A",
+      "brand": "LG Energy Solution",
+      "brandCountry": "South Korea",
+      "brandWebsite": "https://www.lgensol.com",
+      "mpn": "INR18650MJ1",
+      "genericName": "18650 Lithium-Ion Rechargeable Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "High-energy-density 3500 mAh 18650 cell from LG Energy Solution built for long-range e-bikes and portable energy storage.",
+      "keyFeatures": [
+        "Nominal capacity 3500 mAh (minimum 3400 mAh)",
+        "10 A continuous discharge capability",
+        "AC 1 kHz impedance <= 40 mOhm",
+        "Max weight 49.0 g"
+      ],
+      "specs": {
+        "chemistry": "NMC",
+        "capacity": 3500,
+        "Rated capacity": 3400,
+        "voltage": 3.63,
+        "Charge voltage": 4.2,
+        "Max discharge": 10,
+        "Internal resistance": 40,
+        "Weight": 49,
+        "Cycle life": ">= 400 cycles (1.5A charge / 4A discharge, >= 80% min capacity)",
+        "Operating temperature": "Charge: 0 C to 45 C; Discharge: -20 C to 60 C"
+      },
+      "sourceLinks": [
+        "https://www.lgensol.com/assets/file/LGES_spec_sheet_cells_2024.pdf"
+      ]
+    },
+    {
+      "categorySlug": "18650-cells",
+      "title": "LG Energy Solution INR18650M26 18650 NMC Cell, 2600mAh 3.6V 10A",
+      "brand": "LG Energy Solution",
+      "brandCountry": "South Korea",
+      "brandWebsite": "https://www.lgensol.com",
+      "mpn": "INR18650M26",
+      "genericName": "18650 Lithium-Ion Rechargeable Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "Standard balanced 2600 mAh 18650 cell from LG Energy Solution suitable for light mobility and stationary backup modules.",
+      "keyFeatures": [
+        "Nominal capacity 2600 mAh (minimum 2500 mAh)",
+        "AC 1 kHz internal impedance <= 60 mOhm",
+        "Lightweight max 44.0 g cell construction",
+        ">= 500 cycles under standard profiles"
+      ],
+      "specs": {
+        "chemistry": "NMC",
+        "capacity": 2600,
+        "Rated capacity": 2500,
+        "voltage": 3.6,
+        "Charge voltage": 4.2,
+        "Internal resistance": 60,
+        "Weight": 44,
+        "Cycle life": ">= 500 cycles under standard charge/discharge (>= 70% min capacity)",
+        "Operating temperature": "Charge: 0 C to 45 C; Discharge: -20 C to 60 C"
+      },
+      "sourceLinks": [
+        "https://www.lgensol.com/assets/file/LGES_spec_sheet_cells_2024.pdf"
+      ]
+    },
+    {
+      "categorySlug": "18650-cells",
+      "title": "Panasonic NCR18650GA 18650 NCA Cell, 3450mAh 3.6V 10A",
+      "brand": "Panasonic",
+      "brandCountry": "Japan",
+      "brandWebsite": "https://industry.panasonic.eu",
+      "mpn": "NCR18650GA",
+      "genericName": "18650 Lithium-Ion Rechargeable Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "High-capacity Sanyo/Panasonic NCR18650GA cell offering 3450 mAh typical capacity and 10 A continuous discharge.",
+      "keyFeatures": [
+        "Typical capacity 3450 mAh (minimum 3350 mAh at 25 C; rated 3300 mAh at 20 C)",
+        "Continuous discharge current up to 10 A",
+        "Standard CC-CV charge 1.475 A to 4.20 V",
+        "Max weight 49.5 g with tube"
+      ],
+      "specs": {
+        "chemistry": "NCA",
+        "capacity": 3450,
+        "Rated capacity": 3300,
+        "voltage": 3.6,
+        "Charge voltage": 4.2,
+        "Max discharge": 10,
+        "Max charge current": 1.475,
+        "Internal resistance": 38,
+        "Weight": 49.5,
+        "Dimensions": "max 18.50 x 65.30 mm",
+        "Cycle life": ">= 60% after 300 cycles (25 C/30 C)",
+        "Operating temperature": "Charge: +10 C to +45 C; Discharge: -20 C to +60 C"
+      },
+      "sourceLinks": [
+        "https://industry.panasonic.eu/pd-130926/batteries/secondary-batteries/lithium-ion-batteries-for-europe/cylindrical-type/ncr-18650ga"
+      ]
+    },
+    {
+      "categorySlug": "18650-cells",
+      "title": "Panasonic NCR18650BF 18650 Li-Ion Cell, 3350mAh 3.6V",
+      "brand": "Panasonic",
+      "brandCountry": "Japan",
+      "brandWebsite": "https://industry.panasonic.eu",
+      "mpn": "NCR18650BF",
+      "genericName": "18650 Lithium-Ion Rechargeable Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "High-energy 3350 mAh typical 18650 lithium-ion cell from Panasonic (3200 mAh rated, 3250 mAh min at 0.2C) for battery pack integration.",
+      "keyFeatures": [
+        "Typical capacity 3350 mAh (minimum 3250 mAh at 0.2C, rated 3200 mAh)",
+        "Nominal voltage 3.6 V",
+        "Max weight 46.5 g without tube (47.5 g with tube)",
+        "Max dimensions 18.24 x 65.10 mm without tube (18.50 x 65.30 mm with tube)"
+      ],
+      "specs": {
+        "chemistry": "NMC",
+        "capacity": 3350,
+        "Rated capacity": 3200,
+        "voltage": 3.6,
+        "Weight": 47.5,
+        "Dimensions": "max 18.50 x 65.30 mm (with tube)"
+      },
+      "sourceLinks": [
+        "https://industry.panasonic.eu/pd-35779/batteries/secondary-batteries/lithium-ion-batteries-for-europe/cylindrical-type/ncr-18650bf",
+        "https://api.pim.na.industrial.panasonic.com/file_stream/main/fileversion/3446"
+      ]
+    },
+    {
+      "categorySlug": "18650-cells",
+      "title": "Murata US18650VTC5A 18650 NMC Cell, 2600mAh 3.6V 35A",
+      "brand": "Murata",
+      "brandCountry": "Japan",
+      "brandWebsite": "https://www.murata.com",
+      "mpn": "US18650VTC5A",
+      "genericName": "18650 Lithium-Ion Rechargeable Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "Ultra-low-impedance high-power 18650 cell from Murata (formerly Sony Energy Devices) supporting up to 35 A discharge with thermal management.",
+      "keyFeatures": [
+        "Typical capacity 2600 mAh (rated minimum 2500 mAh)",
+        "Continuous discharge capability up to 35 A (with temperature cut-off)",
+        "Typical weight 44.9 g with tube",
+        "Standard charge 2.5 A CC-CV to 4.2 V"
+      ],
+      "specs": {
+        "chemistry": "NMC",
+        "capacity": 2600,
+        "Rated capacity": 2500,
+        "voltage": 3.6,
+        "Charge voltage": 4.2,
+        "Max discharge": 35,
+        "Max charge current": 2.5,
+        "Internal resistance": 13,
+        "Weight": 44.9,
+        "Dimensions": "18.35 x 65.20 mm max",
+        "Cycle life": ">= 70% after 300-500 cycles at 10A discharge (23 C, 2.5V cut-off)",
+        "Operating temperature": "Charge: 0 C to +45 C; Discharge: -20 C to +60 C"
+      },
+      "sourceLinks": [
+        "https://www.murata.com/-/media/webrenewal/products/batteries/cylindrical/datasheet/us18650vtc5a-product-datasheet.ashx"
+      ]
+    },
+    {
+      "categorySlug": "18650-cells",
+      "title": "Murata US18650VTC6 18650 NMC Cell, 3120mAh 3.6V 30A",
+      "brand": "Murata",
+      "brandCountry": "Japan",
+      "brandWebsite": "https://www.murata.com",
+      "mpn": "US18650VTC6",
+      "genericName": "18650 Lithium-Ion Rechargeable Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "High-capacity high-power 18650 cell delivering 3120 mAh nominal capacity and 30 A continuous discharge capability under temperature control.",
+      "keyFeatures": [
+        "Nominal/typical capacity 3120 mAh (rated minimum 3000 mAh)",
+        "Continuous discharge up to 30 A (with <= 80 C temperature cut-off)",
+        "Typical AC 1 kHz impedance ~13 mOhm",
+        "Typical weight 46.6 g with tube"
+      ],
+      "specs": {
+        "chemistry": "NMC",
+        "capacity": 3120,
+        "Rated capacity": 3000,
+        "voltage": 3.6,
+        "Charge voltage": 4.2,
+        "Max discharge": 30,
+        "Max charge current": 3,
+        "Internal resistance": 13,
+        "Weight": 46.6,
+        "Dimensions": "18.50 x 65.20 mm max",
+        "Cycle life": ">= 60-70% after 300-500 cycles (7.5A-10A discharge to 2.5V)",
+        "Operating temperature": "Charge: 0 C to +45 C; Discharge: -20 C to +60 C"
+      },
+      "sourceLinks": [
+        "https://www.murata.com/-/media/webrenewal/products/batteries/cylindrical/datasheet/us18650vtc6-product-datasheet.ashx",
+        "https://www.murata.com/-/media/webrenewal/products/batteries/cylindrical/pdf-sds/us18650vtc6-sds.ashx"
+      ]
+    },
+    {
+      "categorySlug": "18650-cells",
+      "title": "EVE ICR18650/20P 18650 NMC Cell, 2000mAh 3.6V 30A",
+      "brand": "EVE Energy",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.evebattery.com",
+      "mpn": "ICR18650/20P",
+      "genericName": "18650 Lithium-Ion Rechargeable Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "High-rate 2000 mAh cylindrical 18650 power cell from EVE Energy rated for 30 A discharge with thermal cutoff.",
+      "keyFeatures": [
+        "Nominal capacity 2000 mAh (minimum 1950 mAh)",
+        "Max continuous discharge 30 A with thermal cut-off",
+        "Dimensions 18.35 x 65.15 mm",
+        "Typical weight ~45 g"
+      ],
+      "specs": {
+        "chemistry": "NMC",
+        "capacity": 2000,
+        "Rated capacity": 1950,
+        "voltage": 3.6,
+        "Charge voltage": 4.2,
+        "Max discharge": 30,
+        "Weight": 45,
+        "Dimensions": "18.35 x 65.15 mm"
+      },
+      "sourceLinks": [
+        "https://www.evebatteryusa.com/18650-and-21700-specifications"
+      ]
+    },
+    {
+      "categorySlug": "18650-cells",
+      "title": "EVE INR18650/25P 18650 NMC Cell, 2500mAh 3.6V 30A",
+      "brand": "EVE Energy",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.evebattery.com",
+      "mpn": "INR18650/25P",
+      "genericName": "18650 Lithium-Ion Rechargeable Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "Low-impedance 2500 mAh 18650 power cell from EVE Energy capable of 30 A continuous discharge with 80 C thermal monitoring.",
+      "keyFeatures": [
+        "Nominal capacity 2500 mAh (minimum 2450 mAh)",
+        "AC 1 kHz impedance <= 15 mOhm",
+        "Max continuous discharge 30 A (with 80 C cut-off)",
+        "Dimensions 18.35 x 65.00 mm, weight max 48 g"
+      ],
+      "specs": {
+        "chemistry": "NMC",
+        "capacity": 2500,
+        "Rated capacity": 2450,
+        "voltage": 3.6,
+        "Charge voltage": 4.2,
+        "Max discharge": 30,
+        "Max charge current": 1.25,
+        "Internal resistance": 15,
+        "Weight": 48,
+        "Dimensions": "18.35 x 65.00 mm"
+      },
+      "sourceLinks": [
+        "https://www.evebatteryusa.com/18650-and-21700-specifications"
+      ]
+    },
+    {
+      "categorySlug": "18650-cells",
+      "title": "EVE ICR18650/26V 18650 NMC Cell, 2550mAh 3.6V 7.65A",
+      "brand": "EVE Energy",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.evebattery.com",
+      "mpn": "ICR18650/26V",
+      "genericName": "18650 Lithium-Ion Rechargeable Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "Balanced 2550 mAh cylindrical 18650 cell from EVE Energy designed for light EV, e-bike, and steady 3C load battery packs.",
+      "keyFeatures": [
+        "Nominal capacity 2550 mAh (minimum 2500 mAh)",
+        "Max continuous discharge 3C (~7.65 A)",
+        "Max charge current 2.55 A, AC IR <= 27 mOhm",
+        "Weight 45 +/- 2 g"
+      ],
+      "specs": {
+        "chemistry": "NMC",
+        "capacity": 2550,
+        "Rated capacity": 2500,
+        "voltage": 3.6,
+        "Charge voltage": 4.2,
+        "Max discharge": 7.65,
+        "Max charge current": 2.55,
+        "Internal resistance": 27,
+        "Weight": 45,
+        "Dimensions": "18.45 x 65.15 mm"
+      },
+      "sourceLinks": [
+        "https://www.evebatteryusa.com/18650-and-21700-specifications"
+      ]
+    },
+    {
+      "categorySlug": "18650-cells",
+      "title": "EVE INR18650/35V 18650 NMC Cell, 3500mAh 3.65V 10.2A",
+      "brand": "EVE Energy",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.evebattery.com",
+      "mpn": "INR18650/35V",
+      "genericName": "18650 Lithium-Ion Rechargeable Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "High-capacity 3500 mAh cylindrical 18650 cell from EVE Energy offering 10.2 A continuous discharge and >= 1000-cycle ESS life.",
+      "keyFeatures": [
+        "Nominal capacity 3500 mAh (minimum 3400 mAh)",
+        "Nominal voltage 3.65 V, continuous discharge 10.2 A",
+        "AC 1 kHz internal impedance < 30 mOhm",
+        "Cycle life >= 1000 cycles (0.5C/1C profile)"
+      ],
+      "specs": {
+        "chemistry": "NMC",
+        "capacity": 3500,
+        "Rated capacity": 3400,
+        "voltage": 3.65,
+        "Charge voltage": 4.2,
+        "Max discharge": 10.2,
+        "Max charge current": 1.5,
+        "Internal resistance": 30,
+        "Weight": 50,
+        "Dimensions": "18.35 x 65.00 mm",
+        "Cycle life": ">= 1000 cycles (>= 70% retention under 0.5C/1C cycling)"
+      },
+      "sourceLinks": [
+        "https://www.evebatteryusa.com/18650-and-21700-specifications",
+        "https://www.evebattery.com/en/news-1238"
+      ]
+    },
+    {
+      "categorySlug": "18650-cells",
+      "title": "BAK N18650CH 18650 NMC Cell, 2600mAh 3.6V 7.8A",
+      "brand": "BAK Power",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.bakpower.com",
+      "mpn": "N18650CH",
+      "genericName": "18650 Lithium-Ion Rechargeable Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "Middle-power 2600 mAh 18650 cylindrical lithium-ion cell from BAK Power with <= 22 mOhm internal impedance.",
+      "keyFeatures": [
+        "Nominal capacity 2600 mAh (at 0.2C to 2.75 V)",
+        "Max continuous discharge 3C (7.8 A)",
+        "Internal resistance <= 22 mOhm",
+        "Typical weight ~46 g"
+      ],
+      "specs": {
+        "chemistry": "NMC",
+        "capacity": 2600,
+        "voltage": 3.6,
+        "Charge voltage": 4.2,
+        "Max discharge": 7.8,
+        "Internal resistance": 22,
+        "Weight": 46
+      },
+      "sourceLinks": [
+        "https://www.bakpower.com/uploads/cpxl_table1_en/N18650CH_en.pdf"
+      ]
+    },
+    {
+      "categorySlug": "18650-cells",
+      "title": "Lishen LR1865HA 18650 NCA Cell, 3200mAh 3.6V",
+      "brand": "Lishen",
+      "brandCountry": "China",
+      "brandWebsite": "https://en.lishen.com.cn",
+      "mpn": "LR1865HA",
+      "genericName": "18650 Lithium-Ion Rechargeable Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "High-energy NCA/C+Si 18650 cylindrical cell from Tianjin Lishen Battery delivering 3200 mAh nominal capacity.",
+      "keyFeatures": [
+        "Nominal capacity 3200 mAh at 0.2C",
+        "Nominal working voltage 3.60 V",
+        "NCA/Silicon-carbon electrochemical system"
+      ],
+      "specs": {
+        "chemistry": "NCA",
+        "capacity": 3200,
+        "voltage": 3.6,
+        "Charge voltage": 4.2
+      },
+      "sourceLinks": [
+        "https://en.lishen.com.cn/content/details_617_2352.html"
+      ]
+    },
+    {
+      "categorySlug": "18650-cells",
+      "title": "Lishen LR1865LA 18650 NMC Cell, 2000mAh 3.6V 30A",
+      "brand": "Lishen",
+      "brandCountry": "China",
+      "brandWebsite": "https://en.lishen.com.cn",
+      "mpn": "LR1865LA",
+      "genericName": "18650 Lithium-Ion Rechargeable Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "High-power 2000 mAh cylindrical 18650 cell from Tianjin Lishen Battery rated for 30 A continuous discharge.",
+      "keyFeatures": [
+        "Nominal capacity 2000 mAh at 0.2C",
+        "Max continuous discharge current 30 A",
+        "NMC/Graphite chemistry, 3.60 V nominal"
+      ],
+      "specs": {
+        "chemistry": "NMC",
+        "capacity": 2000,
+        "voltage": 3.6,
+        "Charge voltage": 4.2,
+        "Max discharge": 30
+      },
+      "sourceLinks": [
+        "https://en.lishen.com.cn/content/details_617_2354.html"
+      ]
+    },
+    {
+      "categorySlug": "18650-cells",
+      "title": "Lishen LR1865SK 18650 NMC Cell, 2600mAh 3.65V 5.2A",
+      "brand": "Lishen",
+      "brandCountry": "China",
+      "brandWebsite": "https://en.lishen.com.cn",
+      "mpn": "LR1865SK",
+      "genericName": "18650 Lithium-Ion Rechargeable Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "General-purpose 2600 mAh 18650 NMC cell from Tianjin Lishen Battery offering 500+ cycles at 25 C.",
+      "keyFeatures": [
+        "Nominal capacity 2600 mAh (minimum 2500 mAh to 2.75 V)",
+        "Continuous discharge 2C (5.2 A), nominal voltage 3.65 V",
+        "AC 1 kHz impedance <= 35 mOhm",
+        ">= 500 cycles at 1C discharge (>= 80% retention at 25 C)"
+      ],
+      "specs": {
+        "chemistry": "NMC",
+        "capacity": 2600,
+        "Rated capacity": 2500,
+        "voltage": 3.65,
+        "Charge voltage": 4.2,
+        "Max discharge": 5.2,
+        "Internal resistance": 35,
+        "Weight": 45,
+        "Cycle life": ">= 500 cycles at 1C discharge to 3.0V (>= 80% retention at 25 C)",
+        "Operating temperature": "Charge: 0 C to 45 C; Discharge: -20 C to 60 C"
+      },
+      "sourceLinks": [
+        "https://en.lishen.com.cn/content/details_617_2352.html"
+      ]
+    },
+    {
+      "categorySlug": "18650-cells",
+      "title": "Changhong Sunpower 25T (INR18650-2500) 18650 NMC Cell, 2500mAh 3.7V 25A",
+      "brand": "Changhong Sunpower",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.sunpowernewenergy.com",
+      "mpn": "INR18650-2500 (25T)",
+      "genericName": "18650 Lithium-Ion Rechargeable Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "Mianyang-manufactured Changhong Sunpower high-rate, high-temperature 18650 power cell rated for 25 A continuous and 50 A pulse discharge.",
+      "keyFeatures": [
+        "Nominal capacity 2500 mAh (minimum 2450 mAh)",
+        "25 A continuous discharge, 50 A 2-second pulse",
+        "AC 1 kHz impedance <= 18 mOhm",
+        "High discharge temperature tolerance (-20 C to 75 C)"
+      ],
+      "specs": {
+        "chemistry": "NMC",
+        "capacity": 2500,
+        "Rated capacity": 2450,
+        "voltage": 3.7,
+        "Charge voltage": 4.2,
+        "Max discharge": 25,
+        "Max charge current": 2.5,
+        "Internal resistance": 18,
+        "Weight": 46,
+        "Dimensions": "<= 18.50 x 65.30 mm",
+        "Cycle life": ">= 600 cycles",
+        "Operating temperature": "Charge: 0 C to 50 C; Discharge: -20 C to 75 C"
+      },
+      "sourceLinks": [
+        "https://www.sunpowernewenergy.com/wp-content/uploads/2024/08/25T-INR18650-2500mAh-datasheet.pdf"
+      ]
+    },
+    {
+      "categorySlug": "18650-cells",
+      "title": "Changhong Sunpower 20T (INR18650-2000) 18650 NMC Cell, 2000mAh 3.7V 30A",
+      "brand": "Changhong Sunpower",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.sunpowernewenergy.com",
+      "mpn": "INR18650-2000 (20T)",
+      "genericName": "18650 Lithium-Ion Rechargeable Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "High-rate Changhong Sunpower 18650 power tool cell delivering 30 A continuous discharge and rapid 6 A charge current.",
+      "keyFeatures": [
+        "Nominal capacity 2000 mAh (minimum 1950 mAh)",
+        "30 A continuous discharge, 50 A 2-second pulse",
+        "Max fast-charge current 6.0 A to 4.20 V",
+        "Typical weight 43.0 g"
+      ],
+      "specs": {
+        "chemistry": "NMC",
+        "capacity": 2000,
+        "Rated capacity": 1950,
+        "voltage": 3.7,
+        "Charge voltage": 4.2,
+        "Max discharge": 30,
+        "Max charge current": 6,
+        "Internal resistance": 15,
+        "Weight": 43,
+        "Dimensions": "18.4 +/- 0.05 x 65.25 +/- 0.15 mm",
+        "Operating temperature": "Charge: 0 C to 45 C; Discharge: -20 C to 75 C"
+      },
+      "sourceLinks": [
+        "https://www.sunpowernewenergy.com/wp-content/uploads/2024/08/20T-INR18650-2000mAh-datasheet.pdf"
+      ]
+    },
+    {
+      "categorySlug": "18650-cells",
+      "title": "Changhong Sunpower 30L (INR18650-3000) 18650 NMC Cell, 3000mAh 3.7V 10A",
+      "brand": "Changhong Sunpower",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.sunpowernewenergy.com",
+      "mpn": "INR18650-3000 (30L)",
+      "genericName": "18650 Lithium-Ion Rechargeable Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "Low-temperature and high-capacity 3000 mAh 18650 cylindrical cell from Changhong Sunpower (Mianyang hub) supporting 10 A continuous discharge.",
+      "keyFeatures": [
+        "Nominal capacity 3000 mAh (minimum 2900 mAh)",
+        "10 A continuous discharge, 30 A 2-second pulse",
+        "Max charge current 3.0 A to 4.20 V",
+        "Engineered for cold-environment discharge performance"
+      ],
+      "specs": {
+        "chemistry": "NMC",
+        "capacity": 3000,
+        "Rated capacity": 2900,
+        "voltage": 3.7,
+        "Charge voltage": 4.2,
+        "Max discharge": 10,
+        "Max charge current": 3,
+        "Cycle life": ">= 300 cycles at >= 80% retention"
+      },
+      "sourceLinks": [
+        "https://www.sunpowernewenergy.com/wp-content/uploads/2024/08/30L-INR18650-3000mAh-datasheet.pdf"
+      ]
+    },
+    {
+      "categorySlug": "21700-cells",
+      "title": "Molicel INR-21700-P45B 21700 NMC Cell, 4500mAh 3.6V 45A",
+      "brand": "Molicel",
+      "brandCountry": "Taiwan",
+      "brandWebsite": "https://www.molicel.com",
+      "mpn": "INR-21700-P45B",
+      "genericName": "21700 Lithium-Ion Rechargeable Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "Ultra-low-impedance high-power 21700 cell from Molicel combining 4500 mAh capacity with 45 A continuous discharge.",
+      "keyFeatures": [
+        "Typical capacity 4500 mAh (minimum 4300 mAh)",
+        "Continuous discharge 45 A with 80 C thermal cut-off",
+        "AC impedance ~7 mOhm (30% SOC), DC ~15 mOhm",
+        "Max weight 70 g"
+      ],
+      "specs": {
+        "chemistry": "NMC",
+        "capacity": 4500,
+        "Rated capacity": 4300,
+        "voltage": 3.6,
+        "Charge voltage": 4.2,
+        "Max discharge": 45,
+        "Internal resistance": 7,
+        "Weight": 70,
+        "Cycle life": "500+ cycles"
+      },
+      "sourceLinks": [
+        "https://www.molicel.com/wp-content/uploads/INR21700P45B_1.2_Product-Data-Sheet-of-INR-21700-P45B-80109.pdf"
+      ]
+    },
+    {
+      "categorySlug": "21700-cells",
+      "title": "Molicel INR-21700-P42A 21700 NMC Cell, 4200mAh 3.6V 45A",
+      "brand": "Molicel",
+      "brandCountry": "Taiwan",
+      "brandWebsite": "https://www.molicel.com",
+      "mpn": "INR-21700-P42A",
+      "genericName": "21700 Lithium-Ion Rechargeable Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "High-power 4200 mAh 21700 cell from Molicel engineered for 45 A continuous discharge in EV packs and power tools.",
+      "keyFeatures": [
+        "Typical capacity 4200 mAh (minimum 4000 mAh)",
+        "Continuous discharge rating 45 A",
+        "AC 1 kHz impedance ~10 mOhm",
+        "Max weight 70 g"
+      ],
+      "specs": {
+        "chemistry": "NMC",
+        "capacity": 4200,
+        "Rated capacity": 4000,
+        "voltage": 3.6,
+        "Charge voltage": 4.2,
+        "Max discharge": 45,
+        "Internal resistance": 10,
+        "Weight": 70,
+        "Cycle life": "~500 cycles to ~80% capacity"
+      },
+      "sourceLinks": [
+        "https://www.molicel.com/wp-content/uploads/INR21700P42A-V4-80092.pdf"
+      ]
+    },
+    {
+      "categorySlug": "21700-cells",
+      "title": "LG Energy Solution INR21700-M50LT NMC Cell, 5000mAh 3.63V 14.4A",
+      "brand": "LG Energy Solution",
+      "brandCountry": "South Korea",
+      "brandWebsite": "https://www.lgensol.com",
+      "mpn": "INR21700-M50LT",
+      "genericName": "21700 Lithium-Ion Rechargeable Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "High-energy 5000 mAh 21700 cylindrical cell from LG Energy Solution built for long-range EV and storage battery packs.",
+      "keyFeatures": [
+        "Typical capacity 5000 mAh (minimum 4800 mAh / 18.2 Wh)",
+        "AC 1 kHz impedance <= 25 mOhm",
+        "500+ cycles retaining >= 80% minimum capacity",
+        "Typical weight 68.2 +/- 1.0 g"
+      ],
+      "specs": {
+        "chemistry": "NMC",
+        "capacity": 5000,
+        "Rated capacity": 4800,
+        "voltage": 3.63,
+        "Charge voltage": 4.2,
+        "Max discharge": 14.4,
+        "Internal resistance": 25,
+        "Weight": 68.2,
+        "Cycle life": ">= 500 cycles at C/3 to 0.5C (>= 80% retention)"
+      },
+      "sourceLinks": [
+        "https://www.lgensol.com/assets/file/LGES_spec_sheet_cells_2024.pdf"
+      ]
+    },
+    {
+      "categorySlug": "21700-cells",
+      "title": "Samsung SDI INR21700-50E NMC Cell, 5000mAh 3.6V 9.8A",
+      "brand": "Samsung SDI",
+      "brandCountry": "South Korea",
+      "brandWebsite": "https://www.samsungsdi.com",
+      "mpn": "INR21700-50E",
+      "genericName": "21700 Lithium-Ion Rechargeable Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "Long-cycle 5000 mAh high-energy 21700 cell from Samsung SDI optimized for light EVs and portable power stations.",
+      "keyFeatures": [
+        "Typical capacity 5000 mAh (minimum 4900 mAh)",
+        "Max continuous discharge 9.8 A",
+        "AC 1 kHz internal impedance <= 14.5 mOhm",
+        ">= 80% capacity after 500 cycles at 1C"
+      ],
+      "specs": {
+        "chemistry": "NMC",
+        "capacity": 5000,
+        "Rated capacity": 4900,
+        "voltage": 3.6,
+        "Charge voltage": 4.2,
+        "Max discharge": 9.8,
+        "Internal resistance": 14.5,
+        "Weight": 69.5,
+        "Cycle life": ">= 3802 mAh (80%) after 500 cycles at 1C discharge"
+      },
+      "sourceLinks": [
+        "https://www.samsungsdi.com/"
+      ]
+    },
+    {
+      "categorySlug": "26650-cells",
+      "title": "Lithium Werks ANR26650M1-B LiFePO4 Cell, 2500mAh 3.3V",
+      "brand": "Lithium Werks",
+      "brandCountry": "Netherlands",
+      "brandWebsite": "https://lithiumwerks.com",
+      "mpn": "ANR26650M1-B",
+      "genericName": "26650 LiFePO4 Rechargeable Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "High-power Nanophosphate LiFePO4 26650 cell delivering ultra-low impedance and high cycle life.",
+      "keyFeatures": [
+        "Nominal capacity 2500 mAh (minimum 2400 mAh)",
+        "Nominal voltage 3.3 V",
+        "AC 1 kHz impedance <= 10 mOhm",
+        "Dimensions 26.0 +/- 0.3 x 65.0 +/- 0.3 mm, weight 76 g"
+      ],
+      "specs": {
+        "chemistry": "LiFePO4",
+        "capacity": 2500,
+        "Rated capacity": 2400,
+        "voltage": 3.3,
+        "Internal resistance": 10,
+        "Weight": 76,
+        "Dimensions": "26.0 +/- 0.3 x 65.0 +/- 0.3 mm",
+        "Cycle life": "> 1000 cycles at 100% DOD"
+      },
+      "sourceLinks": [
+        "https://lithiumwerks.com/products/lithium-ion-26650-cells/"
+      ]
+    },
+    {
+      "categorySlug": "26650-cells",
+      "title": "PLB IFR26650-33A LiFePO4 Cell, 3300mAh 3.2V",
+      "brand": "PLB",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.plb.com.cn",
+      "mpn": "IFR26650-33A",
+      "genericName": "26650 LiFePO4 Rechargeable Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "Cylindrical 26650 LiFePO4 power cell from Dongguan Power Long Battery delivering 3300 mAh nominal capacity.",
+      "keyFeatures": [
+        "Nominal capacity 3300 mAh (3.3 Ah)",
+        "Nominal voltage 3.2 V, LFP chemistry",
+        "Dimensions 26.3 x 65.3 mm",
+        "Weight ~85-88 g"
+      ],
+      "specs": {
+        "chemistry": "LiFePO4",
+        "capacity": 3300,
+        "voltage": 3.2,
+        "Weight": 86,
+        "Dimensions": "26.3 x 65.3 mm"
+      },
+      "sourceLinks": [
+        "https://www.plb.com.cn/"
+      ]
+    },
+    {
+      "categorySlug": "26650-cells",
+      "title": "PKCELL ICR26650 NMC Cell, 4000mAh 3.7V",
+      "brand": "PKCELL",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.pkcell.com",
+      "mpn": "ICR26650",
+      "genericName": "26650 Lithium-Ion Rechargeable Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "Cylindrical 26650 lithium-ion cell from PKCELL offering compact 3.7 V energy storage for instrumentation and lighting.",
+      "keyFeatures": [
+        "Nominal capacity 4000 mAh",
+        "Nominal voltage 3.7 V",
+        "Standard 26 x 65 mm cylindrical format"
+      ],
+      "specs": {
+        "chemistry": "NMC",
+        "capacity": 4000,
+        "voltage": 3.7,
+        "Dimensions": "26.0 x 65.0 mm"
+      },
+      "sourceLinks": [
+        "https://www.pkcell.com/product/icr26650-li-ion-battery/"
+      ]
+    },
+    {
+      "categorySlug": "32650-32700-cells",
+      "title": "Huaxing Energy 32700-6.0Ah LiFePO4 Cell, 6000mAh 3.2V 18A",
+      "brand": "Huaxing Energy",
+      "brandCountry": "China",
+      "brandWebsite": "http://www.huaxingenergy.com",
+      "mpn": "32700-6.0Ah",
+      "genericName": "32700 LiFePO4 Rechargeable Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "Industrial cylindrical 32700 LFP cell from Hunan Huaxing New Energy rated at 6.0 Ah and 18 A continuous discharge.",
+      "keyFeatures": [
+        "Nominal capacity 6000 mAh (6.0 Ah at 1C)",
+        "Nominal voltage 3.2 V, charge voltage 3.65 V",
+        "Max continuous discharge 18 A (3C), 60 A 3s pulse",
+        "AC impedance <= 8 mOhm at 1000 Hz",
+        "Cycle life > 2000 cycles (1C / 100% DOD)"
+      ],
+      "specs": {
+        "chemistry": "LiFePO4",
+        "capacity": 6000,
+        "voltage": 3.2,
+        "Charge voltage": 3.65,
+        "Max discharge": 18,
+        "Internal resistance": 8,
+        "Weight": 140,
+        "Dimensions": "32.2 +/- 0.3 x 70.5 mm",
+        "Cycle life": "> 2000 cycles (1C / 100% DOD)",
+        "Operating temperature": "Charge: 0 C to 60 C; Discharge: -20 C to 60 C"
+      },
+      "sourceLinks": [
+        "http://www.huaxingenergy.com/en/h-col-533.html"
+      ]
+    },
+    {
+      "categorySlug": "32650-32700-cells",
+      "title": "Huaxing Energy 32700-6.7Ah LiFePO4 Cell, 6700mAh 3.2V 20.1A",
+      "brand": "Huaxing Energy",
+      "brandCountry": "China",
+      "brandWebsite": "http://www.huaxingenergy.com",
+      "mpn": "32700-6.7Ah",
+      "genericName": "32700 LiFePO4 Rechargeable Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "Enhanced high-capacity 6.7 Ah 32700 cylindrical LFP cell from Hunan Huaxing New Energy.",
+      "keyFeatures": [
+        "Nominal capacity 6700 mAh (6.7 Ah)",
+        "Nominal voltage 3.2 V, charge voltage 3.65 V",
+        "AC impedance <= 10 mOhm",
+        "Cycle life > 1500 cycles"
+      ],
+      "specs": {
+        "chemistry": "LiFePO4",
+        "capacity": 6700,
+        "voltage": 3.2,
+        "Charge voltage": 3.65,
+        "Max discharge": 20.1,
+        "Internal resistance": 10,
+        "Weight": 148,
+        "Dimensions": "32.2 +/- 0.3 x 70.5 mm",
+        "Cycle life": "> 1500 cycles",
+        "Operating temperature": "Charge: 0 C to 60 C; Discharge: -20 C to 60 C"
+      },
+      "sourceLinks": [
+        "http://www.huaxingenergy.com/en/h-col-533.html"
+      ]
+    },
+    {
+      "categorySlug": "32140-cells",
+      "title": "CBAK 32140FS LiFePO4 Cell, 15000mAh 3.2V 45A",
+      "brand": "CBAK Energy",
+      "brandCountry": "China",
+      "brandWebsite": "https://en.cbak.com.cn",
+      "mpn": "32140FS",
+      "genericName": "32140 LiFePO4 Rechargeable Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "High-capacity 15 Ah cylindrical 32140 LiFePO4 cell from CBAK Energy featuring <= 3 mOhm impedance and long ESS life.",
+      "keyFeatures": [
+        "Nominal capacity 15000 mAh (15 Ah / ~48 Wh)",
+        "Nominal voltage 3.2 V, LFP chemistry",
+        "AC internal resistance <= 3 mOhm",
+        "Cycle life >= 2000-3000 cycles (0.5C/0.5C, 80% DOD)"
+      ],
+      "specs": {
+        "chemistry": "LiFePO4",
+        "capacity": 15000,
+        "voltage": 3.2,
+        "Charge voltage": 3.65,
+        "Max discharge": 45,
+        "Internal resistance": 3,
+        "Weight": 300,
+        "Dimensions": "33.2 +/- 0.2 x 140.0 +/- 0.3 mm",
+        "Cycle life": ">= 2000-3000 cycles (0.5C/0.5C, 80% DOD)"
+      },
+      "sourceLinks": [
+        "https://en.cbak.com.cn/products_details/35.html"
+      ]
+    },
+    {
+      "categorySlug": "32140-cells",
+      "title": "Gotion IFR32135 LiFePO4 Cell, 15000mAh 3.2V 45A",
+      "brand": "Gotion",
+      "brandCountry": "China",
+      "brandWebsite": "https://en.gotion.com.cn",
+      "mpn": "IFR32135",
+      "genericName": "32140 LiFePO4 Rechargeable Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "Cylindrical 15 Ah LFP cell from Gotion High-Tech built for light EV and modular solar battery packs.",
+      "keyFeatures": [
+        "Nominal capacity 15000 mAh (15 Ah / ~48 Wh)",
+        "AC internal resistance 1.5 to 3.0 mOhm at 1 kHz",
+        "Weight 268 +/- 5 g",
+        "Cycle life >= 2000 cycles"
+      ],
+      "specs": {
+        "chemistry": "LiFePO4",
+        "capacity": 15000,
+        "voltage": 3.2,
+        "Charge voltage": 3.65,
+        "Max discharge": 45,
+        "Internal resistance": 3,
+        "Weight": 268,
+        "Dimensions": "33.4 x 139.7 mm",
+        "Cycle life": ">= 2000 cycles"
+      },
+      "sourceLinks": [
+        "https://en.gotion.com.cn/product/energy-storage-and-solutions.html"
+      ]
+    },
+    {
+      "categorySlug": "32140-cells",
+      "title": "EVE Energy C33 (32140) LiFePO4 Cell, 15000mAh 3.2V",
+      "brand": "EVE Energy",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.evebattery.com",
+      "mpn": "C33-32140",
+      "genericName": "32140 LiFePO4 Rechargeable Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "Large-format 32140/C33 LFP cylindrical cell from EVE Energy engineered for two-wheelers and portable ESS.",
+      "keyFeatures": [
+        "Nominal capacity 15000 mAh (15 Ah)",
+        "Nominal voltage 3.2 V, LiFePO4 chemistry",
+        "Standard C33 / 32140 form factor for pack welding"
+      ],
+      "specs": {
+        "chemistry": "LiFePO4",
+        "capacity": 15000,
+        "voltage": 3.2,
+        "Charge voltage": 3.65
+      },
+      "sourceLinks": [
+        "https://www.evebattery.com/en/news-1238"
+      ]
+    },
+    {
+      "categorySlug": "prismatic-cells",
+      "title": "EVE Energy LF280K LiFePO4 Cell, 280000mAh 3.2V 280A",
+      "brand": "EVE Energy",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.evebattery.com",
+      "mpn": "LF280K",
+      "genericName": "Prismatic LiFePO4 Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "Aluminum-shell 280 Ah prismatic LiFePO4 cell from EVE Energy offering >= 6000 cycles for ESS and commercial storage.",
+      "keyFeatures": [
+        "Nominal capacity 280 Ah (280000 mAh), 3.2 V nominal",
+        "AC 1 kHz impedance <= 0.25 mOhm",
+        "Cycle life >= 6000 cycles (25 C, 0.5C/0.5C, 300 kgf clamp, 80% EOL)",
+        "Dimensions 173.7 x 72.0 x 207.2 mm, weight ~5420 g"
+      ],
+      "specs": {
+        "chemistry": "LiFePO4",
+        "capacity": 280000,
+        "voltage": 3.2,
+        "Charge voltage": 3.65,
+        "Max discharge": 280,
+        "Max charge current": 140,
+        "Internal resistance": 0.25,
+        "Weight": 5420,
+        "Dimensions": "173.7 x 72.0 x 207.2 mm",
+        "Cycle life": ">= 6000 cycles (25 C, 0.5C/0.5C, 300 kgf clamp, 80% retention)",
+        "Operating temperature": "Charge: 0 C to 55 C; Discharge: -20 C to 55 C"
+      },
+      "sourceLinks": [
+        "https://www.evebattery.com/en/news-14"
+      ]
+    },
+    {
+      "categorySlug": "prismatic-cells",
+      "title": "REPT 280Ah Prismatic LiFePO4 Cell, 280000mAh 3.2V",
+      "brand": "REPT BATTERO",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.reptbattero.com",
+      "mpn": "REPT-280Ah",
+      "genericName": "Prismatic LiFePO4 Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "Utility and home ESS prismatic 280 Ah LiFePO4 cell from REPT BATTERO with 6000-10000 cycle capability.",
+      "keyFeatures": [
+        "Nominal capacity 280 Ah, 3.2 V nominal voltage",
+        "Dimensions ~71.7 x 174.0 x 206.8 mm",
+        "Weight 5.48 +/- 0.15 kg",
+        "Cycle life >= 6000 to 10000 cycles at 80% DOD"
+      ],
+      "specs": {
+        "chemistry": "LiFePO4",
+        "capacity": 280000,
+        "voltage": 3.2,
+        "Charge voltage": 3.65,
+        "Weight": 5480,
+        "Dimensions": "71.7 x 174.0 x 206.8 mm",
+        "Cycle life": ">= 6000 to 10000 cycles (ESS profile at 80% DOD)"
+      },
+      "sourceLinks": [
+        "https://www.reptbattero.com/280ah-battery-cell/"
+      ]
+    },
+    {
+      "categorySlug": "prismatic-cells",
+      "title": "CATL 302Ah Prismatic LiFePO4 Cell, 302000mAh 3.2V 302A",
+      "brand": "CATL",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.catl.com",
+      "mpn": "CATL-302Ah",
+      "genericName": "Prismatic LiFePO4 Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "High-capacity 302 Ah aluminum prismatic LiFePO4 cell from CATL engineered for grid and industrial energy storage.",
+      "keyFeatures": [
+        "Nominal capacity 302 Ah, 3.2 V nominal voltage",
+        "Fresh AC 1 kHz internal impedance 0.18 +/- 0.05 mOhm",
+        "Dimensions 173.93 x 71.65 x 207.2 mm",
+        "Weight <= 5.51 kg"
+      ],
+      "specs": {
+        "chemistry": "LiFePO4",
+        "capacity": 302000,
+        "voltage": 3.2,
+        "Charge voltage": 3.65,
+        "Max discharge": 302,
+        "Max charge current": 151,
+        "Internal resistance": 0.18,
+        "Weight": 5510,
+        "Dimensions": "173.93 x 71.65 x 207.2 mm",
+        "Cycle life": ">= 4000-6000 cycles (25 C, 300 kgf preload to 70-80% SOH)",
+        "Operating temperature": "Charge: 0 C to 65 C; Discharge: -35 C to 65 C"
+      },
+      "sourceLinks": [
+        "https://www.catl.com/en/ess/"
+      ]
+    },
+    {
+      "categorySlug": "pouch-cells",
+      "title": "A123 Systems AMP20M1HD-A LiFePO4 Cell, 20000mAh 3.3V 200A",
+      "brand": "A123 Systems",
+      "brandCountry": "USA",
+      "brandWebsite": "https://www.buya123products.com",
+      "mpn": "AMP20M1HD-A",
+      "genericName": "Prismatic Pouch LiFePO4 Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "High-power Nanophosphate 20 Ah prismatic pouch cell capable of up to 200 A continuous discharge.",
+      "keyFeatures": [
+        "Nominal capacity 20 Ah (minimum 19.5 Ah / 65 Wh)",
+        "Nominal voltage 3.3 V, ACR @ 1 kHz ~0.78 mOhm",
+        "Max continuous discharge up to 200 A",
+        "Dimensions 7.25 x 160 x 227 mm, weight 496 +/- 10 g"
+      ],
+      "specs": {
+        "chemistry": "LiFePO4",
+        "capacity": 20000,
+        "Rated capacity": 19500,
+        "voltage": 3.3,
+        "Charge voltage": 3.6,
+        "Max discharge": 200,
+        "Internal resistance": 0.78,
+        "Weight": 496,
+        "Dimensions": "7.25 x 160 x 227 mm",
+        "Operating temperature": "Operating: -30 C to 55 C"
+      },
+      "sourceLinks": [
+        "https://www.buya123products.com/uploads/vipcase/468623916e3ecc5b8a5f3d20825eb98d.pdf"
+      ]
+    },
+    {
+      "categorySlug": "pouch-cells",
+      "title": "Farasis Energy P73 NMC Cell, 73000mAh 3.65V",
+      "brand": "Farasis Energy",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.farasis-energy.com",
+      "mpn": "P73",
+      "genericName": "NMC Pouch Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "High-energy NCM 8-series EV pouch cell from Farasis Energy rated at 73 Ah nominal capacity.",
+      "keyFeatures": [
+        "Nominal capacity 73 Ah (C/3 @ 25 C)",
+        "Nominal voltage 3.65 V (range 2.75 V - 4.20 V)",
+        "Dimensions 294.4 x 105.5 x 14.45 mm",
+        "Average weight ~953 g"
+      ],
+      "specs": {
+        "chemistry": "NMC",
+        "capacity": 73000,
+        "voltage": 3.65,
+        "Charge voltage": 4.2,
+        "Weight": 953,
+        "Dimensions": "294.4 x 105.5 x 14.45 mm"
+      },
+      "sourceLinks": [
+        "https://farasis-usa.com/wp-content/uploads/2024/07/FEU-Cells-Spec-Sheet-v4.pdf",
+        "https://www.farasis-energy.com/app/uploads/2025/09/Cell-Catalogue-Version-2.pdf"
+      ]
+    },
+    {
+      "categorySlug": "pouch-cells",
+      "title": "Melasta SLPBB042126 LiPo Pouch Cell, 6550mAh 3.7V 98.25A",
+      "brand": "Melasta",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.melasta.com",
+      "mpn": "SLPBB042126",
+      "genericName": "LiPo Pouch Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "High-rate 15C LiPo pouch cell from Melasta engineered for UAV, motorsport, and industrial portable devices.",
+      "keyFeatures": [
+        "Nominal capacity 6550 mAh (6.55 Ah)",
+        "15C discharge capability (~98.25 A)",
+        "Dimensions 127.0 x 42.0 x 10.2 mm"
+      ],
+      "specs": {
+        "chemistry": "NMC",
+        "capacity": 6550,
+        "voltage": 3.7,
+        "Max discharge": 98.25,
+        "Dimensions": "127.0 x 42.0 x 10.2 mm"
+      },
+      "sourceLinks": [
+        "https://www.melasta.com/web/userfiles/download/LiPO-Cell-6550mAh15C.pdf"
+      ]
+    },
+    {
+      "categorySlug": "sodium-ion-cells",
+      "title": "EVE Energy NF155L Sodium-ion Cell, 155000mAh 2.81V 155A",
+      "brand": "EVE Energy",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.evebattery.com",
+      "mpn": "NF155L",
+      "genericName": "Prismatic Sodium-Ion Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "NFPP prismatic sodium-ion cell from EVE Energy designed for stationary energy storage with 0% SOC shipping stability.",
+      "keyFeatures": [
+        "Nominal capacity 155 Ah (435 Wh), 2.81 V nominal",
+        "Operating voltage range 1.5 V to 3.45 V",
+        "1P continuous discharge (155 A), discharge range -40 C to +60 C",
+        "3000 to 6000+ cycles depending on DOD profile"
+      ],
+      "specs": {
+        "chemistry": "sodium-ion",
+        "capacity": 155000,
+        "voltage": 2.81,
+        "Charge voltage": 3.45,
+        "Max discharge": 155,
+        "Cycle life": "3000 to 6000+ cycles depending on DOD",
+        "Operating temperature": "Discharge: -40 C to +60 C"
+      },
+      "sourceLinks": [
+        "https://www.evebattery.com/en"
+      ]
+    },
+    {
+      "categorySlug": "sodium-ion-cells",
+      "title": "Tiamat NVPF52148PP-B4.0 Sodium-ion Cell, 37000mAh 3.7V",
+      "brand": "Tiamat Energy",
+      "brandCountry": "France",
+      "brandWebsite": "https://www.tiamat-energy.com",
+      "mpn": "NVPF52148PP-B4.0",
+      "genericName": "Prismatic Sodium-Ion Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "Gen 2 high-power NVPF prismatic sodium-ion cell from Tiamat Energy engineered for ultra-fast charge and high C-rate applications.",
+      "keyFeatures": [
+        "Nominal capacity 37 Ah (135 Wh)",
+        "Nominal voltage 3.7 V (2.0 V to 4.2 V range)",
+        "5000+ cycles rated under high-power profiles"
+      ],
+      "specs": {
+        "chemistry": "sodium-ion",
+        "capacity": 37000,
+        "voltage": 3.7,
+        "Charge voltage": 4.2,
+        "Cycle life": "5000+ cycles"
+      },
+      "sourceLinks": [
+        "https://www.tiamat-energy.com/wp-content/uploads/2025/03/202502_datasheet-pristmatic-cell_V2.pdf"
+      ]
+    },
+    {
+      "categorySlug": "sodium-ion-cells",
+      "title": "Hakadi NA3013 Sodium-ion Cell, 1300mAh 3.0V 15.6A",
+      "brand": "Hakadi Battery",
+      "brandCountry": "China",
+      "brandWebsite": "https://hakadibattery.com",
+      "mpn": "NA3013",
+      "genericName": "18650 Sodium-Ion Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "Cylindrical 18650 sodium-ion 3.0 V cell from Hakadi supporting up to 12C discharge for e-bike and power-tool packs.",
+      "keyFeatures": [
+        "Nominal capacity 1300 mAh, 3.0 V nominal (1.5 V - 4.0 V range)",
+        "High discharge rating up to 12C (15.6 A)",
+        "Cycle life 2000-3000+ cycles"
+      ],
+      "specs": {
+        "chemistry": "sodium-ion",
+        "capacity": 1300,
+        "voltage": 3,
+        "Charge voltage": 4,
+        "Max discharge": 15.6,
+        "Cycle life": "2000-3000+ cycles"
+      },
+      "sourceLinks": [
+        "https://hakadibattery.com/products/hakadi-sodium-ion-18650-3v-1300mah-battery-discharge-12c-na-ion-battery-rechargeable-cell-for-e-bike-power-tools-diy-12v-24v-48v-72v-battery-pack"
+      ]
+    },
+    {
+      "categorySlug": "lto-cells",
+      "title": "Toshiba SCiB 20Ah LTO Cell, 20000mAh 2.3V",
+      "brand": "Toshiba",
+      "brandCountry": "Japan",
+      "brandWebsite": "https://www.global.toshiba",
+      "mpn": "SCiB-20Ah",
+      "genericName": "Prismatic LTO Rechargeable Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "Prismatic Lithium Titanate Oxide cell from Toshiba engineered for rapid 6-minute charging, low-temperature operation, and >= 20000 cycles.",
+      "keyFeatures": [
+        "Nominal capacity 20 Ah (20000 mAh), 2.3 V nominal",
+        "Cycle life >= 20000 cycles (>= 70% retention)",
+        "Dimensions W 116 x D 22 x H 106 mm, weight ~515-545 g",
+        "Operates down to -30 C"
+      ],
+      "specs": {
+        "chemistry": "LTO",
+        "capacity": 20000,
+        "voltage": 2.3,
+        "Charge voltage": 2.7,
+        "Weight": 515,
+        "Dimensions": "116 x 22 x 106 mm",
+        "Cycle life": ">= 20000 cycles (>= 70% initial capacity)",
+        "Operating temperature": "Down to -30 C"
+      },
+      "sourceLinks": [
+        "https://www.global.toshiba/ww/products-solutions/battery/scib/product-next/product/cell/high-energy.html",
+        "https://www.global.toshiba/content/dam/toshiba/ww/products-solutions/battery/scib/pdf/SCiB_toshiba_en.pdf"
+      ]
+    },
+    {
+      "categorySlug": "lto-cells",
+      "title": "Microvast MV06219127TPCA LTO Cell, 10000mAh 2.3V 100A",
+      "brand": "Microvast",
+      "brandCountry": "USA",
+      "brandWebsite": "https://microvast.com",
+      "mpn": "MV06219127TPCA",
+      "genericName": "Pouch LTO Rechargeable Cell",
+      "hsnCode": "85076000",
+      "shortDescription": "Ultra-fast-charging 10 Ah LTO pouch cell from Microvast supporting 10C continuous discharge and -30 C to +60 C operation.",
+      "keyFeatures": [
+        "Nominal capacity 10 Ah (2.30 V nominal; 1.50 V - 2.80 V range)",
+        "Max continuous discharge 10C (100 A); 20C 10s pulse",
+        "Fresh AC internal impedance < 1.2 mOhm",
+        "Dimensions 6.0 x 219 x 127 mm, weight 295 +/- 5 g"
+      ],
+      "specs": {
+        "chemistry": "LTO",
+        "capacity": 10000,
+        "voltage": 2.3,
+        "Charge voltage": 2.8,
+        "Max discharge": 100,
+        "Max charge current": 10,
+        "Internal resistance": 1.2,
+        "Weight": 295,
+        "Dimensions": "6.0 x 219 x 127 mm",
+        "Cycle life": "6000 to > 10000 cycles (>= 80% capacity)",
+        "Operating temperature": "-30 C to +60 C"
+      },
+      "sourceLinks": [
+        "https://ir.microvast.com/news-releases/news-release-details/microvast-powers-next-generation-electric-commercial-vehicles"
+      ]
+    },
+    {
+      "categorySlug": "e-rickshaw-batteries",
+      "title": "Trontek 51.2V 105Ah LiFePO4 E-Rickshaw Battery Pack",
+      "brand": "Trontek",
+      "brandCountry": "India",
+      "brandWebsite": "https://trontek.com",
+      "mpn": "TRK-51105-LFP",
+      "genericName": "E-Rickshaw Lithium Battery Pack",
+      "hsnCode": "85076000",
+      "warrantyPeriod": "3 Years",
+      "certifications": "AIS-156 Phase II",
+      "shortDescription": "Commercial L3 e-rickshaw 51.2 V 105 Ah LiFePO4 battery pack engineered by Trontek with built-in smart BMS.",
+      "keyFeatures": [
+        "Nominal voltage 51.2 V, capacity 105 Ah (~5.38 kWh)",
+        "AIS-156 Phase II compliant LiFePO4 chemistry",
+        "Integrated Smart BMS for thermal and over-current protection",
+        "3-year manufacturer warranty"
+      ],
+      "specs": {
+        "chemistry": "LiFePO4",
+        "voltage": 51.2,
+        "capacity (Ah)": 105,
+        "certification": "AIS-156"
+      },
+      "sourceLinks": [
+        "https://trontek.com/products/e-rickshaw-lithium-battery/"
+      ]
+    },
+    {
+      "categorySlug": "e-rickshaw-batteries",
+      "title": "Eastman EM LFP S 51105 H 51.2V 105Ah E-Rickshaw Battery",
+      "brand": "Eastman",
+      "brandCountry": "India",
+      "brandWebsite": "https://eaplworld.com",
+      "mpn": "EM LFP S 51105 H",
+      "genericName": "E-Rickshaw Lithium Battery Pack",
+      "hsnCode": "85076000",
+      "warrantyPeriod": "36 Months",
+      "certifications": "AIS-156 Phase-II, IP67",
+      "shortDescription": "IP67 MS-GI encased 51.2 V 105 Ah LFP e-rickshaw pack from Eastman Auto & Power with iConnect Bluetooth diagnostics.",
+      "keyFeatures": [
+        "Nominal voltage 51.2 V, capacity 105 Ah",
+        "IP67 metal-clad enclosure, AIS-156 Phase-II compliant",
+        "Smart passive-balancing BMS with Bluetooth / iConnect telemetry"
+      ],
+      "specs": {
+        "chemistry": "LiFePO4",
+        "voltage": 51.2,
+        "capacity (Ah)": 105,
+        "certification": "AIS-156"
+      },
+      "sourceLinks": [
+        "https://www.eastmanevtech.in/Lithium%20Battery_ERB.pdf"
+      ]
+    },
+    {
+      "categorySlug": "e-rickshaw-batteries",
+      "title": "Inverted Energy Simba 51.2V 105Ah LiFePO4 E-Rickshaw Battery",
+      "brand": "Inverted Energy",
+      "brandCountry": "India",
+      "brandWebsite": "https://inverted.in",
+      "mpn": "SIMBA-51105",
+      "genericName": "E-Rickshaw Lithium Battery Pack",
+      "hsnCode": "85076000",
+      "certifications": "IP67",
+      "shortDescription": "Indian-engineered 5.4 kWh (51.2 V 105 Ah) IP67-sealed LFP battery pack powered by proprietary OJAS Smart BMS.",
+      "keyFeatures": [
+        "51.2 V 105 Ah (5.4 kWh) LiFePO4 chemistry",
+        "IP67 weather-sealed enclosure for L3 e-rickshaws",
+        "Proprietary OJAS Smart BMS integration"
+      ],
+      "specs": {
+        "chemistry": "LiFePO4",
+        "voltage": 51.2,
+        "capacity (Ah)": 105
+      },
+      "sourceLinks": [
+        "https://inverted.in/about"
+      ]
+    },
+    {
+      "categorySlug": "electric-scooter-batteries",
+      "title": "Trontek 60V Electric Scooter LiFePO4 Battery Pack",
+      "brand": "Trontek",
+      "brandCountry": "India",
+      "brandWebsite": "https://trontek.com",
+      "mpn": "TRK-SCOOT-60",
+      "genericName": "Electric Scooter Lithium Battery Pack",
+      "hsnCode": "85076000",
+      "shortDescription": "Lightweight LiFePO4 battery pack engineered by Trontek for low-speed and high-speed two-wheeler electric scooters.",
+      "keyFeatures": [
+        "60 V nominal system architecture for 2W scooters",
+        "Fast-charging compatible LiFePO4 chemistry",
+        "Integrated smart BMS protection"
+      ],
+      "specs": {
+        "chemistry": "LiFePO4",
+        "voltage": 60
+      },
+      "sourceLinks": [
+        "https://trontek.com/products/electric-scooter-battery/"
+      ]
+    },
+    {
+      "categorySlug": "electric-scooter-batteries",
+      "title": "Inverted Energy Prism 48V 30Ah EV Scooter Battery Pack",
+      "brand": "Inverted Energy",
+      "brandCountry": "India",
+      "brandWebsite": "https://inverted.in",
+      "mpn": "PRISM-4830",
+      "genericName": "Electric Scooter Lithium Battery Pack",
+      "hsnCode": "85076000",
+      "shortDescription": "Compact 1.44 kWh (48 V 30 Ah) two-wheeler traction pack built for urban Indian temperature extremes.",
+      "keyFeatures": [
+        "48 V nominal, 30 Ah (1.44 kWh) energy capacity",
+        "Engineered for high efficiency and long cycle life",
+        "OJAS smart BMS monitoring and thermal safety"
+      ],
+      "specs": {
+        "chemistry": "NMC",
+        "voltage": 48,
+        "capacity (Ah)": 30
+      },
+      "sourceLinks": [
+        "https://inverted.in/about"
+      ]
+    },
+    {
+      "categorySlug": "electric-scooter-batteries",
+      "title": "Okaya Rider Lithium 60V EV Scooter Battery Pack",
+      "brand": "Okaya",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.okaya.in",
+      "mpn": "OKY-RIDER-60",
+      "genericName": "Electric Scooter Lithium Battery Pack",
+      "hsnCode": "85076000",
+      "shortDescription": "Deep-cycle lithium traction pack from Okaya built for commercial two-wheeler and commuter EVs.",
+      "keyFeatures": [
+        "60 V lithium-ion traction configuration",
+        "Deep-cycle BMS balancing and thermal cutoff"
+      ],
+      "specs": {
+        "chemistry": "LiFePO4",
+        "voltage": 60
+      },
+      "sourceLinks": [
+        "https://www.okaya.in/"
+      ]
+    },
+    {
+      "categorySlug": "electric-cycle-batteries",
+      "title": "Hero Lectro Y5+ 36V 10.4Ah Detachable Li-Ion E-Cycle Battery",
+      "brand": "Hero Lectro",
+      "brandCountry": "India",
+      "brandWebsite": "https://herolectro.com",
+      "mpn": "HL-Y5P-3610",
+      "genericName": "Electric Cycle Battery Pack",
+      "hsnCode": "85076000",
+      "certifications": "IP67",
+      "shortDescription": "IP67 water- and dust-resistant 36 V 10.4 Ah detachable lithium-ion downtube battery engineered for Hero Lectro e-cycles.",
+      "keyFeatures": [
+        "36 V nominal voltage, 10.4 Ah (~374 Wh) capacity",
+        "IP67 sealed lockable detachable housing",
+        "Typical charge time 5 to 6 hours; built-in smart BMS"
+      ],
+      "specs": {
+        "chemistry": "NMC",
+        "voltage": 36,
+        "capacity (Ah)": 10.4
+      },
+      "sourceLinks": [
+        "https://herolectro.com/pages/y5-plus"
+      ]
+    },
+    {
+      "categorySlug": "electric-cycle-batteries",
+      "title": "EMotorad 36V 7.65Ah Removable E-Cycle Battery Pack",
+      "brand": "EMotorad",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.emotorad.com",
+      "mpn": "EM-X1-3607",
+      "genericName": "Electric Cycle Battery Pack",
+      "hsnCode": "85076000",
+      "shortDescription": "Removable 36 V 7.65 Ah (275 Wh) lithium-ion pack for EMotorad electric bicycles paired with 250 W motors.",
+      "keyFeatures": [
+        "36 V nominal, 7.65 Ah (275 Wh) lithium-ion capacity",
+        "Removable housing with integrated BMS",
+        "Charges via 36 V 2 A charger in ~3 to 4 hours"
+      ],
+      "specs": {
+        "chemistry": "NMC",
+        "voltage": 36,
+        "capacity (Ah)": 7.65
+      },
+      "sourceLinks": [
+        "https://www.emotorad.com/blogs/everything-you-need-to-know-about-e-cycle-batteries"
+      ]
+    },
+    {
+      "categorySlug": "e-loader-e-cart-batteries",
+      "title": "Inverted Energy Horizon 51.2V 210Ah L5 Cargo Loader Battery",
+      "brand": "Inverted Energy",
+      "brandCountry": "India",
+      "brandWebsite": "https://inverted.in",
+      "mpn": "HORIZON-51210",
+      "genericName": "E-Loader Lithium Battery Pack",
+      "hsnCode": "85076000",
+      "certifications": "IP67",
+      "shortDescription": "High-capacity 51.2 V 210 Ah LFP battery pack designed for L5 cargo loaders and heavy electric carts.",
+      "keyFeatures": [
+        "51.2 V nominal voltage, 210 Ah capacity (~10.75 kWh)",
+        "Heavy-duty LiFePO4 pack for L5 cargo three-wheelers",
+        "Smart OJAS BMS with thermal and current limits"
+      ],
+      "specs": {
+        "chemistry": "LiFePO4",
+        "voltage": 51.2,
+        "capacity (Ah)": 210
+      },
+      "sourceLinks": [
+        "https://inverted.in/about"
+      ]
+    },
+    {
+      "categorySlug": "e-loader-e-cart-batteries",
+      "title": "Eastman EM LFP L5 60105 60V 105Ah E-Loader Battery Pack",
+      "brand": "Eastman",
+      "brandCountry": "India",
+      "brandWebsite": "https://eaplworld.com",
+      "mpn": "EM LFP S 60105 H",
+      "genericName": "E-Loader Lithium Battery Pack",
+      "hsnCode": "85076000",
+      "certifications": "AIS-156 Phase-II, IP67",
+      "shortDescription": "Heavy-duty L5 e-loader LFP pack with AIS-156 Phase-II certification, GPS/IoT telemetry, and IP67 MS-GI enclosure.",
+      "keyFeatures": [
+        "60.8 V class LFP pack, 105 Ah capacity",
+        "AIS-156 Phase-II compliant with GPS/IoT & Bluetooth",
+        "IP67 dust and water ingress protection"
+      ],
+      "specs": {
+        "chemistry": "LiFePO4",
+        "voltage": 60.8,
+        "capacity (Ah)": 105,
+        "certification": "AIS-156"
+      },
+      "sourceLinks": [
+        "https://www.eastmanevtech.in/Lithium%20Battery_ERB.pdf"
+      ]
+    },
+    {
+      "categorySlug": "e-loader-e-cart-batteries",
+      "title": "Okaya LFP51100K 51.2V 100Ah Commercial EV Battery Pack",
+      "brand": "Okaya",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.okaya.in",
+      "mpn": "LFP51100K",
+      "genericName": "E-Loader Lithium Battery Pack",
+      "hsnCode": "85076000",
+      "certifications": "AIS-156 Phase-2, IP65",
+      "shortDescription": "16S1P prismatic 5.1 kWh LiFePO4 commercial traction battery with CAN telemetry and IP65 steel housing.",
+      "keyFeatures": [
+        "51.2 V nominal (16S1P prismatic), 100 Ah / 5.1 kWh",
+        "50 A continuous charge, 80 A continuous / 250 A 20s peak discharge",
+        "CAN BMS interface and AIS-156 Phase-2 compliance",
+        "Net weight ~45 kg"
+      ],
+      "specs": {
+        "chemistry": "LiFePO4",
+        "voltage": 51.2,
+        "capacity (Ah)": 100,
+        "Weight": 45,
+        "certification": "AIS-156"
+      },
+      "sourceLinks": [
+        "https://www.okaya.in/"
+      ]
+    },
+    {
+      "categorySlug": "lithium-inverter-batteries",
+      "title": "Luminous Helios 51.2V 100Ah LiFePO4 Inverter Battery",
+      "brand": "Luminous",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.luminousindia.com",
+      "mpn": "HELIOS-51100",
+      "genericName": "Lithium Inverter Battery",
+      "hsnCode": "85076000",
+      "shortDescription": "5.12 kWh home inverter and ESS LiFePO4 battery from Luminous with integrated BMS and CAN/RS485 inverter compatibility.",
+      "keyFeatures": [
+        "Nominal voltage 51.2 V, capacity 100 Ah (5.12 kWh)",
+        "Voltage window 44.8 V to 57.6 V",
+        "50 A max charge / 100 A continuous discharge",
+        "3000 to 5000 cycles with CAN / RS485 BMS",
+        "Dimensions ~440 x 640 x 147 mm, weight ~52 kg"
+      ],
+      "specs": {
+        "chemistry": "LiFePO4",
+        "voltage": 51.2,
+        "capacity (Ah)": 100,
+        "Weight": 52,
+        "Dimensions": "440 x 640 x 147 mm"
+      },
+      "sourceLinks": [
+        "https://www.luminousindia.com/batteries/helios-512v-100ah"
+      ]
+    },
+    {
+      "categorySlug": "lithium-inverter-batteries",
+      "title": "Loom Solar CAML10048 48V 100Ah Lithium Inverter Battery",
+      "brand": "Loom Solar",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.loomsolar.com",
+      "mpn": "CAML10048",
+      "genericName": "Lithium Inverter Battery",
+      "hsnCode": "85076000",
+      "shortDescription": "5 kWh 48 V / 51.2 V LiFePO4 energy storage battery from Loom Solar featuring fast charging and IoT monitoring.",
+      "keyFeatures": [
+        "48 V / 51.2 V nominal, 100 Ah (~5 kWh) LFP storage",
+        "1500 to 2000+ cycle service life",
+        "Fast-charging compatible with IoT KPI interface"
+      ],
+      "specs": {
+        "chemistry": "LiFePO4",
+        "voltage": 51.2,
+        "capacity (Ah)": 100
+      },
+      "sourceLinks": [
+        "https://www.loomsolar.com/pages/48v-lithium-battery"
+      ]
+    },
+    {
+      "categorySlug": "lithium-inverter-batteries",
+      "title": "Okaya POWER365 25.6V 100Ah Home Lithium Storage System",
+      "brand": "Okaya",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.okaya.in",
+      "mpn": "POWER365-256100",
+      "genericName": "Lithium Home Backup System",
+      "hsnCode": "85076000",
+      "warrantyPeriod": "60 Months",
+      "shortDescription": "Residential 25.6 V 100 Ah LFP backup unit from Okaya designed for 2000+ cycles and rapid 25 A charging.",
+      "keyFeatures": [
+        "25.6 V nominal, 100 Ah capacity (~2.56 kWh)",
+        "Built-in 25 A fast charging capability (4.5-5.5 hrs)",
+        "Aerosol fire suppression and AC/DC MCB protection",
+        "5-year (60-month) manufacturer warranty"
+      ],
+      "specs": {
+        "chemistry": "LiFePO4",
+        "voltage": 25.6,
+        "capacity (Ah)": 100
+      },
+      "sourceLinks": [
+        "https://www.okaya.in/power-solution/lithium-home-ess"
+      ]
+    },
+    {
+      "categorySlug": "tubular-inverter-batteries",
+      "title": "Exide InvaMaster IMTT1500 12V 150Ah Tall Tubular Inverter Battery",
+      "brand": "Exide",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.exidecare.com",
+      "mpn": "IMTT1500",
+      "genericName": "Tall Tubular Inverter Battery",
+      "hsnCode": "85072000",
+      "warrantyPeriod": "66 Months (48 FOC + 18 Pro-rata)",
+      "shortDescription": "150 Ah @ C20 tall tubular flooded lead-acid battery from Exide built for deep domestic power backup.",
+      "keyFeatures": [
+        "12 V 150 Ah capacity (@ C20 rating)",
+        "Dimensions ~500 x 189 x 412 mm",
+        "Filled weight ~57-59.8 kg",
+        "Long tubular plate design for frequent power cuts"
+      ],
+      "specs": {
+        "chemistry": "lead-acid",
+        "voltage": 12,
+        "capacity (Ah)": 150,
+        "Weight": 58,
+        "Dimensions": "500 x 189 x 412 mm"
+      },
+      "sourceLinks": [
+        "https://www.exidecare.com/find-exide/products/exide-invamaster/imtt1500"
+      ]
+    },
+    {
+      "categorySlug": "tubular-inverter-batteries",
+      "title": "Amaron Current AAM-CR-AM150TT54 12V 150Ah Tall Tubular Battery",
+      "brand": "Amaron",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.amaron.com",
+      "mpn": "AAM-CR-AM150TT54",
+      "genericName": "Tall Tubular Inverter Battery",
+      "hsnCode": "85072000",
+      "warrantyPeriod": "54 Months (36 FOC + 18 Pro-rata)",
+      "shortDescription": "Low-maintenance high-heat-tolerant 150 Ah tall tubular inverter battery from Amaron Current.",
+      "keyFeatures": [
+        "12 V nominal, 150 Ah tubular plate design",
+        "Dimensions ~500 x 190 x 410 mm",
+        "54-month manufacturer warranty"
+      ],
+      "specs": {
+        "chemistry": "lead-acid",
+        "voltage": 12,
+        "capacity (Ah)": 150,
+        "Dimensions": "500 x 190 x 410 mm"
+      },
+      "sourceLinks": [
+        "https://www.amaron.com/inverter-and-batteries/inverter-batteries/AAM-CR-AM150TT54"
+      ]
+    },
+    {
+      "categorySlug": "solar-batteries",
+      "title": "Luminous LPTT 12150H 12V 150Ah C10 Solar Tall Tubular Battery",
+      "brand": "Luminous",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.luminousindia.com",
+      "mpn": "LPTT 12150H",
+      "genericName": "Solar Tall Tubular Battery",
+      "hsnCode": "85072000",
+      "warrantyPeriod": "60 Months",
+      "shortDescription": "C10-rated deep-cycle 150 Ah solar tubular battery from Luminous engineered for up to 1500 cycles at 80% DOD.",
+      "keyFeatures": [
+        "12 V 150 Ah @ C10 solar deep-cycle rating",
+        "Up to 1500 cycles at 80% DOD / 5000 cycles at 20% DOD",
+        "Dimensions ~502 x 191 x 440 mm, filled weight ~59.6 kg",
+        "Electrolyte volume ~20.4 L; low water loss alloy"
+      ],
+      "specs": {
+        "chemistry": "lead-acid",
+        "voltage": 12,
+        "capacity (Ah)": 150,
+        "Weight": 59.6,
+        "Dimensions": "502 x 191 x 440 mm"
+      },
+      "sourceLinks": [
+        "https://www.luminousindia.com/solar-batteries/solar-battery-lptt-12150h"
+      ]
+    },
+    {
+      "categorySlug": "solar-batteries",
+      "title": "Amaron Solar AAM-CR-AR150TN54 12V 150Ah Tall Tubular Battery",
+      "brand": "Amaron",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.amaron.com",
+      "mpn": "AAM-CR-AR150TN54",
+      "genericName": "Solar Tubular Battery",
+      "hsnCode": "85072000",
+      "warrantyPeriod": "54 Months",
+      "shortDescription": "Tall tubular 150 Ah solar backup battery designed by Amaron for daily deep solar charge-discharge cycling.",
+      "keyFeatures": [
+        "12 V 150 Ah tubular plate architecture",
+        "Designed for solar off-grid and hybrid inverter systems",
+        "54-month warranty"
+      ],
+      "specs": {
+        "chemistry": "lead-acid",
+        "voltage": 12,
+        "capacity (Ah)": 150
+      },
+      "sourceLinks": [
+        "https://www.amaron.com/inverter-and-batteries/inverter-batteries/AAM-CR-AR150TN54"
+      ]
+    },
+    {
+      "categorySlug": "solar-batteries",
+      "title": "Eastman Solar CTC 48V 100Ah Lithium Battery Bank",
+      "brand": "Eastman",
+      "brandCountry": "India",
+      "brandWebsite": "https://eastmansolar.in",
+      "mpn": "CTC-SOLAR-48100",
+      "genericName": "Solar Lithium Battery Bank",
+      "hsnCode": "85076000",
+      "shortDescription": "Residential and commercial solar LiFePO4 battery bank from Eastman Solar designed for hybrid MPPT inverters.",
+      "keyFeatures": [
+        "LiFePO4 solar energy storage architecture",
+        "High-temperature solar inverter BMS compatibility"
+      ],
+      "specs": {
+        "chemistry": "LiFePO4",
+        "voltage": 48,
+        "capacity (Ah)": 100
+      },
+      "sourceLinks": [
+        "https://eastmansolar.in/sites/default/files/2026-06/CTC_SOLAR_LITHIUM_BATTERIES.pdf"
+      ]
+    },
+    {
+      "categorySlug": "telecom-batteries",
+      "title": "Exide NEPST Telecom 12V VRLA Standby Battery",
+      "brand": "Exide",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.exideindustries.com",
+      "mpn": "NEPST",
+      "genericName": "Telecom AGM VRLA Battery",
+      "hsnCode": "85072000",
+      "shortDescription": "Standby telecom AGM VRLA battery series from Exide Industries conforming to TEC GR/TX/BAT-001/04 and IEC 60896-21/22.",
+      "keyFeatures": [
+        "Up to 20-year design float life at 27 C",
+        "Antimony-free lead-calcium-tin grid alloy (< 0.5% weekly self-discharge)",
+        "Meets TEC, JIS C 8704-2, and IEC 60896-21/22 standards"
+      ],
+      "specs": {
+        "chemistry": "lead-acid",
+        "voltage": 12
+      },
+      "sourceLinks": [
+        "https://www.exideindustries.com/products/infrastructure-batteries/telecommunications.aspx"
+      ]
+    },
+    {
+      "categorySlug": "telecom-batteries",
+      "title": "HBL Triumph FT 12V Front-Terminal Telecom VRLA Battery",
+      "brand": "HBL Power Systems",
+      "brandCountry": "India",
+      "brandWebsite": "https://hblbatteries.com",
+      "mpn": "TRIUMPH-FT-12V",
+      "genericName": "Front-Terminal Telecom Battery",
+      "hsnCode": "85072000",
+      "shortDescription": "19-inch / 23-inch rack-friendly front-terminal AGM/Gel telecom battery engineered by HBL Power Systems.",
+      "keyFeatures": [
+        "12 V front-terminal rack access for telecom BTS cabinets",
+        "UL94-V0 flame-retardant ABS/PP enclosure options",
+        "Float voltage 13.5 V (2.25 VPC) @ 27 C; IEC 60896-21/22"
+      ],
+      "specs": {
+        "chemistry": "lead-acid",
+        "voltage": 12
+      },
+      "sourceLinks": [
+        "https://hblbatteries.com/12VFront-terminal-product-brochure.pdf"
+      ]
+    },
+    {
+      "categorySlug": "forklift-batteries",
+      "title": "Exide GenX PzS 48V Traction Forklift Battery",
+      "brand": "Exide",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.exideindustries.com",
+      "mpn": "GENX-PZS",
+      "genericName": "Traction Forklift Battery",
+      "hsnCode": "85072000",
+      "shortDescription": "Heavy-duty tubular PzS flooded traction battery engineered by Exide Industries with ~15% higher capacity in standard trays.",
+      "keyFeatures": [
+        "Tubular positive spine PzS flooded lead-acid architecture",
+        "Available in 24V, 36V, and 48V industrial forklift configurations",
+        "Supports Opportunity Rapid Charging with air agitation option"
+      ],
+      "specs": {
+        "chemistry": "lead-acid",
+        "voltage": 48
+      },
+      "sourceLinks": [
+        "https://www.exideindustries.com/products/infrastructure-batteries/traction-motive-power.aspx"
+      ]
+    },
+    {
+      "categorySlug": "forklift-batteries",
+      "title": "EnerSys Hawker Perfect Plus 48V PzS Forklift Battery",
+      "brand": "EnerSys Hawker",
+      "brandCountry": "USA",
+      "brandWebsite": "https://www.enersys.com",
+      "mpn": "PERFECT-PLUS-PZS",
+      "genericName": "Motive Power Forklift Battery",
+      "hsnCode": "85072000",
+      "shortDescription": "DIN/BS motive-power flooded tubular traction battery delivering 120 Ah to 1860 Ah @ C5 across 12 V - 120 V systems.",
+      "keyFeatures": [
+        "Die-cast tubular positive plates (PzS flooded design)",
+        "C5 capacities from 120 Ah to 1860 Ah",
+        "Modular 12 V to 120 V traction tray assemblies"
+      ],
+      "specs": {
+        "chemistry": "lead-acid",
+        "voltage": 48
+      },
+      "sourceLinks": [
+        "https://www.enersys.com/en/products/batteries/hawker/perfect-plus/"
+      ]
+    },
+    {
+      "categorySlug": "forklift-batteries",
+      "title": "HOPPECKE trak uplift quadro 48V HPzS Forklift Battery",
+      "brand": "HOPPECKE",
+      "brandCountry": "Germany",
+      "brandWebsite": "https://www.hoppecke.com",
+      "mpn": "TRAK-UPLIFT-QUADRO",
+      "genericName": "HPzS Traction Forklift Battery",
+      "hsnCode": "85072000",
+      "shortDescription": "Double-pole low-resistance HPzS traction battery series from HOPPECKE designed for multi-shift heavy forklifts.",
+      "keyFeatures": [
+        "HPzS vented tubular cells with double-pole low-resistance terminals",
+        "64 Ah to 1550 Ah (@ C5) across 12 V to 120 V trays",
+        "Conforms to DIN EN 60254-2; supports trak|air & aquafill"
+      ],
+      "specs": {
+        "chemistry": "lead-acid",
+        "voltage": 48
+      },
+      "sourceLinks": [
+        "https://www.hoppecke.com/fileadmin/Redakteur/Hoppecke-Main/Products-Import/trak_uplift_quadro_data_sheet_en.pdf"
+      ]
+    },
+    {
+      "categorySlug": "smf-vrla-batteries",
+      "title": "Amara Raja Quanta 12V SMF VRLA Battery",
+      "brand": "Amara Raja",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.amararajaeandm.com",
+      "mpn": "QUANTA-12V",
+      "genericName": "SMF VRLA Battery",
+      "hsnCode": "85072000",
+      "shortDescription": "Valve-regulated AGM UPS and backup battery from Amara Raja featuring PPCP flame-retardant housing and low self-discharge.",
+      "keyFeatures": [
+        "12 V AGM sealed maintenance-free VRLA design",
+        "Fire-retardant PPCP container; JIS C 8702 / IEC compliant",
+        "< 1% self-discharge per week at 27 C"
+      ],
+      "specs": {
+        "chemistry": "lead-acid",
+        "voltage": 12
+      },
+      "sourceLinks": [
+        "https://www.amararajaeandm.com/Files/Products/QUANTA_SILVER(DIGITAL_VIEW)1.pdf"
+      ]
+    },
+    {
+      "categorySlug": "smf-vrla-batteries",
+      "title": "Exide GTB Gel Tubular VRLA Battery",
+      "brand": "Exide",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.exideindustries.com",
+      "mpn": "GTB-GEL",
+      "genericName": "Gel Tubular VRLA Battery",
+      "hsnCode": "85072000",
+      "shortDescription": "Spillage-proof Gel Tubular VRLA battery series from Exide Industries engineered for telecom, solar, and cyclic industrial use.",
+      "keyFeatures": [
+        "Maintenance-free Gel electrolyte with tubular plates",
+        "Built for cyclic solar and remote telecom installations"
+      ],
+      "specs": {
+        "chemistry": "lead-acid",
+        "voltage": 12
+      },
+      "sourceLinks": [
+        "https://docs.exideindustries.com/pdf/industrial-batteries/GEL-Tubular-GTB-Range.pdf"
+      ]
+    },
+    {
+      "categorySlug": "car-batteries",
+      "title": "Exide Mileage ML38B20L 12V 35Ah Car Battery",
+      "brand": "Exide",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.exidecare.com",
+      "mpn": "ML38B20L",
+      "genericName": "Automotive Car Battery",
+      "hsnCode": "85071000",
+      "shortDescription": "35 Ah compact hatchback automotive starter battery delivering ~332 A CCA with robust vibration resistance.",
+      "keyFeatures": [
+        "12 V nominal, 35 Ah @ C20 capacity",
+        "Cold Cranking Amperes (CCA) ~332 A",
+        "Left-hand positive layout for compact hatchbacks"
+      ],
+      "specs": {
+        "chemistry": "lead-acid",
+        "voltage": 12,
+        "capacity (Ah)": 35
+      },
+      "sourceLinks": [
+        "https://www.exidecare.com/brand/exide-mileage"
+      ]
+    },
+    {
+      "categorySlug": "car-batteries",
+      "title": "Livguard Maintenance-Free 12V Automotive Car Battery",
+      "brand": "Livguard",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.livguard.com",
+      "mpn": "LG-CAR-35",
+      "genericName": "Automotive Car Battery",
+      "hsnCode": "85071000",
+      "shortDescription": "High-cranking automotive starter battery engineered by Livguard for passenger hatchbacks and sedans.",
+      "keyFeatures": [
+        "12 V maintenance-free automotive starter architecture",
+        "Engineered for high under-hood thermal stability"
+      ],
+      "specs": {
+        "chemistry": "lead-acid",
+        "voltage": 12
+      },
+      "sourceLinks": [
+        "https://www.livguard.com/battery"
+      ]
+    },
+    {
+      "categorySlug": "bike-batteries",
+      "title": "Amaron Pro Bike Rider AP-BTZ4L 12V 3Ah VRLA Bike Battery",
+      "brand": "Amaron",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.amaron.com",
+      "mpn": "AP-BTZ4L",
+      "genericName": "Two-Wheeler VRLA Battery",
+      "hsnCode": "85071000",
+      "warrantyPeriod": "48 Months (24 FOC + 24 Pro-rata)",
+      "shortDescription": "Factory-charged spill-proof VRLA AGM two-wheeler battery measuring 113 x 70 x 85 mm.",
+      "keyFeatures": [
+        "12 V nominal, compact 3-4 Ah class TZ4L footprint",
+        "Dimensions 113 x 70 x 85 mm, zero-maintenance AGM VRLA",
+        "48-month total warranty"
+      ],
+      "specs": {
+        "chemistry": "lead-acid",
+        "voltage": 12,
+        "Dimensions": "113 x 70 x 85 mm"
+      },
+      "sourceLinks": [
+        "https://www.amaron.com/product/amaron-pro-bike-rider-2-wheeler-battery-apbtz4l-abr-pr-apbtz4l/138/view"
+      ]
+    },
+    {
+      "categorySlug": "bike-batteries",
+      "title": "Exide Xplore ETZ4L 12V VRLA Motorcycle Battery",
+      "brand": "Exide",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.exidecare.com",
+      "mpn": "ETZ4L",
+      "genericName": "Two-Wheeler VRLA Battery",
+      "hsnCode": "85071000",
+      "warrantyPeriod": "48 Months",
+      "shortDescription": "Calcium-effect AGM VRLA zero-maintenance motorcycle and scooter starter battery from Exide Xplore.",
+      "keyFeatures": [
+        "12 V TZ4L class VRLA sealed construction (~113 x 70 x 85 mm)",
+        "AGM Calcium technology for low self-discharge"
+      ],
+      "specs": {
+        "chemistry": "lead-acid",
+        "voltage": 12,
+        "Dimensions": "113 x 70 x 85 mm"
+      },
+      "sourceLinks": [
+        "https://www.exidecare.com/find-exide/batteries-for-two-wheeler"
+      ]
+    },
+    {
+      "categorySlug": "bike-batteries",
+      "title": "Tata Green Velocity VRLA 12V Two-Wheeler Battery",
+      "brand": "Tata Green Batteries",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.tatagreenbattery.com",
+      "mpn": "TG-VEL-TZ4L",
+      "genericName": "Two-Wheeler VRLA Battery",
+      "hsnCode": "85071000",
+      "shortDescription": "Sealed VRLA two-wheeler battery from Tata AutoComp GY Batteries engineered for Indian commuter motorcycles and scooters.",
+      "keyFeatures": [
+        "12 V maintenance-free VRLA motorcycle construction",
+        "Vibration-resistant casing for Indian roads"
+      ],
+      "specs": {
+        "chemistry": "lead-acid",
+        "voltage": 12
+      },
+      "sourceLinks": [
+        "https://stores.tatagreenbattery.com/tata-green-batteries-arunachala-logistics-private-limited-arunachala-logistics-private-limited-battery-store-nallur-krishnagiri-447807/Home"
+      ]
+    },
+    {
+      "categorySlug": "truck-tractor-batteries",
+      "title": "Exide Xpress XP1500 12V 150Ah Commercial Truck & Tractor Battery",
+      "brand": "Exide",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.exidecare.com",
+      "mpn": "XP1500",
+      "genericName": "Commercial Vehicle Battery",
+      "hsnCode": "85071000",
+      "warrantyPeriod": "36 to 42 Months",
+      "shortDescription": "Heavy-duty 150 Ah @ C20 flat-plate starter battery with reinforced ribbed polypropylene container for trucks and tractors.",
+      "keyFeatures": [
+        "12 V 150 Ah @ C20 capacity (~10.4 L electrolyte)",
+        "Dimensions 508 x 222 x 257 mm, filled weight ~41.4-42.5 kg",
+        "Heavy-duty spark-arrestor vent plugs and vibration-resistant container"
+      ],
+      "specs": {
+        "chemistry": "lead-acid",
+        "voltage": 12,
+        "capacity (Ah)": 150,
+        "Weight": 42,
+        "Dimensions": "508 x 222 x 257 mm"
+      },
+      "sourceLinks": [
+        "https://www.exidecare.com/brand/exide-xpress"
+      ]
+    },
+    {
+      "categorySlug": "drone-rc-batteries",
+      "title": "Tattu R-Line V6 1300mAh 22.2V 6S 160C LiPo Battery",
+      "brand": "Tattu",
+      "brandCountry": "China",
+      "brandWebsite": "https://genstattu.com",
+      "mpn": "TA-RL6S1300-160",
+      "genericName": "6S LiPo Drone Battery",
+      "hsnCode": "85076000",
+      "shortDescription": "FPV racing and high-thrust 6S1P LiPo pack from Tattu with XT60 connector, 160C discharge rating, and ~203 g weight.",
+      "keyFeatures": [
+        "1300 mAh 6S1P (22.2 V) 160C discharge rate",
+        "XT60 power connector",
+        "Dimensions 78 x 39.5 x 33 mm, weight ~203 g"
+      ],
+      "specs": {
+        "chemistry": "NMC",
+        "voltage": 22.2,
+        "capacity (Ah)": 1.3,
+        "Weight": 203,
+        "Dimensions": "78 x 39.5 x 33 mm"
+      },
+      "sourceLinks": [
+        "https://genstattu.com/tattu-r-line-v6-1300mah-6s-160c-22-2v-st-lipo-battery-with-xt60-plug/"
+      ]
+    },
+    {
+      "categorySlug": "drone-rc-batteries",
+      "title": "CNHL Speedy Pizza 2200mAh 22.2V 6S 120C LiPo Battery",
+      "brand": "CNHL",
+      "brandCountry": "China",
+      "brandWebsite": "https://chinahobbyline.com",
+      "mpn": "CNHL-2200-6S120",
+      "genericName": "6S LiPo Drone Battery",
+      "hsnCode": "85076000",
+      "shortDescription": "High-discharge 2200 mAh 6S 120C LiPo pack from China Hobby Line measuring 117 x 38 x 36 mm.",
+      "keyFeatures": [
+        "2200 mAh (2.2 Ah), 22.2 V (6S) LiPo",
+        "120C continuous discharge architecture",
+        "Dimensions 117 x 38 x 36 mm, weight ~315 g"
+      ],
+      "specs": {
+        "chemistry": "NMC",
+        "voltage": 22.2,
+        "capacity (Ah)": 2.2,
+        "Weight": 315,
+        "Dimensions": "117 x 38 x 36 mm"
+      },
+      "sourceLinks": [
+        "https://chinahobbyline.com/products/cnhl-speedy-pizza-2200mah-6s-120c-lipo-battery"
+      ]
+    },
+    {
+      "categorySlug": "aa-aaa-batteries",
+      "title": "Energizer E91 AA Alkaline Battery, 1.5V 3000mAh",
+      "brand": "Energizer",
+      "brandCountry": "USA",
+      "brandWebsite": "https://energizer.com",
+      "mpn": "E91",
+      "genericName": "AA Alkaline Primary Cell",
+      "hsnCode": "85061000",
+      "shortDescription": "Industrial-grade 1.5 V AA alkaline Zn/MnO2 primary battery weighing 23.0 g with standard 14.5 x 50.5 mm dimensions.",
+      "keyFeatures": [
+        "1.5 V alkaline Zn/MnO2 chemistry, ~3000 mAh (to 0.8 V)",
+        "Typical weight 23.0 g",
+        "IEC LR6 dimensions 14.5 x 50.5 mm"
+      ],
+      "specs": {
+        "voltage": 1.5,
+        "capacity (Ah)": 3,
+        "Weight": 23,
+        "Dimensions": "14.5 x 50.5 mm"
+      },
+      "sourceLinks": [
+        "https://energizer.com/wp-content/uploads/2025/01/e91_max_na.pdf"
+      ]
+    },
+    {
+      "categorySlug": "aa-aaa-batteries",
+      "title": "Energizer Ultimate Lithium L92 AAA Battery, 1.5V 1250mAh",
+      "brand": "Energizer",
+      "brandCountry": "USA",
+      "brandWebsite": "https://energizer.com",
+      "mpn": "L92",
+      "genericName": "AAA Lithium Primary Cell",
+      "hsnCode": "85065000",
+      "shortDescription": "Lightweight 7.6 g Li/FeS2 AAA 1.5 V primary battery engineered for extreme cold and long shelf stability.",
+      "keyFeatures": [
+        "Lithium/Iron Disulfide (Li/FeS2) 1.5 V primary cell",
+        "Typical capacity ~1250 mAh (to 0.8 V)",
+        "Lightweight 7.6 g construction (10.5 x 44.5 mm)"
+      ],
+      "specs": {
+        "voltage": 1.5,
+        "capacity (Ah)": 1.25,
+        "Weight": 7.6,
+        "Dimensions": "10.5 x 44.5 mm"
+      },
+      "sourceLinks": [
+        "https://data.energizer.com/pdfs/L92GL0725.pdf"
+      ]
+    },
+    {
+      "categorySlug": "rechargeable-aa-aaa-batteries",
+      "title": "Panasonic Eneloop BK-3MCCA AA Ni-MH Battery, 1.2V 2000mAh",
+      "brand": "Panasonic",
+      "brandCountry": "Japan",
+      "brandWebsite": "https://www.panasonic.com",
+      "mpn": "BK-3MCCA",
+      "genericName": "Rechargeable AA Ni-MH Cell",
+      "hsnCode": "85075000",
+      "shortDescription": "Low self-discharge AA Ni-MH cell rated up to 2100 charge cycles while retaining ~70% charge over 10 years of storage.",
+      "keyFeatures": [
+        "Typical 2000 mAh (min 1900 mAh), 1.2 V nominal",
+        "Up to 2100 recharge cycles; ~25 mOhm internal impedance",
+        "Dimensions 14.35 x 50.4 mm, weight ~27 g",
+        "Charge: 0 C to 40 C; Discharge: -20 C to 50 C"
+      ],
+      "specs": {
+        "voltage": 1.2,
+        "capacity (Ah)": 2,
+        "Internal resistance": 25,
+        "Weight": 27,
+        "Dimensions": "14.35 x 50.4 mm",
+        "Cycle life": "Up to 2100 cycles"
+      },
+      "sourceLinks": [
+        "https://www.panasonic.com/ca/consumer/batteries/rechargeable/eneloop/bk3mcca8ba.html"
+      ]
+    },
+    {
+      "categorySlug": "rechargeable-aa-aaa-batteries",
+      "title": "Energizer Recharge NH15-2000 AA Ni-MH Battery, 1.2V 2000mAh",
+      "brand": "Energizer",
+      "brandCountry": "USA",
+      "brandWebsite": "https://energizer.com",
+      "mpn": "NH15-2000",
+      "genericName": "Rechargeable AA Ni-MH Cell",
+      "hsnCode": "85075000",
+      "shortDescription": "IEC HR6 2000 mAh AA Ni-MH rechargeable battery tested at 0.2C discharge to 1.0 V.",
+      "keyFeatures": [
+        "Rated 2000 mAh @ 0.2C (21 C to 1.0 V), 1.2 V nominal",
+        "AC impedance ~12 mOhm @ 1000 Hz (charged)",
+        "Typical weight 27-30 g"
+      ],
+      "specs": {
+        "voltage": 1.2,
+        "capacity (Ah)": 2,
+        "Internal resistance": 12,
+        "Weight": 28
+      },
+      "sourceLinks": [
+        "https://energizer.com/wp-content/uploads/2024/09/nh15-2000.pdf"
+      ]
+    },
+    {
+      "categorySlug": "rechargeable-aa-aaa-batteries",
+      "title": "GP ReCyko Pro AA Ni-MH Battery, 1.2V 2000mAh",
+      "brand": "GP Batteries",
+      "brandCountry": "Hong Kong",
+      "brandWebsite": "https://intls.gpbatteries.com",
+      "mpn": "GP200AAHCB",
+      "genericName": "Rechargeable AA Ni-MH Cell",
+      "hsnCode": "85075000",
+      "shortDescription": "Low self-discharge HR6 Ni-MH cell retaining up to 70% charge after 5 years at 20 C.",
+      "keyFeatures": [
+        "Rated 2000 mAh, 1.2 V nominal voltage",
+        "Average internal resistance ~21 mOhm (max 28 mOhm @ 1 kHz)",
+        "Discharge operating range -20 C to +50 C, weight ~30 g"
+      ],
+      "specs": {
+        "voltage": 1.2,
+        "capacity (Ah)": 2,
+        "Internal resistance": 21,
+        "Weight": 30
+      },
+      "sourceLinks": [
+        "https://intls.gpbatteries.com/products/recyko-pro-battery-2000-aa-4"
+      ]
+    },
+    {
+      "categorySlug": "coin-button-cells",
+      "title": "Duracell CR2032 3V Lithium Coin Cell Battery, 225mAh",
+      "brand": "Duracell",
+      "brandCountry": "USA",
+      "brandWebsite": "https://www.duracell.in",
+      "mpn": "CR2032",
+      "genericName": "Lithium Coin Cell",
+      "hsnCode": "85065000",
+      "shortDescription": "3.0 V Lithium Manganese Dioxide CR2032 button cell featuring a non-toxic bitter safety coating.",
+      "keyFeatures": [
+        "3.0 V Li/MnO2 coin cell (~225 mAh @ 15 kOhm load to 2.0 V)",
+        "Dimensions 20.0 x 3.2 mm, weight ~3.14 g",
+        "Max continuous drain 3.0 mA; -20 C to 60 C"
+      ],
+      "specs": {
+        "voltage": 3,
+        "capacity (Ah)": 0.225,
+        "Weight": 3.14,
+        "Dimensions": "20.0 x 3.2 mm"
+      },
+      "sourceLinks": [
+        "https://www.duracell.in/product/duracell-specialty-2032-lithium-coin-battery-3v/"
+      ]
+    },
+    {
+      "categorySlug": "coin-button-cells",
+      "title": "Maxell CR2032 3V Lithium Manganese Dioxide Coin Cell, 220mAh",
+      "brand": "Maxell",
+      "brandCountry": "Japan",
+      "brandWebsite": "https://biz.maxell.com",
+      "mpn": "CR2032",
+      "genericName": "Lithium Coin Cell",
+      "hsnCode": "85065000",
+      "shortDescription": "Industrial-grade Japanese CR2032 3.0 V primary lithium coin cell rated at 220 mAh to 2.0 V cut-off.",
+      "keyFeatures": [
+        "Nominal voltage 3.0 V, rated capacity 220 mAh",
+        "Standard 20.0 x 3.2 mm footprint, typical weight 3.0 g"
+      ],
+      "specs": {
+        "voltage": 3,
+        "capacity (Ah)": 0.22,
+        "Weight": 3,
+        "Dimensions": "20.0 x 3.2 mm"
+      },
+      "sourceLinks": [
+        "https://biz.maxell.com/en/primary_batteries/data_sheet/CR2032_Data_sheet_e.pdf"
+      ]
+    },
+    {
+      "categorySlug": "coin-button-cells",
+      "title": "Renata CR2032 MFR 3V Swiss Lithium Coin Cell, 235mAh",
+      "brand": "Renata",
+      "brandCountry": "Switzerland",
+      "brandWebsite": "https://www.renata.com",
+      "mpn": "CR2032 MFR",
+      "genericName": "Lithium Coin Cell",
+      "hsnCode": "85065000",
+      "shortDescription": "High-reliability Swiss CR2032 MFR coin cell rated at 225-235 mAh for BMS RTC, industrial meters, and medical boards.",
+      "keyFeatures": [
+        "Nominal voltage 3.0 V, capacity 225-235 mAh",
+        "Weight ~2.8 g, diameter 20.0 mm x height 3.2 mm"
+      ],
+      "specs": {
+        "voltage": 3,
+        "capacity (Ah)": 0.235,
+        "Weight": 2.8,
+        "Dimensions": "20.0 x 3.2 mm"
+      },
+      "sourceLinks": [
+        "https://www.renata.com/en/products/lithium-batteries/cr2032-mfr/"
+      ]
+    },
+    {
+      "categorySlug": "9v-batteries",
+      "title": "Energizer 522 9V Alkaline Prismatic Battery, 550mAh",
+      "brand": "Energizer",
+      "brandCountry": "USA",
+      "brandWebsite": "https://energizer.com",
+      "mpn": "522",
+      "genericName": "9V Alkaline Battery",
+      "hsnCode": "85061000",
+      "shortDescription": "ANSI 1604A / IEC 6LR61 9.0 V alkaline battery rated ~550 mAh to 4.8 V cutoff for multimeters and smoke alarms.",
+      "keyFeatures": [
+        "9.0 V nominal voltage, ~550 mAh continuous to 4.8 V",
+        "Dimensions 26.5 x 17.5 x 48.5 mm, typical weight 45.0 g"
+      ],
+      "specs": {
+        "voltage": 9,
+        "capacity (Ah)": 0.55,
+        "Weight": 45,
+        "Dimensions": "26.5 x 17.5 x 48.5 mm"
+      },
+      "sourceLinks": [
+        "https://energizer.com/"
+      ]
+    },
+    {
+      "categorySlug": "custom-lithium-battery-packs",
+      "title": "Inverted Energy Custom OEM Lithium Battery Pack Solutions",
+      "brand": "Inverted Energy",
+      "brandCountry": "India",
+      "brandWebsite": "https://inverted.in",
+      "mpn": "IE-CUSTOM-PACK",
+      "genericName": "Custom Lithium Battery Pack",
+      "hsnCode": "85076000",
+      "shortDescription": "Application-tailored LFP and NMC custom lithium battery assemblies with OJAS Smart BMS built in India for EV and stationary systems.",
+      "keyFeatures": [
+        "Custom 12V to 72V+ LiFePO4 and NMC configurations",
+        "Integrated proprietary OJAS Smart BMS",
+        "Optional CAN/RS485 telemetry and IP67 metal enclosures"
+      ],
+      "specs": {
+        "chemistry": "LiFePO4"
+      },
+      "sourceLinks": [
+        "https://inverted.in/about"
+      ]
+    },
+    {
+      "categorySlug": "custom-lithium-battery-packs",
+      "title": "Trontek Custom EV & Storage Lithium Battery Packs",
+      "brand": "Trontek",
+      "brandCountry": "India",
+      "brandWebsite": "https://trontek.com",
+      "mpn": "TRK-CUSTOM-LFP",
+      "genericName": "Custom Lithium Battery Pack",
+      "hsnCode": "85076000",
+      "shortDescription": "Bespoke 36 V to 72 V lithium-ion and LFP battery assemblies engineered by Trontek for commercial EV and OEM fleets.",
+      "keyFeatures": [
+        "Modular 36V, 48V, 60V, and 72V OEM pack configurations",
+        "Smart BMS cell-balancing and thermal protection"
+      ],
+      "specs": {
+        "chemistry": "LiFePO4"
+      },
+      "sourceLinks": [
+        "https://trontek.com/products/e-rickshaw-lithium-battery/"
+      ]
+    },
+    {
+      "categorySlug": "custom-lithium-battery-packs",
+      "title": "Okaya Custom Industrial & EV Lithium Battery Packs",
+      "brand": "Okaya",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.okaya.in",
+      "mpn": "OKY-CUSTOM-LFP",
+      "genericName": "Custom Lithium Battery Pack",
+      "hsnCode": "85076000",
+      "shortDescription": "Prismatic LFP modular battery pack platform with CAN communication and AIS-156 compliant enclosure options.",
+      "keyFeatures": [
+        "Prismatic LiFePO4 configurable architecture",
+        "CANbus smart BMS and IP65/IP67 cabinet options"
+      ],
+      "specs": {
+        "chemistry": "LiFePO4"
+      },
+      "sourceLinks": [
+        "https://www.okaya.in/"
+      ]
+    },
+    {
+      "categorySlug": "lithium-battery-chargers",
+      "title": "Victron Energy Phoenix Smart IP43 Charger 48V",
+      "brand": "Victron Energy",
+      "brandCountry": "Netherlands",
+      "brandWebsite": "https://www.victronenergy.com",
+      "mpn": "PSC48",
+      "genericName": "Smart Lithium Battery Charger",
+      "hsnCode": "85044090",
+      "shortDescription": "Programmable adaptive multi-stage battery charger from Victron Energy supporting 12 V, 24 V, and 48 V Li-ion/LiFePO4 packs with BMS remote interface.",
+      "keyFeatures": [
+        "Adaptive LiFePO4 & Li-ion multi-stage charging algorithm",
+        "Remote BMS on/off interface & Bluetooth Smart VictronConnect",
+        "Available across 12V, 24V, and 48V architectures"
+      ],
+      "specs": {
+        "chemistry": "LiFePO4",
+        "voltage": 48
+      },
+      "sourceLinks": [
+        "https://www.victronenergy.com/chargers/phoenix-smart-ip43-charger"
+      ]
+    },
+    {
+      "categorySlug": "lithium-battery-chargers",
+      "title": "NOCO GeniusPRO 25 Multi-Voltage Lithium & Lead-Acid Charger",
+      "brand": "NOCO",
+      "brandCountry": "USA",
+      "brandWebsite": "https://no.co",
+      "mpn": "GENIUSPRO25",
+      "genericName": "Multi-Voltage Lithium Charger",
+      "hsnCode": "85044090",
+      "shortDescription": "25 A (6V/12V) and 12.5 A (24V) commercial charger from NOCO featuring dedicated LiFePO4 mode and 0.0 V Force recovery.",
+      "keyFeatures": [
+        "Supports 6V, 12V (25 A) and 24V (12.5 A) batteries",
+        "Dedicated LiFePO4 lithium charging profile + Force mode down to 0 V",
+        "Thermal compensation sensor and spark-proof protection"
+      ],
+      "specs": {
+        "chemistry": "LiFePO4",
+        "voltage": 24
+      },
+      "sourceLinks": [
+        "https://no.co/geniuspro25/specs"
+      ]
+    },
+    {
+      "categorySlug": "lifepo4-battery-chargers",
+      "title": "Victron Energy Blue Smart IP65 12V 15A LiFePO4 Charger",
+      "brand": "Victron Energy",
+      "brandCountry": "Netherlands",
+      "brandWebsite": "https://www.victronenergy.com",
+      "mpn": "BPC121531064R",
+      "genericName": "IP65 LiFePO4 Battery Charger",
+      "hsnCode": "85044090",
+      "certifications": "IP65",
+      "shortDescription": "Dustproof and waterproof IP65 smart charger featuring 95% efficiency, 0 V dead-battery startup, and dedicated 14.2 V Li-ion absorption profile.",
+      "keyFeatures": [
+        "100-250 VAC input, 12 V 15 A DC output (~95% efficiency)",
+        "Dedicated Li-ion profile (14.2 V absorption / 13.5 V storage)",
+        "7-step smart algorithm with 0 V low-voltage recovery",
+        "Built-in Bluetooth Smart for VictronConnect configuration"
+      ],
+      "specs": {
+        "chemistry": "LiFePO4",
+        "voltage": 12
+      },
+      "sourceLinks": [
+        "https://www.victronenergy.com/upload/documents/IP65_A4_2022_smart_230V_EN_highres.pdf"
+      ]
+    },
+    {
+      "categorySlug": "lifepo4-battery-chargers",
+      "title": "NOCO Genius10 10A 6V/12V LiFePO4 & AGM Smart Charger",
+      "brand": "NOCO",
+      "brandCountry": "USA",
+      "brandWebsite": "https://no.co",
+      "mpn": "GENIUS10",
+      "genericName": "Smart LiFePO4 Battery Charger",
+      "hsnCode": "85044090",
+      "certifications": "IP65",
+      "shortDescription": "10 A automatic 150 W charger supporting 6 V/12 V LiFePO4 and lead-acid packs with thermal compensation and IP65 housing.",
+      "keyFeatures": [
+        "120-240 VAC input, 10 A DC output (150 W max)",
+        "Selectable Lithium (LiFePO4) mode and Force mode down to 0 V",
+        "Operating range -20 C to +40 C; IP65 rated"
+      ],
+      "specs": {
+        "chemistry": "LiFePO4",
+        "voltage": 12
+      },
+      "sourceLinks": [
+        "https://no.co/media/wysiwyg/downloads/brochures/Genius/GENIUS10_Data_Sheet_04.10.2024.pdf"
+      ]
+    },
+    {
+      "categorySlug": "lead-acid-battery-chargers",
+      "title": "Microtek TC-4816Q 48V 16A Lead-Acid Battery Charger",
+      "brand": "Microtek",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.microtek.in",
+      "mpn": "TC-4816Q",
+      "genericName": "48V Lead-Acid Battery Charger",
+      "hsnCode": "85044090",
+      "shortDescription": "Microcontroller SMPS 4-battery (48 V) charger supporting 90-300 VAC input and deep-discharge revival from 25 V total.",
+      "keyFeatures": [
+        "90-300 VAC wide input range with 0.99 power factor",
+        "16 A +/- 1 A output, up to 64 V +/- 1 V boost stage",
+        "Revives deep-discharged batteries from 6.25 V per battery",
+        "Dimensions 258 x 140 x 91 mm, weight ~2.16 kg"
+      ],
+      "specs": {
+        "chemistry": "lead-acid",
+        "voltage": 48,
+        "Weight": 2160,
+        "Dimensions": "258 x 140 x 91 mm"
+      },
+      "sourceLinks": [
+        "https://www.microtek.in/"
+      ]
+    },
+    {
+      "categorySlug": "e-rickshaw-chargers",
+      "title": "Trontek 48V/51.2V Smart E-Rickshaw Battery Charger",
+      "brand": "Trontek",
+      "brandCountry": "India",
+      "brandWebsite": "https://trontek.com",
+      "mpn": "TRK-CHG-ERK48",
+      "genericName": "E-Rickshaw Battery Charger",
+      "hsnCode": "85044090",
+      "shortDescription": "Smart CC-CV charger engineered by Trontek for commercial 48 V / 51.2 V e-rickshaw battery packs.",
+      "keyFeatures": [
+        "Designed for 48V / 51.2V e-rickshaw battery packs",
+        "Over-voltage, short-circuit, and thermal cutoff protection"
+      ],
+      "specs": {
+        "chemistry": "LiFePO4",
+        "voltage": 48
+      },
+      "sourceLinks": [
+        "https://trontek.com/electric-vehicle-charger/electric-scooter-charger/"
+      ]
+    },
+    {
+      "categorySlug": "electric-scooter-chargers",
+      "title": "Trontek W-Series 60V Electric Scooter Charger",
+      "brand": "Trontek",
+      "brandCountry": "India",
+      "brandWebsite": "https://trontek.com",
+      "mpn": "TRK-W-60V",
+      "genericName": "Electric Scooter Battery Charger",
+      "hsnCode": "85044090",
+      "shortDescription": "Automatic CC-CV smart EV charger built by Trontek for 48 V and 60 V electric scooters.",
+      "keyFeatures": [
+        "60 V two-wheeler CC-CV charging profile",
+        "Reverse polarity, overload, and short-circuit safeguards"
+      ],
+      "specs": {
+        "chemistry": "LiFePO4",
+        "voltage": 60
+      },
+      "sourceLinks": [
+        "https://trontek.com/electric-vehicle-charger/electric-scooter-charger/"
+      ]
+    },
+    {
+      "categorySlug": "electric-cycle-chargers",
+      "title": "Geekay 36V (42V) 2A Lithium Electric Cycle Charger",
+      "brand": "Geekay Bikes",
+      "brandCountry": "India",
+      "brandWebsite": "https://geekaybikes.com",
+      "mpn": "GK-36V2A",
+      "genericName": "Electric Cycle Battery Charger",
+      "hsnCode": "85044090",
+      "shortDescription": "42.0 V CC/CV 2 A smart automatic charger for 10S (36 V) lithium-ion e-cycle battery packs.",
+      "keyFeatures": [
+        "100-240 VAC input, 42.0 V 2 A DC cut-off output",
+        "Auto-cutoff when charged with Red/Green LED indicator",
+        "Short-circuit, over-current, and over-voltage protections"
+      ],
+      "specs": {
+        "chemistry": "NMC",
+        "voltage": 36
+      },
+      "sourceLinks": [
+        "https://geekaybikes.com/products/36v-2amp-charger"
+      ]
+    },
+    {
+      "categorySlug": "18650-cell-chargers",
+      "title": "Nitecore NEW i2 Intellicharger Dual-Slot 18650 Battery Charger",
+      "brand": "Nitecore",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.nitecore.com",
+      "mpn": "NEW-i2",
+      "genericName": "18650 Battery Cell Charger",
+      "hsnCode": "85044090",
+      "shortDescription": "Universal dual-slot intelligent charger supporting 18650/21700/26650 Li-ion, LiFePO4, and Ni-MH cells with up to 1000 mA output.",
+      "keyFeatures": [
+        "AC 100-240V and DC 9-12V dual input",
+        "Supports 4.35V / 4.2V / 3.7V / 1.48V (Li-ion, LiFePO4, Ni-MH/Ni-Cd)",
+        "Output 500 mA x 2 or 1000 mA x 1; dimensions 132 x 70 x 35 mm (126 g)"
+      ],
+      "specs": {
+        "Weight": 126,
+        "Dimensions": "132 x 70 x 35 mm"
+      },
+      "sourceLinks": [
+        "https://www.nitecore.com/storage/images/download/NITECORE_Lighting_Product_Catalog_2026.pdf"
+      ]
+    },
+    {
+      "categorySlug": "18650-cell-chargers",
+      "title": "XTAR VC2SL Dual-Bay USB-C 18650/21700 Analyzer Charger",
+      "brand": "XTAR",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.xtar.cc",
+      "mpn": "VC2SL",
+      "genericName": "18650 Battery Cell Charger",
+      "hsnCode": "85044090",
+      "shortDescription": "USB Type-C QC3.0 dual-slot analyzer charger supporting protected 21700 and 18650 cells with internal resistance test and 0 V activation.",
+      "keyFeatures": [
+        "USB-C QC3.0 input; 1x 2.0 A / 2x 1.0 A / 2x 0.5 A selectable current",
+        "Built-in internal resistance test, 0 V activation, and USB output power bank",
+        "Supports 3.6V/3.7V Li-ion (incl. protected 21700, 18650) & 1.2V Ni-MH"
+      ],
+      "specs": {
+        "voltage": 3.7
+      },
+      "sourceLinks": [
+        "https://www.xtar.cc/product/xtar-vc2sl-charger-189.html"
+      ]
+    },
+    {
+      "categorySlug": "18650-cell-chargers",
+      "title": "LiitoKala Lii-500 4-Slot 18650 Capacity Analyzer & Charger",
+      "brand": "LiitoKala",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.liitokala.com.cn",
+      "mpn": "Lii-500",
+      "genericName": "18650 Battery Cell Charger",
+      "hsnCode": "85044090",
+      "shortDescription": "4-channel independent LCD charger and capacity/internal resistance analyzer supporting 300/500/700/1000 mA charge rates.",
+      "keyFeatures": [
+        "DC 12 V 2.0 A input; 4 independent channels (300/500/700/1000 mA)",
+        "Charge, Fast Test, and NOR Test capacity measurement modes",
+        "5 V 1 A USB power bank output; supports 26650, 18650, 14500, AA, AAA"
+      ],
+      "specs": {
+        "voltage": 3.7
+      },
+      "sourceLinks": [
+        "https://www.liitokala.com.cn/charger/LiitoKala-Charger/334.html"
+      ]
+    }
+  ]
+}

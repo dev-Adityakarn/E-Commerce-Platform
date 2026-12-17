@@ -1,5 +1,6 @@
 import { readFile } from "node:fs/promises";
 import { pool, requireDemo } from "../lib/db.mjs";
+import { runSeed } from "./seed-categories.mjs";
 requireDemo();
 const client = await pool.connect();
 try {
@@ -43,6 +44,9 @@ try {
     "030_reverse_pickup.sql",
     "031_variant_exchange.sql",
     "032_support.sql",
+    "033_storefront_admin.sql",
+    "034_audit_detach.sql",
+    "035_catalog_search_compliance.sql",
   ]) {
     const marker = await client.query(
       "INSERT INTO schema_history VALUES($1) ON CONFLICT DO NOTHING RETURNING version",
@@ -53,6 +57,7 @@ try {
         await readFile(new URL("../db/" + file, import.meta.url), "utf8"),
       );
   }
+  await runSeed(client);
   await client.query("COMMIT");
 } catch (error) {
   await client.query("ROLLBACK");

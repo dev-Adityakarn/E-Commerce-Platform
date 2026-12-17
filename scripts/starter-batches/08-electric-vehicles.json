@@ -1,0 +1,287 @@
+{
+  "products": [
+    {
+      "categorySlug": "high-speed-electric-scooters",
+      "title": "Ather 450X 2.9kWh Electric Scooter",
+      "brand": "Ather Energy",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.atherenergy.com",
+      "mpn": "ATHER-450X-2.9",
+      "genericName": "High-Speed Electric Scooter",
+      "hsnCode": "87116020",
+      "shortDescription": "Performance 2.9 kWh IP67 21700-cell electric scooter delivering 6 kW peak PMSM power, 26 Nm torque, 90 km/h top speed, and front/rear hydraulic discs with CBS.",
+      "keyFeatures": [
+        "2.9 kWh IP67 Li-ion battery pack (21700 cells); 0-80% charge in 3 h 35 min",
+        "6 kW peak PMSM motor delivering 26 Nm torque and 0-40 km/h in 3.3 s",
+        "90 km/h top speed across Warp, Sport, Ride, Eco, and SmartEco modes",
+        "200 mm front / 190 mm rear hydraulic disc brakes with CBS and 12-inch alloy tubeless tyres"
+      ],
+      "specs": {
+        "battery capacity (kWh)": 2.9,
+        "peak power (kW)": 6,
+        "top speed (km/h)": 90,
+        "IP rating": "IP67"
+      },
+      "sourceLinks": [
+        "https://assets.atherenergy.com/Ather450X-SpecificationsSheet.pdf",
+        "https://assets.atherenergy.com/ather450x-gen3_1-specifications.pdf"
+      ]
+    },
+    {
+      "categorySlug": "high-speed-electric-scooters",
+      "title": "TVS iQube ST 5.3kWh Electric Scooter",
+      "brand": "TVS Motor",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.tvsmotor.com",
+      "mpn": "IQUBE-ST-5.3",
+      "genericName": "High-Speed Electric Scooter",
+      "hsnCode": "87116020",
+      "shortDescription": "Long-range 5.3 kWh flagship TVS iQube ST family electric scooter from TVS Motor.",
+      "keyFeatures": [
+        "5.3 kWh lithium-ion battery pack engineered for extended city commuting"
+      ],
+      "specs": {
+        "battery capacity (kWh)": 5.3
+      },
+      "sourceLinks": [
+        "https://www.tvsmotor.com/electric-scooters/tvs-iqube/tvs-iqube-st-5-3-kwh-variant-details"
+      ]
+    },
+    {
+      "categorySlug": "high-speed-electric-scooters",
+      "title": "Bajaj Chetak 3501 Metal-Body Electric Scooter",
+      "brand": "Bajaj Chetak",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.chetak.com",
+      "mpn": "CHETAK-3501",
+      "genericName": "Electric Scooter",
+      "hsnCode": "87116020",
+      "shortDescription": "All-steel metal-body Bajaj Chetak 3501 electric scooter featuring a 3.5 kWh battery pack, 153 km claimed range, 73 km/h top speed, and 3 h 0-80% charging.",
+      "keyFeatures": [
+        "3.5 kWh battery with up to 153 km claimed range and 73 km/h top speed",
+        "0-80% charging in ~3 hours",
+        "All-steel metal body with color TFT display and Eco / Sports modes"
+      ],
+      "specs": {
+        "battery capacity (kWh)": 3.5,
+        "top speed (km/h)": 73
+      },
+      "sourceLinks": [
+        "https://www.chetak.com/blogs/electric-scooter-comparison-performance-and-battery-technology-analysis"
+      ]
+    },
+    {
+      "categorySlug": "high-speed-electric-scooters",
+      "title": "Okaya EV Faast F4 LFP Electric Scooter",
+      "brand": "Okaya EV",
+      "brandCountry": "India",
+      "brandWebsite": "https://opgmobility.com",
+      "mpn": "FAAST-F4",
+      "genericName": "LFP High-Speed Electric Scooter",
+      "hsnCode": "87116020",
+      "shortDescription": "High-range LiFePO4 (LFP) commuter scooter rated at 70 km/h top speed and 160+ km claimed range per charge.",
+      "keyFeatures": [
+        "High-stability LFP (LiFePO4) battery chemistry",
+        "70 km/h top speed with 160+ km claimed range per charge"
+      ],
+      "specs": {
+        "top speed (km/h)": 70
+      },
+      "sourceLinks": [
+        "https://opgmobility.com/"
+      ]
+    },
+    {
+      "categorySlug": "low-speed-electric-scooters",
+      "title": "Ola Electric S1 Z Dual-Battery Urban Scooter",
+      "brand": "Ola Electric",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.olaelectric.com",
+      "mpn": "OLA-S1-Z",
+      "genericName": "Urban Electric Scooter",
+      "hsnCode": "87116020",
+      "shortDescription": "Accessible removable-battery urban electric scooter from Ola Electric designed for daily city errands and deliveries.",
+      "keyFeatures": [
+        "Removable portable battery architecture for easy indoor home charging"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://www.olaelectric.com/s1-z"
+      ]
+    },
+    {
+      "categorySlug": "electric-bikes",
+      "title": "Ultraviolette F77 Mach 2 Electric Motorcycle (10.3kWh)",
+      "brand": "Ultraviolette",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.ultraviolette.com",
+      "mpn": "F77-MACH2-RECON",
+      "genericName": "High-Performance Electric Motorcycle",
+      "hsnCode": "87116010",
+      "shortDescription": "Precision electric motorcycle producing up to 30 kW (40.2 hp), 100 Nm torque, 155 km/h top speed, 0-60 km/h in 2.8-2.9 s, and IP67 10.3 kWh SRB10 battery pack.",
+      "keyFeatures": [
+        "SRB10 aluminum-cased IP67 battery pack up to 10.3 kWh",
+        "30 kW (40.2 hp) max motor power and 100 Nm peak torque",
+        "155 km/h top speed; 0-60 km/h acceleration in 2.8-2.9 s",
+        "Dual-channel ABS, traction control, Dynamic Stability Control, and 5-inch TFT display"
+      ],
+      "specs": {
+        "battery capacity (kWh)": 10.3,
+        "peak power (kW)": 30,
+        "top speed (km/h)": 155,
+        "IP rating": "IP67"
+      },
+      "sourceLinks": [
+        "https://www.ultraviolette.com/nl/specs/F77+MACH2+SPEC+SHEET.pdf"
+      ]
+    },
+    {
+      "categorySlug": "electric-cycles",
+      "title": "EMotorad T-Rex Air Hardtail Mountain Electric Cycle",
+      "brand": "EMotorad",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.emotorad.com",
+      "mpn": "T-REX-AIR",
+      "genericName": "Mountain Electric Cycle",
+      "hsnCode": "87116090",
+      "shortDescription": "Hardtail mountain electric bicycle with 36 V 250 W rear hub motor, detachable 36 V 10.2 Ah Li-ion battery, 100 mm front fork, Shimano TY300 7-speed gears, and disc brakes.",
+      "keyFeatures": [
+        "36 V 250 W rear hub motor with detachable 36 V 10.2 Ah Li-ion battery",
+        "100 mm travel front suspension fork on high-tensile steel frame",
+        "Shimano TY300 7-speed drivetrain and front/rear disc brakes with motor cut-off"
+      ],
+      "specs": {
+        "voltage": 36,
+        "capacity (Ah)": 10.2,
+        "power (W)": 250
+      },
+      "sourceLinks": [
+        "https://www.emotorad.com/shop/t-rex-air"
+      ]
+    },
+    {
+      "categorySlug": "electric-cycles",
+      "title": "Hero Lectro Y5 Plus Electric Cycle",
+      "brand": "Hero Lectro",
+      "brandCountry": "India",
+      "brandWebsite": "https://herolectro.com",
+      "mpn": "Y5-PLUS",
+      "genericName": "Commuter Electric Cycle",
+      "hsnCode": "87116090",
+      "shortDescription": "Urban electric bicycle from Hero Lectro designed for daily short-distance commuting and assisted pedaling.",
+      "keyFeatures": [
+        "Multi-mode pedal assist and throttle operation for city commuting"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://herolectro.com/pages/y5-plus"
+      ]
+    },
+    {
+      "categorySlug": "e-loaders",
+      "title": "Euler HiLoad EV Commercial 3-Wheeler Cargo (13.0kWh)",
+      "brand": "Euler Motors",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.eulermotors.com",
+      "mpn": "HILOAD-EV",
+      "genericName": "Commercial Electric Cargo 3-Wheeler",
+      "hsnCode": "87049090",
+      "shortDescription": "Liquid-cooled 13.0 kWh electric 3-wheeler cargo loader featuring 11.7 kW peak motor, 88.55 Nm torque, 170 km ARAI range, 688-768 kg payload, and 200 mm front disc brakes.",
+      "keyFeatures": [
+        "13.0 kWh active liquid-cooled ArcReactor battery with 170 km ARAI range",
+        "11.7 kW peak AC induction motor, 88.55 Nm torque, 55 km/h top speed, 21% gradeability",
+        "688-768 kg rated payload across Open Deck, Delivery Van, and Heavy Duty bodies",
+        "Fast DC charging (~50 km in 15 min) or ~4.5 h standard AC charging; 190 mm ground clearance"
+      ],
+      "specs": {
+        "battery capacity (kWh)": 13,
+        "peak power (kW)": 11.7,
+        "top speed (km/h)": 55
+      },
+      "sourceLinks": [
+        "https://www.eulermotors.com/en/hiload/"
+      ]
+    },
+    {
+      "categorySlug": "electric-autos",
+      "title": "Mahindra Treo Electric Three-Wheeler Auto",
+      "brand": "Mahindra Last Mile Mobility",
+      "brandCountry": "India",
+      "brandWebsite": "https://mahindralastmilemobility.com",
+      "mpn": "TREO",
+      "genericName": "Lithium-Ion Electric Auto Rickshaw",
+      "hsnCode": "87038090",
+      "shortDescription": "Factory-built lithium-ion electric passenger three-wheeler engineered by Mahindra Last Mile Mobility for urban zero-emission public transport.",
+      "keyFeatures": [
+        "Direct-drive electric passenger 3-wheeler powered by factory lithium-ion pack"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://mahindralastmilemobility.com/treo"
+      ]
+    },
+    {
+      "categorySlug": "electric-autos",
+      "title": "Piaggio Ape E-City FX Max Swappable Electric Auto",
+      "brand": "Piaggio",
+      "brandCountry": "Italy",
+      "brandWebsite": "https://piaggio-cv.co.in",
+      "mpn": "APE-ECITY-FX-MAX-SWAP",
+      "genericName": "Swappable Electric Passenger Auto",
+      "hsnCode": "87038090",
+      "shortDescription": "Swappable-battery commercial electric three-wheeler auto by Piaggio engineered for high-uptime passenger fleets.",
+      "keyFeatures": [
+        "Swappable battery platform minimizes downtime in commercial passenger service"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://piaggio-cv.co.in/electric/ape-e-city-fx-max-swappable/"
+      ]
+    },
+    {
+      "categorySlug": "passenger-e-rickshaws",
+      "title": "YC Electric Yatri Passenger E-Rickshaw",
+      "brand": "YC Electric",
+      "brandCountry": "India",
+      "brandWebsite": "https://yatrierickshaw.com",
+      "mpn": "YATRI",
+      "genericName": "Passenger E-Rickshaw",
+      "hsnCode": "87038090",
+      "shortDescription": "Driver+4 passenger electric rickshaw with 48 V powertrain, MacPherson front strut / rear leaf spring suspension, 2780x995x1755 mm body, and 693 kg GVW.",
+      "keyFeatures": [
+        "D+4 seating capacity with 2,780 x 995 x 1,755 mm body, 1,668 mm wheelbase, 160 mm GC",
+        "48 V BLDC powertrain (1 Forward + 1 Reverse gearbox), 25 km/h max speed",
+        "313 kg kerb weight, 693 kg GVW, MacPherson front strut and rear leaf spring suspension"
+      ],
+      "specs": {
+        "voltage": 48,
+        "top speed (km/h)": 25
+      },
+      "sourceLinks": [
+        "https://yatrierickshaw.com/"
+      ]
+    },
+    {
+      "categorySlug": "golf-carts-utility-vehicles",
+      "title": "Club Car Tempo 48V Electric Golf & Utility Car",
+      "brand": "Club Car",
+      "brandCountry": "United States",
+      "brandWebsite": "https://www.clubcar.com",
+      "mpn": "TEMPO-EV",
+      "genericName": "Electric Golf & Campus Utility Vehicle",
+      "hsnCode": "87031010",
+      "shortDescription": "AlumiCore rust-proof aluminum frame 48 V electric campus/golf vehicle featuring SportDrive independent front suspension and 17 ft 4 in turning circle.",
+      "keyFeatures": [
+        "AlumiCore ladder-style rust-proof aluminum frame with SportDrive independent front suspension",
+        "48 V Electric (3.3 hp std / 4.7 hp AC Drive Li-ion option) up to 15 mph standard",
+        "17 ft 4 in (5.28 m) turning circle; available 2-passenger or 2+2 seating"
+      ],
+      "specs": {
+        "voltage": 48
+      },
+      "sourceLinks": [
+        "https://storage.clubcar.com/-/media/project/milky-way/clubcar/clubcar-documents/pdf/literature/golf-fleet/golf-cars/tempo/glf0003-tempo-brochure---lr.pdf"
+      ]
+    }
+  ]
+}

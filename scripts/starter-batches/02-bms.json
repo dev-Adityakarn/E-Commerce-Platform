@@ -1,0 +1,670 @@
+{
+  "categoryGroup": "BMS (Battery Management Systems)",
+  "products": [
+    {
+      "categorySlug": "lifepo4-bms",
+      "title": "Jikong JK-PB2A16S20P 7S-16S 200A Smart Active-Balancing LiFePO4 BMS",
+      "brand": "Jikong (JK BMS)",
+      "brandCountry": "China",
+      "brandWebsite": "https://jikongbms.com",
+      "mpn": "JK-PB2A16S20P",
+      "genericName": "Smart LiFePO4 BMS",
+      "hsnCode": "85049090",
+      "shortDescription": "Residential ESS 7S-16S smart BMS with integrated 2 A active balancing, 200 A continuous rating, and CAN/RS485 inverter protocols.",
+      "keyFeatures": [
+        "7S to 16S LiFePO4 & Li-ion configuration for 24V/48V packs",
+        "200 A continuous discharge with 2 A integrated active balancing",
+        "RS232, RS485, CAN bus, and Bluetooth monitoring",
+        "Compatible with Deye, Growatt, Victron, GoodWe, and Pylontech protocols"
+      ],
+      "specs": {
+        "series count": "7S-16S",
+        "continuous current (A)": 200,
+        "chemistry": "LiFePO4",
+        "communication": [
+          "Bluetooth",
+          "RS485",
+          "CAN"
+        ],
+        "port": "common"
+      },
+      "sourceLinks": [
+        "https://jikongbms.com/"
+      ]
+    },
+    {
+      "categorySlug": "lifepo4-bms",
+      "title": "Jiabaida (JBD) SP04S034 4S 12V 200A Smart LiFePO4 BMS",
+      "brand": "Jiabaida (JBD)",
+      "brandCountry": "China",
+      "brandWebsite": "https://jiabaida-bms.com",
+      "mpn": "SP04S034",
+      "genericName": "Smart LiFePO4 BMS",
+      "hsnCode": "85049090",
+      "shortDescription": "3S-4S smart BMS engineered for 12.8 V LiFePO4 drop-in replacement batteries with Bluetooth/UART telemetry and optional heating control.",
+      "keyFeatures": [
+        "Supports 3S to 4S LiFePO4/Li-ion configurations",
+        "Continuous current ratings up to 200 A (model dependent)",
+        "Passive balancing (~50-150 mA), UART and Bluetooth support"
+      ],
+      "specs": {
+        "series count": "4S",
+        "continuous current (A)": 200,
+        "chemistry": "LiFePO4",
+        "communication": [
+          "Bluetooth",
+          "UART",
+          "RS485"
+        ],
+        "port": "common"
+      },
+      "sourceLinks": [
+        "https://jiabaida-bms.com/products/jbd-smart-bms-3s-4s-100a-120a-150a-200a-lithium-lion-battery-pcb-with-uart-heating-function-series-connection",
+        "https://jiabaida-bms.com/pages/download-files"
+      ]
+    },
+    {
+      "categorySlug": "lifepo4-bms",
+      "title": "DALY 4S-16S Smart LiFePO4 BMS with Bluetooth, RS485 & CAN",
+      "brand": "DALY",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.dalybms.com",
+      "mpn": "DL-LFP-16S-200A",
+      "genericName": "Smart LiFePO4 BMS",
+      "hsnCode": "85049090",
+      "shortDescription": "Waterproof encapsulated Smart LiFePO4 BMS from DALY supporting UART, RS485, CAN bus, and mobile Bluetooth configuration.",
+      "keyFeatures": [
+        "Supports 4S, 8S, and 16S LiFePO4 pack topologies",
+        "Continuous ratings available from 40 A to 200+ A",
+        "UART, RS485, CAN bus, and Bluetooth connectivity"
+      ],
+      "specs": {
+        "series count": "4S-16S",
+        "continuous current (A)": 200,
+        "chemistry": "LiFePO4",
+        "communication": [
+          "Bluetooth",
+          "UART",
+          "RS485",
+          "CAN"
+        ],
+        "port": "common"
+      },
+      "sourceLinks": [
+        "https://www.dalybms.com/smart-bms-for-lithium-ion-battery/"
+      ]
+    },
+    {
+      "categorySlug": "li-ion-bms",
+      "title": "Jikong JK-B2A24S20P 24S 200A Smart Active-Balancing Li-ion BMS",
+      "brand": "Jikong (JK BMS)",
+      "brandCountry": "China",
+      "brandWebsite": "https://jikongbms.com",
+      "mpn": "JK-B2A24S20P",
+      "genericName": "Smart Li-Ion BMS",
+      "hsnCode": "85049090",
+      "shortDescription": "High-string 8S-24S smart BMS with integrated 2 A active balancer and 200 A continuous current for 48V-84V NMC EV packs.",
+      "keyFeatures": [
+        "Supports up to 24S NMC/Li-ion, LiFePO4, and LTO packs",
+        "200 A continuous discharge, 2 A integrated active equalizer",
+        "CAN bus, RS485, UART, and built-in Bluetooth"
+      ],
+      "specs": {
+        "series count": "8S-24S",
+        "continuous current (A)": 200,
+        "chemistry": "Li-ion NMC",
+        "communication": [
+          "Bluetooth",
+          "UART",
+          "RS485",
+          "CAN"
+        ],
+        "port": "common"
+      },
+      "sourceLinks": [
+        "https://jikongbms.com/"
+      ]
+    },
+    {
+      "categorySlug": "li-ion-bms",
+      "title": "Jiabaida (JBD) SP16S020 6S-16S 100A Smart Li-ion BMS",
+      "brand": "Jiabaida (JBD)",
+      "brandCountry": "China",
+      "brandWebsite": "https://jiabaida-bms.com",
+      "mpn": "SP16S020",
+      "genericName": "Smart Li-Ion BMS",
+      "hsnCode": "85049090",
+      "shortDescription": "6S-16S smart lithium-ion BMS with Xiaoxiang Bluetooth app telemetry and UART/RS485 options for e-bikes and 48V ESS.",
+      "keyFeatures": [
+        "Flexible 6S to 16S Li-ion / LiFePO4 compatibility",
+        "60 A / 80 A / 100 A continuous discharge ratings",
+        "UART, Bluetooth, and optional RS485 support"
+      ],
+      "specs": {
+        "series count": "6S-16S",
+        "continuous current (A)": 100,
+        "chemistry": "Li-ion NMC",
+        "communication": [
+          "Bluetooth",
+          "UART",
+          "RS485"
+        ],
+        "port": "common"
+      },
+      "sourceLinks": [
+        "https://jiabaida-bms.com/pages/download-files"
+      ]
+    },
+    {
+      "categorySlug": "li-ion-bms",
+      "title": "DALY 13S-20S Smart NMC Li-ion BMS with App & UART",
+      "brand": "DALY",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.dalybms.com",
+      "mpn": "DL-NMC-16S-100A",
+      "genericName": "Smart Li-Ion BMS",
+      "hsnCode": "85049090",
+      "shortDescription": "Programmable NMC lithium-ion protection and telemetry board for 48V, 60V, and 72V light electric vehicles.",
+      "keyFeatures": [
+        "Configured for 3.6V/3.7V NMC Li-ion chemistry",
+        "Passive balancing with Bluetooth/UART/RS485/CAN telemetry"
+      ],
+      "specs": {
+        "series count": "13S-20S",
+        "continuous current (A)": 100,
+        "chemistry": "Li-ion NMC",
+        "communication": [
+          "Bluetooth",
+          "UART",
+          "RS485",
+          "CAN"
+        ],
+        "port": "common"
+      },
+      "sourceLinks": [
+        "https://www.dalybms.com/smart-bms-for-lithium-ion-battery/"
+      ]
+    },
+    {
+      "categorySlug": "smart-bms",
+      "title": "Jikong JK-B2A8S20P 4S-8S 200A Smart BMS with 2A Active Balancer",
+      "brand": "Jikong (JK BMS)",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.shop.jkbms.com",
+      "mpn": "JK-B2A8S20P",
+      "genericName": "Smart BMS",
+      "hsnCode": "85049090",
+      "shortDescription": "12V/24V (3S-8S) smart BMS integrating 2 A active energy-transfer balancing, ~0.3 mOhm main path impedance, and 400 A peak rating.",
+      "keyFeatures": [
+        "4S-8S LiFePO4 / 3S-8S Li-ion (7.5V - 40V range)",
+        "200 A continuous current, 400 A peak, 2 A active balance",
+        "Built-in Bluetooth, RS485, CAN bus, and up to 4 NTC sensors",
+        "Dimensions ~227 x 120 x 21.76 mm"
+      ],
+      "specs": {
+        "series count": "4S-8S",
+        "continuous current (A)": 200,
+        "chemistry": "LiFePO4",
+        "communication": [
+          "Bluetooth",
+          "RS485",
+          "CAN"
+        ],
+        "port": "common",
+        "Dimensions": "227 x 120 x 21.76 mm"
+      },
+      "sourceLinks": [
+        "https://www.shop.jkbms.com/product/jk-b2a8s20p-200a-smart-bms-2a-active-balancer-12v-24v/"
+      ]
+    },
+    {
+      "categorySlug": "smart-bms",
+      "title": "DALY 3S-24S Universal Smart BMS with NTC & CAN",
+      "brand": "DALY",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.dalybms.com",
+      "mpn": "DL-SMART-24S",
+      "genericName": "Smart BMS",
+      "hsnCode": "85049090",
+      "shortDescription": "Programmable DALY smart BMS supporting up to 500 A tiers, NTC thermal sensing, display output, and inverter CAN bus.",
+      "keyFeatures": [
+        "Wide 3S-24S series coverage",
+        "UART, RS485, CAN bus, and Bluetooth telemetry"
+      ],
+      "specs": {
+        "series count": "3S-24S",
+        "continuous current (A)": 150,
+        "chemistry": "LiFePO4",
+        "communication": [
+          "Bluetooth",
+          "UART",
+          "RS485",
+          "CAN"
+        ],
+        "port": "common"
+      },
+      "sourceLinks": [
+        "https://www.dalybms.com/bluetooth-rs485-uart-can-light-board-ntc-display-smart-bms-3s-12v-500a-product/"
+      ]
+    },
+    {
+      "categorySlug": "smart-bms",
+      "title": "ANT Smart BMS 7S-24S with Bluetooth & Thermal Cut-Off",
+      "brand": "ANT BMS",
+      "brandCountry": "China",
+      "brandWebsite": "https://antbms.vip",
+      "mpn": "ANT-SMART-24S",
+      "genericName": "Smart BMS",
+      "hsnCode": "85049090",
+      "shortDescription": "Multi-chemistry Bluetooth smart protection board from ANT supporting LiFePO4, NMC, LTO, and Sodium-ion packs.",
+      "keyFeatures": [
+        "Supports LiFePO4, NMC, LTO, and Sodium-ion chemistries",
+        "2 to 4 external NTC probes with 60 C balance cutoff",
+        "Bluetooth, UART, and RS485 monitoring"
+      ],
+      "specs": {
+        "series count": "7S-24S",
+        "continuous current (A)": 100,
+        "chemistry": "LiFePO4",
+        "communication": [
+          "Bluetooth",
+          "UART",
+          "RS485"
+        ],
+        "port": "common"
+      },
+      "sourceLinks": [
+        "https://antbms.vip/ant-bms-specification-collection/"
+      ]
+    },
+    {
+      "categorySlug": "hardware-bms",
+      "title": "DALY Hardware Standard BMS Protection Board",
+      "brand": "DALY",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.dalybms.com",
+      "mpn": "DL-HW-4S16S",
+      "genericName": "Hardware BMS",
+      "hsnCode": "85049090",
+      "shortDescription": "Non-programmable plug-and-play sealed hardware BMS from DALY providing reliable over-charge, over-discharge, and short-circuit protection.",
+      "keyFeatures": [
+        "Maintenance-free plug-and-play hardware protection thresholds",
+        "Encapsulated waterproof heatsink design"
+      ],
+      "specs": {
+        "series count": "4S-16S",
+        "continuous current (A)": 60,
+        "chemistry": "LiFePO4",
+        "communication": [
+          "none"
+        ],
+        "port": "common"
+      },
+      "sourceLinks": [
+        "https://www.dalybms.com/smart-bms-for-lithium-ion-battery/"
+      ]
+    },
+    {
+      "categorySlug": "e-rickshaw-bms",
+      "title": "DALY 16S 48V/51.2V 150A Smart E-Rickshaw LiFePO4 BMS",
+      "brand": "DALY",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.dalybms.com",
+      "mpn": "DL-ERK-16S150A",
+      "genericName": "E-Rickshaw BMS",
+      "hsnCode": "85049090",
+      "shortDescription": "High-current 16S 51.2 V LiFePO4 BMS configured for passenger e-rickshaws and cargo e-carts with Bluetooth/CAN diagnostics.",
+      "keyFeatures": [
+        "16S 51.2 V LiFePO4 configuration",
+        "150 A continuous current handling for commercial gradients"
+      ],
+      "specs": {
+        "series count": "16S",
+        "continuous current (A)": 150,
+        "chemistry": "LiFePO4",
+        "communication": [
+          "Bluetooth",
+          "UART",
+          "RS485",
+          "CAN"
+        ],
+        "port": "common"
+      },
+      "sourceLinks": [
+        "https://www.dalybms.com/smart-bms-for-lithium-ion-battery/"
+      ]
+    },
+    {
+      "categorySlug": "electric-scooter-bms",
+      "title": "Enepaq TinyBMS s516 High-Power 4S-16S EV Scooter BMS",
+      "brand": "Enepaq",
+      "brandCountry": "Lithuania",
+      "brandWebsite": "https://www.enepaq.com",
+      "mpn": "TinyBMS-s516",
+      "genericName": "EV Scooter BMS",
+      "hsnCode": "85049090",
+      "shortDescription": "Compact 9 V-75 V programmable BMS from Enepaq supporting 4S to 16S packs with CAN, Modbus, UART, and external contactor control.",
+      "keyFeatures": [
+        "9.0 V - 75.0 V operating range (4S to 16S lithium packs)",
+        "+/- 50 A to 150 A current capability with 150 mA balancing",
+        "UART, Modbus, CAN, and Bluetooth support"
+      ],
+      "specs": {
+        "series count": "4S-16S",
+        "continuous current (A)": 150,
+        "chemistry": "NMC",
+        "communication": [
+          "Bluetooth",
+          "UART",
+          "CAN"
+        ],
+        "port": "common"
+      },
+      "sourceLinks": [
+        "https://enepaq.com/product/battery-management-system-bms-150a-set-tinybms-s516/"
+      ]
+    },
+    {
+      "categorySlug": "electric-cycle-bms",
+      "title": "Jiabaida (JBD) 10S 36V Smart E-Cycle BMS",
+      "brand": "Jiabaida (JBD)",
+      "brandCountry": "China",
+      "brandWebsite": "https://jiabaida-bms.com",
+      "mpn": "SP10S-ECYCLE",
+      "genericName": "Electric Cycle BMS",
+      "hsnCode": "85049090",
+      "shortDescription": "Compact 10S (36 V) smart protection board for electric bicycle downtube packs with UART/Bluetooth diagnostics.",
+      "keyFeatures": [
+        "10S (36 V nominal) lithium-ion cell management",
+        "Compact footprint for downtube and rack-mount e-cycle cases"
+      ],
+      "specs": {
+        "series count": "10S",
+        "continuous current (A)": 30,
+        "chemistry": "NMC",
+        "communication": [
+          "Bluetooth",
+          "UART"
+        ],
+        "port": "common"
+      },
+      "sourceLinks": [
+        "https://jiabaida-bms.com/pages/download-files"
+      ]
+    },
+    {
+      "categorySlug": "inverter-solar-bms",
+      "title": "Seplos BMS 3.0 16S 48V 100A Inverter Communication BMS",
+      "brand": "Seplos",
+      "brandCountry": "China",
+      "brandWebsite": "https://seplos.com",
+      "mpn": "BMS-3.0-16S-100A",
+      "genericName": "Solar Inverter BMS",
+      "hsnCode": "85049090",
+      "shortDescription": "Closed-loop residential ESS BMS supporting 15S/16S LFP, dual CAN/RS485 inverter protocols, and multi-unit parallel DIP addressing.",
+      "keyFeatures": [
+        "15S/16S LiFePO4 (40V-59V) and 13S/14S NCM support",
+        "100 A continuous current (up to 300 A line) with 150 mA balancing",
+        "Native CAN and RS485 for Victron, Deye, Growatt, and Pylontech"
+      ],
+      "specs": {
+        "series count": "15S-16S",
+        "continuous current (A)": 100,
+        "chemistry": "LiFePO4",
+        "communication": [
+          "RS485",
+          "CAN"
+        ],
+        "port": "common"
+      },
+      "sourceLinks": [
+        "https://seplos.com/seplos-48v-100a-bms-3-a.html"
+      ]
+    },
+    {
+      "categorySlug": "high-voltage-bms",
+      "title": "Orion BMS 2 (Up to 800V DC / 180S) Automotive & HV Pack BMS",
+      "brand": "Orion BMS",
+      "brandCountry": "USA",
+      "brandWebsite": "https://www.orionbms.com",
+      "mpn": "ORION-BMS-2",
+      "genericName": "High-Voltage EV BMS",
+      "hsnCode": "85049090",
+      "shortDescription": "Automotive-grade BMS handling up to 800 V DC (4-180 series cells) with dual programmable CAN 2.0B buses and OBD2 diagnostics.",
+      "keyFeatures": [
+        "Supports 4 to 180 series cells per unit (up to 800 V DC)",
+        "Cell measurement resolution 0.1 mV (< 0.25% error)",
+        "Dual programmable CAN 2.0B buses with J1772/CHAdeMO hooks",
+        "External Hall-effect current sensor support"
+      ],
+      "specs": {
+        "series count": "24S-180S",
+        "continuous current (A)": 500,
+        "chemistry": "LiFePO4 / NMC / LTO",
+        "communication": [
+          "CAN"
+        ],
+        "port": "common"
+      },
+      "sourceLinks": [
+        "https://www.orionbms.com/downloads/documents/orionbms2_specifications.pdf",
+        "https://www.orionbms.com/quick-specifications/"
+      ]
+    },
+    {
+      "categorySlug": "high-voltage-bms",
+      "title": "Nuvation Energy G5 1500V DC High-Voltage Stack BMS",
+      "brand": "Nuvation Energy",
+      "brandCountry": "Canada",
+      "brandWebsite": "https://nuvationenergy.com",
+      "mpn": "G5-HV-BMS",
+      "genericName": "Utility High-Voltage BMS",
+      "hsnCode": "85049090",
+      "certifications": "UL 1973, UL 9540 ready",
+      "shortDescription": "Hierarchical grid-scale BMS managing stacks up to 1500 V DC via daisy-chained 24-cell interface modules and Modbus-TCP/CAN.",
+      "keyFeatures": [
+        "Modular stack switchgear managing strings up to 1500 V DC",
+        "G5 Stack Switchgear tiers rated at 200 A, 300 A, or 350 A",
+        "Modbus-TCP over Ethernet (RJ45) and system CAN bus"
+      ],
+      "specs": {
+        "series count": "Up to 1500V DC",
+        "continuous current (A)": 350,
+        "chemistry": "LiFePO4 / NMC",
+        "communication": [
+          "CAN"
+        ],
+        "port": "common"
+      },
+      "sourceLinks": [
+        "https://nuvationenergy.com/wp-content/uploads/2024/04/Nuvation-Energy-G5-BMS-Datasheet_r1.4.pdf"
+      ]
+    },
+    {
+      "categorySlug": "lto-bms",
+      "title": "ANT Smart LTO BMS (2.3V Cell Chemistry Compatible)",
+      "brand": "ANT BMS",
+      "brandCountry": "China",
+      "brandWebsite": "https://antbms.vip",
+      "mpn": "ANT-LTO-24S",
+      "genericName": "LTO Lithium Titanate BMS",
+      "hsnCode": "85049090",
+      "shortDescription": "Configurable LTO BMS supporting 2.3 V Lithium Titanate Oxide voltage thresholds with mobile Bluetooth telemetry and NTC sensing.",
+      "keyFeatures": [
+        "Programmable LTO 1.5V-2.8V per-cell voltage limits",
+        "Bluetooth, UART, and RS485 monitoring",
+        "Integrated multi-point NTC temperature sensors"
+      ],
+      "specs": {
+        "series count": "10S-24S",
+        "continuous current (A)": 150,
+        "chemistry": "LTO",
+        "communication": [
+          "Bluetooth",
+          "UART",
+          "RS485"
+        ],
+        "port": "common"
+      },
+      "sourceLinks": [
+        "https://antbms.vip/ant-bms-specification-collection/"
+      ]
+    },
+    {
+      "categorySlug": "sodium-ion-bms",
+      "title": "DALY Sodium-Ion (Na-ion) Smart BMS Series",
+      "brand": "DALY",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.dalybms.com",
+      "mpn": "DL-NAION-SMART",
+      "genericName": "Sodium-Ion BMS",
+      "hsnCode": "85049090",
+      "shortDescription": "Dedicated sodium-ion BMS tailored for wide 1.5 V - 4.0 V Na-ion cell windows in ESS and commercial start-stop systems.",
+      "keyFeatures": [
+        "Specifically calibrated for Sodium-ion cell discharge curves",
+        "Over-charge, over-discharge, and low-temp telemetry"
+      ],
+      "specs": {
+        "series count": "4S-24S",
+        "continuous current (A)": 100,
+        "chemistry": "sodium-ion",
+        "communication": [
+          "Bluetooth",
+          "UART",
+          "RS485",
+          "CAN"
+        ],
+        "port": "common"
+      },
+      "sourceLinks": [
+        "https://www.dalybms.com/news/sodium-ion-na-ion-bms-selection/"
+      ]
+    },
+    {
+      "categorySlug": "active-balancers",
+      "title": "Heltec 8S 5A Capacitive Active Battery Balancer",
+      "brand": "Heltec BMS",
+      "brandCountry": "China",
+      "brandWebsite": "https://heltec-bms.com",
+      "mpn": "HT-5A-8S",
+      "genericName": "Active Cell Balancer",
+      "hsnCode": "85049090",
+      "shortDescription": "Flying-capacitor 5.0 A - 5.5 A active equalizer board with < 5 mV precision, undervoltage sleep cutoff, and display option.",
+      "keyFeatures": [
+        "Up to 5.0 A - 5.5 A capacitive active balancing current",
+        "< 5 mV voltage equalization precision; < 0.1 mA standby current",
+        "Multi-chemistry Li-ion / LiFePO4 / LTO compatible"
+      ],
+      "specs": {
+        "series count": "3S-8S",
+        "continuous current (A)": 5.5,
+        "chemistry": "LiFePO4 / NMC / LTO",
+        "communication": [
+          "none"
+        ]
+      },
+      "sourceLinks": [
+        "https://heltec-bms.com/product/heltec-active-balancer-8s-5a-lithium-battery-balancer-with-display/"
+      ]
+    },
+    {
+      "categorySlug": "active-balancers",
+      "title": "NEEY Smart 4S-24S Active Balancer (4A-15A Series)",
+      "brand": "NEEY",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.neeybalancer.com",
+      "mpn": "NEEY-4A-24S",
+      "genericName": "Smart Active Cell Balancer",
+      "hsnCode": "85049090",
+      "shortDescription": "High-current point-to-point Bluetooth active equalizer supporting 3S-24S Li-ion, 4S-24S LiFePO4, and LTO packs.",
+      "keyFeatures": [
+        "4 A to 15 A active energy-transfer balancing tiers",
+        "Works across 3S-24S packs (self-powered or 12V-100V DC)",
+        "Bluetooth 5.x app monitoring & configuration"
+      ],
+      "specs": {
+        "series count": "4S-24S",
+        "continuous current (A)": 4,
+        "chemistry": "LiFePO4 / NMC / LTO",
+        "communication": [
+          "Bluetooth",
+          "UART"
+        ]
+      },
+      "sourceLinks": [
+        "https://www.neeybalancer.com/"
+      ]
+    },
+    {
+      "categorySlug": "active-balancers",
+      "title": "REC Active BMS 2.5A Bi-Directional Active Balancer",
+      "brand": "REC BMS",
+      "brandCountry": "Slovenia",
+      "brandWebsite": "https://www.rec-bms.com",
+      "mpn": "REC-ABMS-4S",
+      "genericName": "Active BMS Balancer",
+      "hsnCode": "85049090",
+      "shortDescription": "Marine and off-grid active flyback BMS providing 2.0 A - 2.5 A cell-to-pack balancing, +/- 2 mV precision, and galvanically isolated CAN.",
+      "keyFeatures": [
+        "2.0 A - 2.5 A bi-directional synchronous flyback active balancing",
+        "+/- 2 mV cell measurement accuracy",
+        "Galvanically isolated CAN bus and RS485 for Victron integration"
+      ],
+      "specs": {
+        "series count": "4S",
+        "continuous current (A)": 2.5,
+        "chemistry": "LiFePO4 / NMC",
+        "communication": [
+          "CAN",
+          "RS485"
+        ]
+      },
+      "sourceLinks": [
+        "https://www.rec-bms.com/rec-active-bms/"
+      ]
+    },
+    {
+      "categorySlug": "bms-displays",
+      "title": "DALY Touch Screen & LCD SOC Display Module",
+      "brand": "DALY",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.dalybms.com",
+      "mpn": "DL-LCD-43",
+      "genericName": "BMS Display Monitor",
+      "hsnCode": "85371000",
+      "shortDescription": "External BMS visual status display showing real-time pack voltage, current, SOC, cell readings, and protection alerts.",
+      "keyFeatures": [
+        "Direct UART/RS485 display interface for DALY Smart BMS",
+        "Shows SOC%, pack voltage, charge/discharge current, and faults"
+      ],
+      "specs": {
+        "communication": [
+          "UART",
+          "RS485"
+        ]
+      },
+      "sourceLinks": [
+        "https://www.dalybms.com/bluetooth-rs485-uart-can-light-board-ntc-display-smart-bms-3s-12v-500a-product/"
+      ]
+    },
+    {
+      "categorySlug": "ntc-temperature-sensors",
+      "title": "Orion BMS 10K NTC Thermistor Sensor Probe (B25/50 3380K)",
+      "brand": "Orion BMS",
+      "brandCountry": "USA",
+      "brandWebsite": "https://www.orionbms.com",
+      "mpn": "ORION-NTC-10K",
+      "genericName": "BMS NTC Temperature Sensor",
+      "hsnCode": "85334090",
+      "shortDescription": "Calibrated 10 kOhm NTC thermistor probe (Beta 3380K) designed for cell surface and busbar thermal monitoring in Orion BMS packs.",
+      "keyFeatures": [
+        "Calibrated 10K resistance @ 25 C (B25/50 = 3380K)",
+        "Direct thermal harness interface for EV and ESS packs"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://www.orionbms.com/quick-specifications/"
+      ]
+    }
+  ]
+}

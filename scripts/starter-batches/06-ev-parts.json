@@ -1,0 +1,381 @@
+{
+  "products": [
+    {
+      "categorySlug": "bldc-hub-motors",
+      "title": "QS Motor QS205 12inch 1000W V2 Wide-Rim BLDC Hub Motor",
+      "brand": "QS Motor",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.qs-motor.com",
+      "mpn": "QS205-1000W-V2",
+      "genericName": "BLDC In-Wheel Hub Motor",
+      "hsnCode": "85013210",
+      "shortDescription": "12-inch (3.5x12 wide rim) 1000 W BLDC permanent-magnet in-wheel hub motor rated 48 V with 40 mm magnet height and IP54 ingress protection.",
+      "keyFeatures": [
+        "1000 W rated power with 40 mm magnet height and 23 pole pairs",
+        "48 V rated voltage (60 V / 72 V customizable windings)",
+        "Max torque ~98-100 Nm, peak efficiency 86%-88%",
+        "Continuous current ~23 A, max current ~45 A, IP54 protection"
+      ],
+      "specs": {
+        "voltage": 48,
+        "power (W)": 1000,
+        "magnet height (mm)": 40,
+        "pole pairs": 23,
+        "efficiency (%)": 88,
+        "weight (kg)": 15,
+        "IP rating": "IP54"
+      },
+      "sourceLinks": [
+        "http://www.qs-motor.com/product/12inch-205-model-1000w-v2-hub-motor-with-wide-rim-3-5x12/"
+      ]
+    },
+    {
+      "categorySlug": "bldc-hub-motors",
+      "title": "QS Motor QS212 1000W E-Motorcycle Spoke Hub Motor",
+      "brand": "QS Motor",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.qs-motor.com",
+      "mpn": "QS212-1000W",
+      "genericName": "BLDC Spoke Hub Motor",
+      "hsnCode": "85013210",
+      "shortDescription": "1000 W spoke-wheel BLDC hub motor from QS Motor engineered for light electric motorcycles and custom commuter builds.",
+      "keyFeatures": [
+        "1000 W continuous rated BLDC spoke hub motor",
+        "Designed for spoked e-motorcycle wheel lacing"
+      ],
+      "specs": {
+        "power (W)": 1000
+      },
+      "sourceLinks": [
+        "http://www.qs-motor.com/product/qs212-1000w-e-motorcycle-spoke-hub-motor/"
+      ]
+    },
+    {
+      "categorySlug": "mid-drive-motors",
+      "title": "Bafang MM G340.500.C BBS02 Mid-Drive Motor 48V 500W",
+      "brand": "Bafang",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.bafang-e.com",
+      "mpn": "MM G340.500.C",
+      "genericName": "Electric Bicycle Mid-Drive Motor",
+      "hsnCode": "85013119",
+      "shortDescription": "Bafang MM G340 (BBS02) mid-mount drive motor compatible with 20-29 inch frames, square-taper JIS bottom bracket, IPX5 casing, and 4.3 kg weight.",
+      "keyFeatures": [
+        "Rated power 500 W at 36 V / 48 V nominal voltage",
+        "Cadence pedal sensor, JIS square-taper bottom bracket standard",
+        "Approx. 4.3 kg motor mass with IPX5 ingress protection",
+        "CE, EN 14764, and RoHS certified; supports 6 V / 3 W light output"
+      ],
+      "specs": {
+        "voltage": 48,
+        "power (W)": 500,
+        "weight (kg)": 4.3,
+        "IP rating": "IPX5"
+      },
+      "sourceLinks": [
+        "https://www.bafang-e.com/en/oem-area/components/component/motor/mm-g340500c",
+        "https://www.bafang-e.com/Uploaded/Labels/BAFANG%20Workbook%20OEM%202021.pdf"
+      ]
+    },
+    {
+      "categorySlug": "mid-drive-motors",
+      "title": "QS Motor QS90 80H 1000W Mid-Drive BLDC Motor",
+      "brand": "QS Motor",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.qs-motor.com",
+      "mpn": "QS90-80H-1000W",
+      "genericName": "Mid-Drive EV Motor",
+      "hsnCode": "85013210",
+      "shortDescription": "Air-cooled 1000 W 60 V / 72 V QS90 mid-drive BLDC motor with 5 pole pairs, 120-degree Hall sensors, 90-94% efficiency, and IP67 rating.",
+      "keyFeatures": [
+        "1000 W rated power for 60 V / 72 V light scooters and utility builds",
+        "Max efficiency 90%-94%, 5 pole pairs, 120-degree Hall sensors",
+        "Up to 120-135 Nm torque with typical 1:4.63 reduction gearbox",
+        "Air-cooled aluminum body rated IP67"
+      ],
+      "specs": {
+        "voltage": 72,
+        "power (W)": 1000,
+        "pole pairs": 5,
+        "efficiency (%)": 94,
+        "IP rating": "IP67"
+      },
+      "sourceLinks": [
+        "http://www.qs-motor.com/product/qsmotor-1000w-bldc-mid-drive-motor-assembly-conversion-kits-for-electric-scooter/"
+      ]
+    },
+    {
+      "categorySlug": "pmsm-motors",
+      "title": "QS Motor QS137 70H 3000W IPM Inner-Rotor Motor 72V",
+      "brand": "QS Motor",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.qs-motor.com",
+      "mpn": "QS137-70H-3000W",
+      "genericName": "IPM / PMSM Motorcycle Motor",
+      "hsnCode": "85013220",
+      "shortDescription": "3000 W 72 V inner-rotor permanent-magnet motor engineered for high-speed electric motorcycles with 4400-4800 RPM no-load speed and 90-93% efficiency.",
+      "keyFeatures": [
+        "3000 W rated power at 72 V nominal (52-56 Nm raw motor torque)",
+        "4400-4800 RPM no-load speed before controller flux-weakening",
+        "90%-93% peak efficiency with IP67 weather sealing"
+      ],
+      "specs": {
+        "voltage": 72,
+        "power (W)": 3000,
+        "efficiency (%)": 93,
+        "IP rating": "IP67"
+      },
+      "sourceLinks": [
+        "http://www.qs-motor.com/product/qsmotor-3000w-137-70h-bldc-motor-for-electric-motorcycle/"
+      ]
+    },
+    {
+      "categorySlug": "e-rickshaw-motors",
+      "title": "QS Motor 12inch 1000W Scooter/Utility Hub Motor Conversion Kit",
+      "brand": "QS Motor",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.qs-motor.com",
+      "mpn": "QS-12IN-1000W-KIT",
+      "genericName": "EV Hub Motor Drive Kit",
+      "hsnCode": "85013210",
+      "shortDescription": "12-inch 1000 W hub motor drive assembly supporting disc-brake fitment and speeds up to 50 km/h for light utility EVs.",
+      "keyFeatures": [
+        "1000 W 12-inch hub motor kit configured for speeds up to 50 km/h",
+        "Integrated disc-brake mounting architecture"
+      ],
+      "specs": {
+        "power (W)": 1000
+      },
+      "sourceLinks": [
+        "http://www.qs-motor.com/product/12inch-1000w-electric-scooter-hub-motor-conversion-kits-with-disc-brake-max-speed-50kph/"
+      ]
+    },
+    {
+      "categorySlug": "e-rickshaw-controllers",
+      "title": "CY Motors India CY Gold Black E-Rickshaw Controller",
+      "brand": "CY Motors",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.cymotorsindia.in",
+      "mpn": "CY-GOLD-BLACK",
+      "genericName": "E-Rickshaw Motor Controller",
+      "hsnCode": "85044090",
+      "shortDescription": "Heavy-duty CY Gold Black e-rickshaw motor controller engineered for Indian three-wheeler passenger and cargo drivetrains.",
+      "keyFeatures": [
+        "Engineered specifically for e-rickshaw BLDC motors in Indian operating conditions"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://www.cymotorsindia.in/latest-update/cy-gold-black-controller/375"
+      ]
+    },
+    {
+      "categorySlug": "electric-scooter-controllers",
+      "title": "Votol EM-150 Programmable Sinusoidal EV Controller",
+      "brand": "Votol",
+      "brandCountry": "China",
+      "brandWebsite": "https://votol.cn",
+      "mpn": "EM-150",
+      "genericName": "Electric Scooter Motor Controller",
+      "hsnCode": "85044090",
+      "shortDescription": "Programmable EM-150 sinusoidal FOC motor controller for mid-to-high power electric scooters and two-wheelers.",
+      "keyFeatures": [
+        "Programmable flux-weakening FOC controller for BLDC/PMSM hub and mid-drive motors"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://votol.cn/product/votol-em-150-votol-em150/"
+      ]
+    },
+    {
+      "categorySlug": "sine-wave-controllers",
+      "title": "Kelly Controls KLS7230S 48V-72V Sinusoidal FOC Controller",
+      "brand": "Kelly Controls",
+      "brandCountry": "China",
+      "brandWebsite": "https://kellycontroller.com",
+      "mpn": "KLS7230S",
+      "genericName": "Sinusoidal BLDC/PMSM Controller",
+      "hsnCode": "85044090",
+      "shortDescription": "Programmable Field Oriented Control (FOC) sinusoidal motor controller supporting 48 V-72 V packs for silent BLDC/PMSM operation.",
+      "keyFeatures": [
+        "48 V-72 V battery operating range with sinusoidal Field Oriented Control",
+        "Silent, low-ripple commutation for BLDC and PMSM motors"
+      ],
+      "specs": {
+        "voltage": 72
+      },
+      "sourceLinks": [
+        "https://kellycontroller.com/shop/kls-s/"
+      ]
+    },
+    {
+      "categorySlug": "sine-wave-controllers",
+      "title": "QS Motor Fardriver Programmable FOC Controller Series",
+      "brand": "Fardriver",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.qs-motor.com",
+      "mpn": "ND72450",
+      "genericName": "Sinusoidal FOC Controller",
+      "hsnCode": "85044090",
+      "shortDescription": "High-efficiency Fardriver sine-wave FOC controller matched to QS Motor BLDC and PMSM traction motors.",
+      "keyFeatures": [
+        "Field Oriented Control matched to QS Motor hub and mid-drive motors"
+      ],
+      "specs": {
+        "voltage": 72
+      },
+      "sourceLinks": [
+        "http://www.qs-motor.com/product-catagory/fardriver-controller/"
+      ]
+    },
+    {
+      "categorySlug": "electric-cycle-conversion-kits",
+      "title": "Golden Motor Magic Pie DIY 48V 1000W e-Bike Conversion Kit",
+      "brand": "Golden Motor",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.goldenmotor.com",
+      "mpn": "DIY-48V-1000W",
+      "genericName": "Electric Cycle Conversion Kit",
+      "hsnCode": "85013210",
+      "shortDescription": "Golden Motor 48 V 1000 W DIY hub-motor conversion kit designed for bicycle frame retrofits.",
+      "keyFeatures": [
+        "48 V nominal 1000 W rated BLDC conversion hub kit",
+        "Peak current handling 35 A-50 A with twist/thumb throttle support"
+      ],
+      "specs": {
+        "voltage": 48,
+        "power (W)": 1000
+      },
+      "sourceLinks": [
+        "https://www.goldenmotor.com/e-Bike-DIY/DIY-ebikekit%2020090424.php"
+      ]
+    },
+    {
+      "categorySlug": "dc-dc-converters",
+      "title": "Victron Energy Orion-Tr Isolated DC-DC Converter 100W-400W",
+      "brand": "Victron Energy",
+      "brandCountry": "Netherlands",
+      "brandWebsite": "https://www.victronenergy.com",
+      "mpn": "ORION-TR-ISOLATED",
+      "genericName": "Isolated EV DC-DC Converter",
+      "hsnCode": "85044090",
+      "shortDescription": "Galvanically isolated DC-DC converter family (100 W to 400 W) with remote on/off connector and adjustable output voltage.",
+      "keyFeatures": [
+        "Galvanic isolation eliminates ground loops and protects sensitive 12 V loads",
+        "Remote on/off input avoids high-current primary wiring switches",
+        "Available across 100 W to 400 W isolated models"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://www.victronenergy.com/upload/documents/Datasheet-Orion-Tr-DC-DC-converters-isolated-100-250-400W-EN-.pdf"
+      ]
+    },
+    {
+      "categorySlug": "dc-dc-converters",
+      "title": "Victron Energy Orion IP67 24/12 Waterproof DC-DC Converter",
+      "brand": "Victron Energy",
+      "brandCountry": "Netherlands",
+      "brandWebsite": "https://www.victronenergy.com",
+      "mpn": "ORION-IP67-24-12",
+      "genericName": "Waterproof Non-Isolated DC-DC Converter",
+      "hsnCode": "85044090",
+      "shortDescription": "Resin-encapsulated cast-aluminum IP67 DC-DC converter (92%-96% efficiency) with fixed 1.8 m cables for exposed EV chassis mounting.",
+      "keyFeatures": [
+        "Fully encapsulated in cast aluminum with IP67 waterproof/dustproof protection",
+        "92%-96% conversion efficiency with fixed 1.8 m input/output cables"
+      ],
+      "specs": {
+        "efficiency (%)": 96,
+        "IP rating": "IP67"
+      },
+      "sourceLinks": [
+        "https://www.victronenergy.com/upload/documents/Datasheet-Orion-IP67-24-12-and-12-24-DC-DC-converters-non-Isolated-EN.pdf"
+      ]
+    },
+    {
+      "categorySlug": "speedometers-displays",
+      "title": "Bafang DP C18 3.5-inch Color LCD e-Bike Display (UART)",
+      "brand": "Bafang",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.bafang-e.com",
+      "mpn": "DP C18.UART",
+      "genericName": "EV Dashboard Display",
+      "hsnCode": "90318000",
+      "shortDescription": "3.5-inch color LCD e-bike display with UART communication, automatic ambient light sensor, and integrated USB charging port.",
+      "keyFeatures": [
+        "3.5-inch color LCD showing real-time speed, battery percentage, and power (W)",
+        "Automatic ambient light sensor for automatic backlight adjustment",
+        "Built-in USB port and compatibility with BBS01B/BBS02B/BBSHD UART drives"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://www.bafang-e.com/Uploaded/Labels/BF-UM-C-DP%20C181-EN.pdf"
+      ]
+    },
+    {
+      "categorySlug": "pas-sensors",
+      "title": "Bafang SR PA Bottom-Bracket Cadence & Torque Sensor",
+      "brand": "Bafang",
+      "brandCountry": "China",
+      "brandWebsite": "https://www.bafang-e.com",
+      "mpn": "SR-PA",
+      "genericName": "Pedal Assist Torque Sensor",
+      "hsnCode": "90318000",
+      "shortDescription": "OEM Bafang SR PA bottom-bracket torque and cadence sensor measuring rider pedal force for smooth mid-drive assist modulation.",
+      "keyFeatures": [
+        "Integrated bottom-bracket torque and cadence sensing for electric bicycles"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://www.bafang-e.com/en/oem-area/components/sensor/"
+      ]
+    },
+    {
+      "categorySlug": "on-board-chargers",
+      "title": "Delta-Q IC650 650W Industrial Battery Charger (24V/36V/48V)",
+      "brand": "Delta-Q",
+      "brandCountry": "Canada",
+      "brandWebsite": "https://delta-q.com",
+      "mpn": "IC650",
+      "genericName": "On-Board / Off-Board EV Charger",
+      "hsnCode": "85044030",
+      "shortDescription": "650 W sealed industrial battery charger with 85-265 V AC universal input, optional CAN bus for lithium BMS control, USB host port, and 252x186x80 mm housing.",
+      "keyFeatures": [
+        "650 W output across 24 V (27 A), 36 V (18 A), and 48 V (13.5 A) variants",
+        "Universal 85-265 V AC single-phase input for global grids",
+        "Optional CAN bus interface for closed-loop lithium BMS communication and USB host profile updates",
+        "Compact 252 x 186 x 80 mm industrial enclosure in on-board and off-board forms"
+      ],
+      "specs": {
+        "power (W)": 650,
+        "voltage": 48
+      },
+      "sourceLinks": [
+        "https://delta-q.com/our-products/ic-series/"
+      ]
+    },
+    {
+      "categorySlug": "gps-trackers",
+      "title": "Teltonika FMB920 Compact GNSS/GSM EV Fleet Tracker",
+      "brand": "Teltonika",
+      "brandCountry": "Lithuania",
+      "brandWebsite": "https://wiki.teltonika-gps.com",
+      "mpn": "FMB920",
+      "genericName": "Vehicle GPS Tracker",
+      "hsnCode": "85269190",
+      "shortDescription": "Ultra-compact 6-30 V DC GSM/GPRS/GNSS/Bluetooth 4.0+LE tracker with 170 mAh backup battery, 128 MB flash memory, accelerometer, and immobilizer digital output.",
+      "keyFeatures": [
+        "6 V-30 V DC input with overvoltage and surge protection plus 3.7 V 170 mAh internal Li-ion backup",
+        "GNSS tracking across GPS, GLONASS, GALILEO, BEIDOU, SBAS, QZSS, DGPS, AGPS",
+        "128 MB internal flash (~220,000 records), internal accelerometer, Bluetooth 4.0 + LE",
+        "1 Digital Input (ignition/alarm) and 1 Digital Output (remote relay/immobilizer)"
+      ],
+      "specs": {
+        "voltage": 30
+      },
+      "sourceLinks": [
+        "https://wiki.teltonika-gps.com/view/FMB920",
+        "https://wiki.teltonika-gps.com/images/f/fd/Datasheet-FMB920.pdf"
+      ]
+    }
+  ]
+}

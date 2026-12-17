@@ -1,0 +1,255 @@
+{
+  "products": [
+    {
+      "categorySlug": "soldering-irons-stations",
+      "title": "Hakko FX-888D Digital Microcomputer Soldering Station (70W, ESD)",
+      "brand": "Hakko",
+      "brandCountry": "Japan",
+      "brandWebsite": "https://www.hakko.com",
+      "mpn": "FX-888D",
+      "genericName": "ESD Digital Soldering Station",
+      "hsnCode": "85151900",
+      "shortDescription": "70 W microcomputer digital soldering station (26 V AC ceramic-heater handpiece, T18 tips) spanning 50 C-480 C with +-1 C idle stability, ESD-safe body, and 1.2 kg base.",
+      "keyFeatures": [
+        "70 W total power (26 V AC handpiece ~65 W) using T18 ceramic-heater tips",
+        "50 C to 480 C (122 F-896 F) range with +-1 C idle stability and ESD compliance",
+        "Dimensions 100 x 120 x 120 mm, station weight ~1.2 kg"
+      ],
+      "specs": {
+        "power (W)": 70,
+        "weight (kg)": 1.2,
+        "dimensions": "100 x 120 x 120 mm"
+      },
+      "sourceLinks": [
+        "https://www.hakko.com/english/products/hakko_fx888d_spec.html"
+      ]
+    },
+    {
+      "categorySlug": "soldering-irons-stations",
+      "title": "Weller WE 1010 70W/85W Digital Soldering Station",
+      "brand": "Weller",
+      "brandCountry": "Germany",
+      "brandWebsite": "https://www.weller-tools.com",
+      "mpn": "WE-1010",
+      "genericName": "Digital Soldering Station",
+      "hsnCode": "85151900",
+      "shortDescription": "85 W digital power unit with 70 W WEP 70 soldering iron spanning 100 C-450 C with +-5 C accuracy and +-6 C stability.",
+      "keyFeatures": [
+        "85 W power unit driving WEP 70 70 W ergonomic soldering iron",
+        "100 C to 450 C (200 F-850 F) range with +-5 C accuracy and +-6 C stability"
+      ],
+      "specs": {
+        "power (W)": 85
+      },
+      "sourceLinks": [
+        "https://www.weller-tools.com/au/gb/industrial-soldering/products/soldering-stations/we-1010"
+      ]
+    },
+    {
+      "categorySlug": "heat-guns",
+      "title": "Bosch GHG 20-60 Professional 2000W Heat Gun (50-630 C)",
+      "brand": "Bosch",
+      "brandCountry": "Germany",
+      "brandWebsite": "https://www.bosch-pt.co.in",
+      "mpn": "GHG-20-60",
+      "genericName": "Professional Variable Heat Gun",
+      "hsnCode": "84672900",
+      "shortDescription": "2000 W 230 V heat gun featuring 9-stage 50 C-630 C thumbwheel temperature control, 150-500 l/min two-stage airflow, 340x74x97 mm housing, and ~0.6 kg weight.",
+      "keyFeatures": [
+        "2,000 W (230 V) with 50 C to 630 C continuously variable control and 150-500 l/min airflow",
+        "Lightweight ~0.55-0.6 kg body (340 x 74 x 97 mm), 65 dB(A) sound pressure"
+      ],
+      "specs": {
+        "power (W)": 2000,
+        "weight (kg)": 0.6,
+        "dimensions": "340 x 74 x 97 mm"
+      },
+      "sourceLinks": [
+        "https://www.bosch-pt.co.in/in/en/products/ghg-20-60-06012A6400"
+      ]
+    },
+    {
+      "categorySlug": "crimping-tools",
+      "title": "Knipex 97 53 04 Self-Adjusting Ferrule Crimping Pliers",
+      "brand": "Knipex",
+      "brandCountry": "Germany",
+      "brandWebsite": "https://www.knipex.com",
+      "mpn": "97-53-04",
+      "genericName": "Self-Adjusting Ferrule Crimping Tool",
+      "hsnCode": "82032000",
+      "shortDescription": "German self-adjusting square-compression crimping pliers with lateral access for wire ferrules spanning 0.08-10 mm2 and 16 mm2 (AWG 28-6).",
+      "keyFeatures": [
+        "Automatic sizing for wire end sleeves from 0.08 to 10 mm2 & 16 mm2 (AWG 28-6)",
+        "Lateral ferrule insertion with consistent square compression profile"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://cdn.knipex.com/datasheets/97-53-04-en.pdf"
+      ]
+    },
+    {
+      "categorySlug": "multimeters-clamp-meters",
+      "title": "Fluke 87V Industrial True-RMS Multimeter (CAT III 1000V / CAT IV 600V)",
+      "brand": "Fluke",
+      "brandCountry": "United States",
+      "brandWebsite": "https://www.fluke.com",
+      "mpn": "FLUKE-87V",
+      "genericName": "Industrial True-RMS Digital Multimeter",
+      "hsnCode": "90303100",
+      "shortDescription": "Industrial 1000 V AC/DC True-RMS multimeter with VFD low-pass filter, 250 us peak capture, 10 A (20 A 30 s) current, 50 MOhm resistance, 9999 uF, 200 kHz, and CAT IV 600 V rating.",
+      "keyFeatures": [
+        "1000 V DC (+-0.05%+1, 10 uV res) & 1000 V True-RMS AC (+-0.7%+2, 20 kHz bandwidth)",
+        "Built-in VFD low-pass filter, 250 us transient capture, -200 C to +1090 C temperature input",
+        "10 A AC/DC (20 A 30 s), 50 MOhm, 9,999 uF, 200 kHz; 20,000-count 4.5-digit mode",
+        "CAT III 1000 V / CAT IV 600 V safety rating"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://www.fluke.com/en-in/product/electrical-testing/digital-multimeters/fluke-87v"
+      ]
+    },
+    {
+      "categorySlug": "multimeters-clamp-meters",
+      "title": "Fluke 117 Electrician True-RMS Multimeter with AutoVolt & LoZ",
+      "brand": "Fluke",
+      "brandCountry": "United States",
+      "brandWebsite": "https://www.fluke.com",
+      "mpn": "FLUKE-117",
+      "genericName": "Electrician True-RMS Digital Multimeter",
+      "hsnCode": "90303100",
+      "shortDescription": "Compact 6000-count True-RMS commercial multimeter featuring AutoVolt automatic AC/DC selection, LoZ low-impedance ghost-voltage elimination, VoltAlert, and CAT III 600 V rating.",
+      "keyFeatures": [
+        "6,000-count display (4/s updates) with AutoVolt and LoZ ghost-voltage prevention",
+        "Integrated VoltAlert non-contact voltage detection and 10 A AC/DC (20 A 30 s)",
+        "CAT III 600 V safety rating"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://www.fluke.com/en-in/product/electrical-testing/digital-multimeters/fluke-117-prv240-kit"
+      ]
+    },
+    {
+      "categorySlug": "multimeters-clamp-meters",
+      "title": "Fluke 1507 Insulation Resistance Tester (50V-1000V, 10 GOhm)",
+      "brand": "Fluke",
+      "brandCountry": "United States",
+      "brandWebsite": "https://www.fluke.com",
+      "mpn": "FLUKE-1507",
+      "genericName": "Digital Insulation Resistance Tester",
+      "hsnCode": "90303390",
+      "shortDescription": "CAT IV 600 V megohmmeter testing 0.01 MOhm-10 GOhm across 50/100/250/500/1000 V with 1 mA short-circuit current, <0.5 s auto-discharge, 200 mA earth bond, and >30 V live inhibit.",
+      "keyFeatures": [
+        "Selectable 50 V, 100 V, 250 V, 500 V, and 1000 V insulation test voltages up to 10 GOhm",
+        "200 mA earth-bond continuity (up to 20.00 Ohm), 0.1-600 V AC/DC, and live-circuit inhibit >30 V",
+        "1 mA nominal test current, <0.5 s auto-discharge, CAT IV 600 V safety rating"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://www.fluke.com/en-in/product/electrical-testing/insulation-testers/fluke-1507"
+      ]
+    },
+    {
+      "categorySlug": "multimeters-clamp-meters",
+      "title": "Stanley STHT0-77364 Digital Multimeter (10A, 9V Powered)",
+      "brand": "Stanley",
+      "brandCountry": "United States",
+      "brandWebsite": "https://www.stanleytools.com.au",
+      "mpn": "STHT0-77364",
+      "genericName": "Handheld Digital Multimeter",
+      "hsnCode": "90303100",
+      "shortDescription": "1999-count 3.5-digit handheld digital multimeter measuring AC/DC voltage, DC/AC current up to 10 A, resistance, diode/continuity (<30 Ohm beep), and 1.5 V/9 V battery load check.",
+      "keyFeatures": [
+        "3.5-digit 1999-count LCD with audible continuity (<30 Ohm), diode, and 1.5V/9V battery test",
+        "Up to 10 A current capability, CAT III 300 V / 600 V class rugged overmolded body"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://www.stanleytools.com.au/en-au/product/stht0-77364/multi-meter"
+      ]
+    },
+    {
+      "categorySlug": "power-tools",
+      "title": "Bosch GSB 10 RE Professional 500W 10mm Compact Impact Drill",
+      "brand": "Bosch",
+      "brandCountry": "Germany",
+      "brandWebsite": "https://www.bosch-pt.co.in",
+      "mpn": "GSB-10-RE",
+      "genericName": "500W Corded Impact Drill",
+      "hsnCode": "84672100",
+      "shortDescription": "Compact 1.5 kg 450-500 W dual-mode impact drill (1.5-10 mm keyed chuck) delivering up to 2,600/3,300 rpm and 41,600 bpm for 10 mm masonry, 8 mm steel, and 20 mm wood.",
+      "keyFeatures": [
+        "450-500 W input (250 W output), variable trigger speed, forward/reverse, 0-41,600 bpm",
+        "1.5-10 mm keyed chuck (3/8-24 UNF); 10 mm masonry / 8 mm steel / 20 mm wood; 1.5 kg"
+      ],
+      "specs": {
+        "power (W)": 500,
+        "weight (kg)": 1.5
+      },
+      "sourceLinks": [
+        "https://www.bosch-pt.co.in/in/en/products/gsb-10-re-06012161F8"
+      ]
+    },
+    {
+      "categorySlug": "power-tools",
+      "title": "Makita DHP453 18V Cordless Hammer Driver Drill (13mm Chuck)",
+      "brand": "Makita",
+      "brandCountry": "Japan",
+      "brandWebsite": "https://makita.in",
+      "mpn": "DHP453",
+      "genericName": "Cordless Hammer Driver Drill",
+      "hsnCode": "84672100",
+      "shortDescription": "2-speed cordless hammer driver drill (0-1300 / 0-400 rpm, 0-19500 / 0-6000 ipm, 38/27 Nm torque) drilling 13 mm steel/masonry and 36 mm wood at 240 mm length and 1.7 kg.",
+      "keyFeatures": [
+        "2-speed gearbox (0-1,300 / 0-400 rpm, 0-19,500 / 0-6,000 ipm), 38 Nm hard / 27 Nm soft torque",
+        "Capacities: 13 mm steel, 36 mm wood, 13 mm masonry; 240 mm length; 1.7 kg with battery"
+      ],
+      "specs": {
+        "weight (kg)": 1.7
+      },
+      "sourceLinks": [
+        "https://makita.in/wp-content/uploads/2019/12/DHP453-Manual.pdf"
+      ]
+    },
+    {
+      "categorySlug": "power-tools",
+      "title": "Makita HR2470 780W 24mm SDS-PLUS Combination Rotary Hammer",
+      "brand": "Makita",
+      "brandCountry": "Japan",
+      "brandWebsite": "https://makita.in",
+      "mpn": "HR2470",
+      "genericName": "SDS-PLUS Rotary Hammer Drill",
+      "hsnCode": "84672100",
+      "shortDescription": "780 W SDS-PLUS rotary hammer delivering 2.4 J impact energy, 0-4,500 bpm, and 0-1,100 rpm rated up to 24 mm concrete, 13 mm steel, and 32 mm wood.",
+      "keyFeatures": [
+        "780 W continuous rating, 2.4 J impact energy, 0-4,500 bpm, 0-1,100 rpm",
+        "SDS-PLUS shank capacity: 24 mm concrete, 13 mm steel, 32 mm wood; ~2.9-3.3 kg"
+      ],
+      "specs": {
+        "power (W)": 780
+      },
+      "sourceLinks": [
+        "https://makita.in/product/hr2470/"
+      ]
+    },
+    {
+      "categorySlug": "safety-equipment",
+      "title": "3M Industrial Polycarbonate Safety Goggles (ANSI Z87.1 / EN 166)",
+      "brand": "3M",
+      "brandCountry": "United States",
+      "brandWebsite": "https://www.3mindia.in",
+      "mpn": "3M-GOGGLES",
+      "genericName": "Workshop Safety Goggles",
+      "hsnCode": "90049090",
+      "shortDescription": "Optical-class polycarbonate workshop safety goggles absorbing 99.9% UVA/UVB rays in flexible PVC shroud compliant with ANSI/ISEA Z87.1 and EN 166 splash/dust ratings.",
+      "keyFeatures": [
+        "Optical-class polycarbonate lens absorbing 99.9% UVA/UVB with anti-scratch/anti-fog options",
+        "Conforms to ANSI/ISEA Z87.1 impact and EN 166 liquid-droplet/dust protection ratings"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://multimedia.3m.com/mws/media/1994592O/3m-safety-goggles-features-overview-english.pdf",
+        "https://www.3mindia.in/3M/en_IN/p/d/b5005066000/"
+      ]
+    }
+  ]
+}

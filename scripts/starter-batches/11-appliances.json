@@ -1,0 +1,404 @@
+{
+  "products": [
+    {
+      "categorySlug": "mixer-grinders",
+      "title": "Philips HL7756/00 750W Turbo Motor Mixer Grinder (3 SS Jars)",
+      "brand": "Philips",
+      "brandCountry": "Netherlands",
+      "brandWebsite": "https://www.home-appliances.philips",
+      "mpn": "HL7756-00",
+      "genericName": "750W Mixer Grinder",
+      "hsnCode": "85094010",
+      "shortDescription": "750 W Turbo Motor mixer grinder with advanced air ventilation designed for continuous 25-minute grinding across 3 stainless-steel jars.",
+      "keyFeatures": [
+        "750 W Turbo Motor rated for 25-minute continuous grinding",
+        "3 stainless-steel jars (~1.5 L wet, ~1.0 L dry, ~0.33 L chutney)"
+      ],
+      "specs": {
+        "power (W)": 750
+      },
+      "sourceLinks": [
+        "https://www.home-appliances.philips/in/en/p/HL7756_00"
+      ]
+    },
+    {
+      "categorySlug": "mixer-grinders",
+      "title": "Preethi Zodiac MG-218 750W Vega W5 Mixer Grinder",
+      "brand": "Preethi",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.shop.preethi.in",
+      "mpn": "MG-218",
+      "genericName": "750W Mixer Grinder with Food Processor",
+      "hsnCode": "85094010",
+      "shortDescription": "750 W Vega W5 230 V mixer grinder featuring Master Chef Plus food processor jar (atta kneading, slicing, chopping) and 3-in-1 Insta Fresh juicer jar.",
+      "keyFeatures": [
+        "750 W Vega W5 motor at 230 V AC",
+        "Includes Master Chef Plus food processor jar, 3-in-1 juicer jar, 1.5 L liquidizing, 1.0 L dry/wet, and 0.5 L chutney jars"
+      ],
+      "specs": {
+        "power (W)": 750
+      },
+      "sourceLinks": [
+        "https://www.shop.preethi.in/products/preethi-zodiac-mg218"
+      ]
+    },
+    {
+      "categorySlug": "mixer-grinders",
+      "title": "Bajaj Rex Neo 500W 4-Jar Mixer Grinder",
+      "brand": "Bajaj Electricals",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.bajajelectricals.com",
+      "mpn": "REX-NEO-500W",
+      "genericName": "500W Mixer Grinder",
+      "hsnCode": "85094010",
+      "shortDescription": "500 W heavy-duty Titan motor mixer grinder with ABS body, 3-speed rotary switch with incher/pulse, and multifunctional stainless-steel blades.",
+      "keyFeatures": [
+        "500 W Titan motor with 3-speed rotary control and pulse incher",
+        "Sturdy ABS housing with stainless-steel jars and blades"
+      ],
+      "specs": {
+        "power (W)": 500
+      },
+      "sourceLinks": [
+        "https://www.bajajelectricals.com/products/bajaj-rex-neo-4-jar-500w-mixer-grinder"
+      ]
+    },
+    {
+      "categorySlug": "induction-cooktops",
+      "title": "Prestige PIC 23.0 1900W Feather-Touch Induction Cooktop",
+      "brand": "Prestige",
+      "brandCountry": "India",
+      "brandWebsite": "https://shop.ttkprestige.com",
+      "mpn": "PIC-23.0",
+      "genericName": "Induction Cooktop",
+      "hsnCode": "85166000",
+      "shortDescription": "1900 W Indian-menu preset induction cooktop with feather-touch controls, dual heat sensors, automatic voltage regulator, and anti-magnetic wall.",
+      "keyFeatures": [
+        "1900 W induction heating with Indian menu presets and feather-touch panel",
+        "Dual heat sensors, anti-magnetic wall, and automatic voltage regulation"
+      ],
+      "specs": {
+        "power (W)": 1900
+      },
+      "sourceLinks": [
+        "https://shop.ttkprestige.com/prestige-pic-23-0-1900-watts-indian-menu-options-induction-cooktop.html"
+      ]
+    },
+    {
+      "categorySlug": "electric-kettles",
+      "title": "Philips Daily Collection HD9303 1.2L 1800W Stainless Steel Kettle",
+      "brand": "Philips",
+      "brandCountry": "Netherlands",
+      "brandWebsite": "https://www.philips.co.in",
+      "mpn": "HD9303",
+      "genericName": "Stainless Steel Electric Kettle",
+      "hsnCode": "85167990",
+      "shortDescription": "1.2-litre 1800 W food-grade stainless steel electric kettle on a 360-degree cordless power base for rapid boiling.",
+      "keyFeatures": [
+        "1.2 L capacity with 1800 W concealed heating element",
+        "Food-grade stainless steel body and 360-degree cordless pirouette base"
+      ],
+      "specs": {
+        "power (W)": 1800
+      },
+      "sourceLinks": [
+        "https://www.philips.co.in/c-w/product-catalog/ho/kettles/kettle.html"
+      ]
+    },
+    {
+      "categorySlug": "air-fryers",
+      "title": "Philips HD9200/90 4.1L 1400W Rapid Air Analog Air Fryer",
+      "brand": "Philips",
+      "brandCountry": "Netherlands",
+      "brandWebsite": "https://www.domesticappliances.philips.co.in",
+      "mpn": "HD9200-90",
+      "genericName": "Analog Air Fryer",
+      "hsnCode": "85166000",
+      "shortDescription": "1400 W 4.1-litre (0.8 kg basket) Rapid Air technology air fryer featuring an 80 C-200 C rotary thermostat and 60-minute auto-shutoff timer.",
+      "keyFeatures": [
+        "1400 W Rapid Air starfish airflow base with 4.1 L pan / 0.8 kg basket capacity",
+        "80 C to 200 C adjustable temperature dial and 60-minute timer"
+      ],
+      "specs": {
+        "power (W)": 1400
+      },
+      "sourceLinks": [
+        "https://www.domesticappliances.philips.co.in/products/philips-analog-4-1-ltr-airfryer-with-rapid-air-technology-hd9200-90"
+      ]
+    },
+    {
+      "categorySlug": "water-purifiers",
+      "title": "KENT Grand Mineral RO + UF + TDS + UV 8-9L Water Purifier",
+      "brand": "KENT",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.kent.co.in",
+      "mpn": "KENT-GRAND",
+      "genericName": "Wall-Mount Mineral RO Water Purifier",
+      "hsnCode": "84212110",
+      "shortDescription": "Wall-mount 60 W multi-stage RO+UF+TDS+in-tank UV LED purifier yielding up to 20 L/h across an 8-9 L ABS tank (400x230x540 mm, 8.4 kg).",
+      "keyFeatures": [
+        "Multi-stage Sediment, Carbon, RO, UF, TDS Controller, and In-Tank UV LED purification",
+        "Up to 20 L/h purification rate with 8-9 L storage capacity",
+        "100-250 V AC 50-60 Hz supply, 60 W consumption, 400 x 230 x 540 mm, 8.4 kg net weight"
+      ],
+      "specs": {
+        "power (W)": 60,
+        "weight (kg)": 8.4,
+        "dimensions": "400 x 230 x 540 mm"
+      },
+      "sourceLinks": [
+        "https://www.kent.co.in/products/kent-grand"
+      ]
+    },
+    {
+      "categorySlug": "water-purifiers",
+      "title": "Pureit Eco Water Saver 10L RO + UV + MF Water Purifier",
+      "brand": "Pureit",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.pureitwater.com",
+      "mpn": "ECO-WATER-SAVER",
+      "genericName": "High-Recovery RO+UV Water Purifier",
+      "hsnCode": "84212110",
+      "shortDescription": "10-litre RO+UV+MF purifier powered by Eco Recovery technology achieving up to 60% water recovery, 24 L/h flow, Mineral Cartridge, and Double Purity Lock.",
+      "keyFeatures": [
+        "10 L storage tank with up to 24 L/h purification speed and Eco Recovery up to 60% water saving",
+        "RO + UV + Micro Filtration with Mineral Cartridge and Advance Filter Alert / Auto Shut Off"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://www.pureitwater.com/eco-water-saver-as"
+      ]
+    },
+    {
+      "categorySlug": "bldc-fans",
+      "title": "Atomberg Renesa Epoque 1200mm BLDC Ceiling Fan",
+      "brand": "Atomberg",
+      "brandCountry": "India",
+      "brandWebsite": "https://atomberg.com",
+      "mpn": "RENESA-EPOQUE",
+      "genericName": "BLDC Ceiling Fan",
+      "hsnCode": "84145120",
+      "shortDescription": "Energy-efficient 1200 mm BLDC ceiling fan from Atomberg Renesa series engineered for ~28-32 W operation and ~235 CMM air delivery.",
+      "keyFeatures": [
+        "1200 mm sweep BLDC motor delivering ~235 CMM with low ~28-32 W power draw"
+      ],
+      "specs": {
+        "power (W)": 32
+      },
+      "sourceLinks": [
+        "https://atomberg.com/products/atomberg-renesa-epoque-ceiling-fan"
+      ]
+    },
+    {
+      "categorySlug": "bldc-fans",
+      "title": "Crompton Energion Hyperjet 1200mm BLDC Ceiling Fan",
+      "brand": "Crompton",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.crompton.co.in",
+      "mpn": "ENERGION-HYPERJET",
+      "genericName": "BLDC Ceiling Fan",
+      "hsnCode": "84145120",
+      "shortDescription": "1200 mm (48-inch) Crompton Energion BLDC ceiling fan consuming ~30-35 W while maintaining 220-240+ CMM air delivery.",
+      "keyFeatures": [
+        "1200 mm sweep high-efficiency BLDC motor rated around 30-35 W"
+      ],
+      "specs": {
+        "power (W)": 35
+      },
+      "sourceLinks": [
+        "https://www.crompton.co.in/products/crompton-energion-hyperjet-bldc-ceiling-fan"
+      ]
+    },
+    {
+      "categorySlug": "bldc-fans",
+      "title": "Orient Electric Ecotech Prime 1200mm 32W 5-Star BLDC Ceiling Fan",
+      "brand": "Orient Electric",
+      "brandCountry": "India",
+      "brandWebsite": "https://orientelectric.com",
+      "mpn": "ECOTECH-PRIME-1200",
+      "genericName": "5-Star BLDC Ceiling Fan with Remote",
+      "hsnCode": "84145120",
+      "shortDescription": "BEE 5-Star 32 W 1200 mm (48-inch) BLDC ceiling fan delivering ~220-230 CMM air flow at up to 350 RPM with remote control.",
+      "keyFeatures": [
+        "32 W BEE 5-Star BLDC motor, 1200 mm sweep, up to 350 RPM and ~220-230 CMM air delivery"
+      ],
+      "specs": {
+        "power (W)": 32
+      },
+      "sourceLinks": [
+        "https://orientelectric.com/products/1200mm-ecotech-prime-bldc-5-star-rated-ceiling-fan-with-remote"
+      ]
+    },
+    {
+      "categorySlug": "geysers-water-heaters",
+      "title": "Bajaj Shield Series New Shakti 15L 5-Star Storage Water Heater",
+      "brand": "Bajaj Electricals",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.bajajelectricals.com",
+      "mpn": "NEW-SHAKTI-15L",
+      "genericName": "15L Storage Water Heater (Geyser)",
+      "hsnCode": "85161000",
+      "shortDescription": "5-Star 15-litre vertical storage geyser rated 8 bar with DuraAce glass-lined inner tank, DuraCoat non-stick element, and Swirlflow hot-water technology.",
+      "keyFeatures": [
+        "15 L capacity, 5-Star BEE rating, 8 bar high-rise pressure rating",
+        "DuraAce glass-line tank (7-yr warranty) with DuraCoat element and Swirlflow technology"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://www.bajajelectricals.com/products/bajaj-shield-series-new-shakti-storage-water-heater"
+      ]
+    },
+    {
+      "categorySlug": "geysers-water-heaters",
+      "title": "Racold Omnis RS 2000W Electric Storage Water Heater",
+      "brand": "Racold",
+      "brandCountry": "India",
+      "brandWebsite": "https://www.racold.com",
+      "mpn": "OMNIS-RS",
+      "genericName": "Storage Electric Water Heater",
+      "hsnCode": "85161000",
+      "shortDescription": "2000 W Titanium enameled storage geyser featuring smart LED display, Children Care Mode, Flexomix technology, rust-proof body, and 8 bar working pressure.",
+      "keyFeatures": [
+        "2000 W Titanium Plus enameled heating element rated to 8 bar working pressure",
+        "Smart LED status panel with Children Care Mode and Flexomix cold/hot mixing"
+      ],
+      "specs": {
+        "power (W)": 2000
+      },
+      "sourceLinks": [
+        "https://www.racold.com/electric-storage-geyser/omnis-r"
+      ]
+    },
+    {
+      "categorySlug": "geysers-water-heaters",
+      "title": "Havells Adonia Spin 15L 2000W Storage Water Heater",
+      "brand": "Havells",
+      "brandCountry": "India",
+      "brandWebsite": "https://havells.com",
+      "mpn": "ADONIA-SPIN-15L",
+      "genericName": "15L Convertible Storage Geyser",
+      "hsnCode": "85161000",
+      "shortDescription": "15-litre 2000 W (230 V, 50 Hz) storage water heater with Incoloy 800 glass-coated heating element, Feroglas tank, PUF insulation, and 8 bar rating.",
+      "keyFeatures": [
+        "15 L tank capacity, 2000 W heating element at 230 V / 50 Hz AC",
+        "Incoloy 800 glass-coated element, Feroglas ultra-thick steel tank, and 8 bar pressure rating"
+      ],
+      "specs": {
+        "power (W)": 2000
+      },
+      "sourceLinks": [
+        "https://havells.com/home-appliances/water-heaters/adonia-spin-convertible-storage-water-heater-geyser.html"
+      ]
+    },
+    {
+      "categorySlug": "air-conditioners",
+      "title": "Daikin FTHT50U 1.5 Ton 3-Star Hot & Cold Inverter Split AC",
+      "brand": "Daikin",
+      "brandCountry": "Japan",
+      "brandWebsite": "https://daikinindia.com",
+      "mpn": "FTHT50U",
+      "genericName": "1.5 Ton Hot & Cold Inverter Split AC",
+      "hsnCode": "84151010",
+      "shortDescription": "All-weather 1.5 Ton 3-Star Hot & Cold inverter split air conditioner built with 100% copper condenser, patented Swing Compressor, and PM 2.5 filter.",
+      "keyFeatures": [
+        "1.5 Ton Hot & Cold inverter cooling and heating system (3-Star BEE)",
+        "100% copper condenser coil, patented Swing Compressor, and PM 2.5 air filter"
+      ],
+      "specs": {},
+      "sourceLinks": [
+        "https://daikinindia.com/hot-and-cold-series/"
+      ]
+    },
+    {
+      "categorySlug": "washing-machines",
+      "title": "LG FHM1207SDM 7kg 5-Star Inverter Direct Drive Front Load Washer",
+      "brand": "LG",
+      "brandCountry": "South Korea",
+      "brandWebsite": "https://www.lg.com",
+      "mpn": "FHM1207SDM",
+      "genericName": "7 kg Front Load Washing Machine",
+      "hsnCode": "84501100",
+      "shortDescription": "7 kg 5-Star 1200 RPM front-load washing machine featuring Inverter Direct Drive, 6 Motion DD, inbuilt 95 C heater, Smart Diagnosis, and 850x600x440 mm cabinet.",
+      "keyFeatures": [
+        "7 kg capacity, 5-Star efficiency, 1200 RPM max spin, Inverter Direct Drive with 6 Motion DD",
+        "In-built heater up to 95 C, Child Lock, Smart Diagnosis, touch panel",
+        "Dimensions 850 x 600 x 440 mm; net weight 60 kg"
+      ],
+      "specs": {
+        "weight (kg)": 60,
+        "dimensions": "850 x 600 x 440 mm"
+      },
+      "sourceLinks": [
+        "https://www.lg.com/in/support/product-support/cs-FHM1207SDM.AMBQEIL/"
+      ]
+    },
+    {
+      "categorySlug": "irons-steam-irons",
+      "title": "Philips EasySpeed GC1905 1440W Steam Iron (180ml Tank)",
+      "brand": "Philips",
+      "brandCountry": "Netherlands",
+      "brandWebsite": "https://www.philips.co.in",
+      "mpn": "GC1905",
+      "genericName": "Steam Iron",
+      "hsnCode": "85164000",
+      "shortDescription": "1440 W EasySpeed steam iron delivering up to 17 g/min continuous steam from a 180 ml water tank with non-stick soleplate, Calc Clean, and 1.06 kg weight.",
+      "keyFeatures": [
+        "1440 W heating (240 V / 50 Hz) with up to 17 g/min continuous steam output",
+        "180 ml water tank, fine spray nozzle, Calc Clean slider, ~1.06 kg iron mass"
+      ],
+      "specs": {
+        "power (W)": 1440,
+        "weight (kg)": 1.06
+      },
+      "sourceLinks": [
+        "https://www.documents.philips.com/assets/20240213/3b2c95de146e483abc14b11501543449.pdf"
+      ]
+    },
+    {
+      "categorySlug": "garment-steamers",
+      "title": "Philips 3000 Series STH3000/20 1000W Handheld Garment Steamer",
+      "brand": "Philips",
+      "brandCountry": "Netherlands",
+      "brandWebsite": "https://www.philips.co.in",
+      "mpn": "STH3000-20",
+      "genericName": "Handheld Garment Steamer",
+      "hsnCode": "85164000",
+      "shortDescription": "Compact foldable 1000 W handheld garment steamer ready in ~30 seconds delivering up to 20 g/min continuous steam with a detachable 100 ml tank.",
+      "keyFeatures": [
+        "1000 W compact foldable design ready in ~30 s; no ironing board needed",
+        "Up to 20 g/min continuous steam with 100 ml detachable tank safe on all ironable fabrics"
+      ],
+      "specs": {
+        "power (W)": 1000
+      },
+      "sourceLinks": [
+        "https://www.philips.co.in/c-p/STH3000_20/3000-series-handheld-steamer"
+      ]
+    },
+    {
+      "categorySlug": "vacuum-cleaners",
+      "title": "Karcher WD 3 V-17/4/20 1000W 17L Wet & Dry Vacuum Cleaner",
+      "brand": "Karcher",
+      "brandCountry": "Germany",
+      "brandWebsite": "https://www.kaercher.com",
+      "mpn": "1.628-130.0",
+      "genericName": "Wet and Dry Vacuum Cleaner",
+      "hsnCode": "85081100",
+      "shortDescription": "1000 W 17-litre wet & dry vacuum featuring a single-piece cartridge filter, blower function, 4 m power cord, 35 mm accessory ID, and 4.5 kg net weight.",
+      "keyFeatures": [
+        "1000 W energy-efficient suction (220-240 V / 50-60 Hz) with 17 L plastic tank",
+        "Single-piece cartridge filter switches between wet & dry pickup without filter swap",
+        "Blower function, 4 m cable, 35 mm ID accessories, 349 x 328 x 492 mm, ~4.5 kg"
+      ],
+      "specs": {
+        "power (W)": 1000,
+        "weight (kg)": 4.5,
+        "dimensions": "349 x 328 x 492 mm"
+      },
+      "sourceLinks": [
+        "https://www.kaercher.com/int/home-garden/wet-and-dry-vacuum-cleaners/wd-3-v-17-4-20-16281300.html",
+        "https://s1.kaercher-media.com/documents/datasheets/machines/en_INT/1.628-127.0_PI_en_INT.pdf"
+      ]
+    }
+  ]
+}
