@@ -31,67 +31,31 @@ type UtilityItem = {
 };
 
 const FOOTER_CONFIG = {
-  about: {
-    id: "sf-about",
-    heading: "ABOUT",
+  shop: {
+    id: "sf-shop",
+    heading: "SHOP",
     items: [
-      { label: "Contact Us" },
-      { label: "About Us" },
-      { label: "Careers" },
-      { label: "FolioSupply Stories" },
-      { label: "Press" },
-      { label: "Corporate Information" },
+      { label: "All categories", href: "/categories" },
+      { label: "Search catalog", href: "/search" },
+      { label: "Shopping cart", href: "/cart" },
+      { label: "Your orders", href: "/orders" },
     ] as FooterLinkItem[],
   },
   fallbackCategories: [
-    { label: "Drinkware" },
-    { label: "Table lighting" },
-    { label: "Travel bags" },
+    { label: "All categories", href: "/categories" },
   ] as FooterLinkItem[],
-  help: {
-    id: "sf-help",
-    heading: "HELP",
+  info: {
+    id: "sf-info",
+    heading: "MARKETPLACE INFO",
     items: [
-      { label: "Payments" },
-      { label: "Shipping" },
-      { label: "Cancellation & Returns" },
-      { label: "FAQ" },
-    ] as FooterLinkItem[],
-  },
-  policy: {
-    id: "sf-policy",
-    heading: "CONSUMER POLICY",
-    items: [
-      { label: "Cancellation & Returns" },
-      { label: "Terms Of Use" },
-      { label: "Security" },
-      { label: "Privacy" },
       { label: "How we rank search results", href: "/how-we-rank-search-results" },
       { label: "Sitemap", href: "/sitemap.xml", external: true },
-      { label: "Grievance Redressal" },
     ] as FooterLinkItem[],
   },
-  mailLines: [
-    "FolioSupply mailing address",
-    "is not yet published.",
-  ],
-  officeLines: [
-    "Registered office address,",
-    "CIN, and telephone details",
-    "are not yet published.",
-  ],
-  social: [
-    { id: "facebook", label: "Facebook" },
-    { id: "x", label: "X" },
-    { id: "youtube", label: "YouTube" },
-    { id: "instagram", label: "Instagram" },
-  ] as SocialItem[],
-  utilities: [
-    { id: "seller", label: "Become a Seller" },
-    { id: "advertise", label: "Advertise" },
-    { id: "gift", label: "Gift Cards" },
-    { id: "help", label: "Help Center" },
-  ] as UtilityItem[],
+  mailLines: [] as string[],
+  officeLines: [] as string[],
+  social: [] as SocialItem[],
+  utilities: [] as UtilityItem[],
   copyright: "© 2026 FolioSupply",
 };
 
@@ -168,8 +132,16 @@ function UtilityIcon({ id }: { id: UtilityItem["id"] }) {
 
 export function StorefrontFooter({
   categories = [],
+  mailLines = FOOTER_CONFIG.mailLines,
+  officeLines = FOOTER_CONFIG.officeLines,
+  social = FOOTER_CONFIG.social,
+  utilities = FOOTER_CONFIG.utilities,
 }: {
   categories?: FooterCategory[];
+  mailLines?: string[];
+  officeLines?: string[];
+  social?: SocialItem[];
+  utilities?: UtilityItem[];
 }) {
   const categoryItems: FooterLinkItem[] =
     categories.length > 0
@@ -180,22 +152,31 @@ export function StorefrontFooter({
           })),
           { label: "View all categories", href: "/categories" },
         ]
-      : [...FOOTER_CONFIG.fallbackCategories, { label: "View all categories", href: "/categories" }];
+      : FOOTER_CONFIG.fallbackCategories;
 
   const navColumns: FooterColumn[] = [
-    FOOTER_CONFIG.about,
+    FOOTER_CONFIG.shop,
     {
       id: "sf-categories",
       heading: "CATEGORIES",
       items: categoryItems,
     },
-    FOOTER_CONFIG.help,
-    FOOTER_CONFIG.policy,
+    FOOTER_CONFIG.info,
   ];
+
+  const publishedMailLines = mailLines.filter((line) => line.trim().length > 0);
+  const publishedOfficeLines = officeLines.filter((line) => line.trim().length > 0);
+  const connectedSocial = social.filter((item) => Boolean(item.href));
+  const hasMailColumn = publishedMailLines.length > 0 || connectedSocial.length > 0;
+  const hasOfficeColumn = publishedOfficeLines.length > 0;
 
   return (
     <footer className="sf-footer" aria-label="Storefront footer">
-      <div className="sf-footer-upper">
+      <div
+        className={`fs-container sf-footer-upper ${
+          !hasMailColumn && !hasOfficeColumn ? "is-links-only" : ""
+        }`.trim()}
+      >
         {navColumns.map((col) => (
           <nav
             key={col.id}
@@ -227,58 +208,58 @@ export function StorefrontFooter({
           </nav>
         ))}
 
-        <div className="sf-footer-col sf-footer-mail">
-          <h2 className="sf-footer-heading">Mail Us:</h2>
-          <address className="sf-footer-address">
-            {FOOTER_CONFIG.mailLines.map((line, i) => (
-              <span key={i} className="sf-footer-line">
-                {line}
-              </span>
-            ))}
-          </address>
+        {hasMailColumn ? (
+          <div className="sf-footer-col sf-footer-mail">
+            {publishedMailLines.length > 0 ? (
+              <>
+                <h2 className="sf-footer-heading">Mail Us:</h2>
+                <address className="sf-footer-address">
+                  {publishedMailLines.map((line, i) => (
+                    <span key={i} className="sf-footer-line">
+                      {line}
+                    </span>
+                  ))}
+                </address>
+              </>
+            ) : null}
 
-          <h2 className="sf-footer-heading sf-footer-social-heading">Social:</h2>
-          <div className="sf-footer-social" aria-label="Social media">
-            {FOOTER_CONFIG.social.map((item) =>
-              item.href ? (
-                <a
-                  key={item.id}
-                  href={item.href}
-                  className="sf-social-link"
-                  aria-label={item.label}
-                >
-                  <SocialIcon id={item.id} />
-                </a>
-              ) : (
-                <span
-                  key={item.id}
-                  className="sf-social-item"
-                  role="img"
-                  aria-label={`${item.label} (not yet connected)`}
-                  title={`${item.label} (not yet connected)`}
-                >
-                  <SocialIcon id={item.id} />
-                </span>
-              )
-            )}
+            {connectedSocial.length > 0 ? (
+              <>
+                <h2 className="sf-footer-heading sf-footer-social-heading">Social:</h2>
+                <div className="sf-footer-social" aria-label="Social media">
+                  {connectedSocial.map((item) => (
+                    <a
+                      key={item.id}
+                      href={item.href!}
+                      className="sf-social-link"
+                      aria-label={item.label}
+                    >
+                      <SocialIcon id={item.id} />
+                    </a>
+                  ))}
+                </div>
+              </>
+            ) : null}
           </div>
-        </div>
+        ) : null}
 
-        <div className="sf-footer-col sf-footer-office">
-          <h2 className="sf-footer-heading">Registered Office Address:</h2>
-          <address className="sf-footer-address">
-            {FOOTER_CONFIG.officeLines.map((line, i) => (
-              <span key={i} className="sf-footer-line">
-                {line}
-              </span>
-            ))}
-          </address>
-        </div>
+        {hasOfficeColumn ? (
+          <div className="sf-footer-col sf-footer-office">
+            <h2 className="sf-footer-heading">Registered Office Address:</h2>
+            <address className="sf-footer-address">
+              {publishedOfficeLines.map((line, i) => (
+                <span key={i} className="sf-footer-line">
+                  {line}
+                </span>
+              ))}
+            </address>
+          </div>
+        ) : null}
       </div>
 
       <div className="sf-footer-lower">
-        <div className="sf-footer-lower-inner">
-          {FOOTER_CONFIG.utilities.map((item) =>
+        <div className="fs-container sf-footer-lower-inner">
+          {utilities.map((item) =>
             item.href ? (
               <Link key={item.id} href={item.href} className="sf-utility-link">
                 <span className="sf-utility-icon">

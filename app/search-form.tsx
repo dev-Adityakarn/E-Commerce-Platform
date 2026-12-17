@@ -523,11 +523,11 @@ export function SearchForm({
             title="Clear query"
             onClick={handleClear}
           >
-            <span aria-hidden="true">×</span>
+            <X size={16} strokeWidth={1.75} aria-hidden="true" />
           </button>
         )}
         <button type="submit" aria-label="Search" title="Search">
-          <span aria-hidden="true">⌕</span>
+          <SearchIcon size={18} strokeWidth={1.75} aria-hidden="true" />
         </button>
 
         {showSuggestions && !mobileFullscreen ? (

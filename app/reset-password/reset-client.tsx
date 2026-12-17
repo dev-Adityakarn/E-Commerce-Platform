@@ -22,7 +22,7 @@ export function ResetClient({
           <h1 style={{ margin: "0 0 8px", fontSize: 22 }}>
             Invalid or expired reset link
           </h1>
-          <p style={{ margin: "0 0 16px", fontSize: 14, color: "#6e6a63" }}>
+          <p style={{ margin: "0 0 16px", fontSize: 14, color: "var(--ink-muted)" }}>
             This password reset link is invalid, already used, or expired after 30
             minutes.
           </p>
@@ -63,7 +63,7 @@ export function ResetClient({
     <div className="auth-card-wrap">
       <div className="auth-card">
         <h1 style={{ margin: "0 0 6px", fontSize: 22 }}>Set a new password</h1>
-        <p style={{ margin: "0 0 16px", fontSize: 14, color: "#6e6a63" }}>
+        <p style={{ margin: "0 0 16px", fontSize: 14, color: "var(--ink-muted)" }}>
           All existing sessions will be signed out after saving.
         </p>
 

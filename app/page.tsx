@@ -1,17 +1,32 @@
-import Link from "next/link";
 import { preconnect, prefetchDNS } from "react-dom";
 import { redirect } from "next/navigation";
 import {
-  getFooterCategories,
-  getHomeCategorySections,
-  getHomeMerchandisingData,
-} from "../lib/catalog-read.mjs";
+  getHomeLiveBrands,
+  getHomeLiveCatalogProducts,
+} from "../lib/home-catalog-read.mjs";
 import { publicPage } from "../lib/seo";
 import { getImageBaseUrl, getSiteName } from "../lib/site-config.mjs";
-import { CategoryIconBadge } from "./admin/components/category-icon";
 import { Shell } from "./cart/order-view";
-import { HomeCategoryStrip } from "./components/home-category-strip";
+import { HomeBrandShelf } from "./components/home-brand-shelf";
+import { HomeBudgetBrowse } from "./components/home-budget-browse";
+import { HomeFeaturedCollections } from "./components/home-featured-collections";
 import { HomeMainCarousel } from "./components/home-main-carousel";
+import { HomeProductRails } from "./components/home-product-rails";
+import { HomeSeoSection } from "./components/home-seo-section";
+import { HomeShopByCategory } from "./components/home-shop-by-category";
+import { HomeTrustStrip } from "./components/home-trust-strip";
+import {
+  buildBudgetBuckets,
+  buildFeaturedCollections,
+  buildLiveProductRails,
+  buildShopByCategoryTiles,
+  type HomeLiveProductRecord,
+} from "./lib/home-merchandising";
+import {
+  getCachedFooterCategories,
+  getCachedHomeMerchandisingData,
+  getCachedHomeSections,
+} from "./lib/storefront-nav";
 import { StorefrontFooter } from "./storefront-footer";
 
 export const dynamic = "force-dynamic";
@@ -54,80 +69,56 @@ export default async function Home({
     redirect(`/search?${qs.toString()}`);
   }
 
-  const [sections, footerCats, merchandising] = await Promise.all([
-    getHomeCategorySections(),
-    getFooterCategories(),
-    getHomeMerchandisingData(),
+  const [
+    sections,
+    footerCats,
+    merchandising,
+    liveProductsRaw,
+    liveBrands,
+  ] = await Promise.all([
+    getCachedHomeSections(),
+    getCachedFooterCategories(),
+    getCachedHomeMerchandisingData(),
+    getHomeLiveCatalogProducts(),
+    getHomeLiveBrands(),
   ]);
+  const siteName = getSiteName();
   const imageBaseUrl = getImageBaseUrl();
   if (imageBaseUrl) {
     prefetchDNS(imageBaseUrl);
     preconnect(imageBaseUrl);
   }
 
+  const liveProducts = liveProductsRaw as HomeLiveProductRecord[];
+  const featuredCards = buildFeaturedCollections(liveProducts, sections);
+  const categoryTiles = buildShopByCategoryTiles(sections);
+  const productRails = buildLiveProductRails(liveProducts);
+  const budgetBuckets = buildBudgetBuckets(liveProducts);
+
   return (
     <Shell home footer={<StorefrontFooter categories={footerCats} />}>
-      <HomeCategoryStrip items={merchandising.stripItems} />
+      <h1 className="sr-only">
+        {siteName}: buy from manufacturers, wholesalers and shops
+      </h1>
 
       <HomeMainCarousel slides={merchandising.carouselSlides as never[]} />
 
-      <section className="home-cats" aria-labelledby="home-cats-heading">
-        <div className="home-cats-header">
-          <h2 id="home-cats-heading" className="browse-title">
-            Product Categories
-          </h2>
-          <Link href="/categories" className="home-cats-viewall-top">
-            View all categories →
-          </Link>
-        </div>
+      <HomeFeaturedCollections cards={featuredCards} />
 
-        {sections.map((group) => (
-          <div key={group.id} className="home-cat-group">
-            <h3 className="home-group-heading">{group.name}</h3>
-            <div className="home-cat-grid">
-              {group.categories.map((cat: {
-                id: string;
-                name: string;
-                icon: string | null;
-                href: string;
-                subcategories: { id: string; name: string; href: string }[];
-              }) => (
-                <article key={cat.id} className="home-cat-card">
-                  <Link href={cat.href} className="home-cat-tile-link">
-                    <span className="home-cat-icon" aria-hidden="true">
-                      <CategoryIconBadge
-                        icon={cat.icon}
-                        alt=""
-                        size={26}
-                        imageBaseUrl={imageBaseUrl}
-                      />
-                    </span>
-                    <span className="home-cat-name">{cat.name}</span>
-                  </Link>
+      <HomeShopByCategory tiles={categoryTiles} />
 
-                  <ul className="home-cat-sublist">
-                    {cat.subcategories.map((sub) => (
-                      <li key={sub.id}>
-                        <Link href={sub.href}>{sub.name}</Link>
-                      </li>
-                    ))}
-                  </ul>
+      <HomeProductRails rails={productRails} />
 
-                  <Link href={cat.href} className="home-cat-viewall">
-                    View all
-                  </Link>
-                </article>
-              ))}
-            </div>
-          </div>
-        ))}
+      <HomeBudgetBrowse buckets={budgetBuckets} />
 
-        <div className="home-cats-footer">
-          <Link href="/categories" className="btn-secondary-link">
-            View all categories
-          </Link>
-        </div>
-      </section>
+      <HomeBrandShelf brands={liveBrands} />
+
+      <HomeTrustStrip />
+
+      <HomeSeoSection
+        siteName={siteName}
+        popularCategories={footerCats}
+      />
     </Shell>
   );
 }

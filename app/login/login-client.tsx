@@ -42,7 +42,7 @@ export function LoginClient({
     <div className="auth-card-wrap">
       <div className="auth-card">
         <h1 style={{ margin: "0 0 6px", fontSize: 22 }}>Sign in to {siteName}</h1>
-        <p style={{ margin: "0 0 16px", fontSize: 14, color: "#6e6a63" }}>
+        <p style={{ margin: "0 0 16px", fontSize: 14, color: "var(--ink-muted)" }}>
           Access your orders, saved cart, and account details.
         </p>
 

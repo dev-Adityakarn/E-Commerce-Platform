@@ -1,12 +1,19 @@
 import {
   getCategoriesDirectory,
-  getFooterCategories,
 } from "../../lib/catalog-read.mjs";
 import { publicPage } from "../../lib/seo";
 import { getImageBaseUrl, getSiteName } from "../../lib/site-config.mjs";
+import { slugifyCategoryName } from "../../lib/slug-utils.mjs";
 import { Shell } from "../cart/order-view";
+import {
+  getCachedFooterCategories,
+} from "../lib/storefront-nav";
 import { StorefrontFooter } from "../storefront-footer";
-import { CategoriesDirectoryClient } from "./categories-directory-client";
+import {
+  CategoriesDirectoryClient,
+  type DirectoryCategory,
+  type DirectoryGroup,
+} from "./categories-directory-client";
 
 export const dynamic = "force-dynamic";
 
@@ -23,24 +30,41 @@ export async function generateMetadata() {
 export default async function CategoriesDirectoryPage({
   searchParams,
 }: {
-  searchParams: Promise<{ cat?: string }>;
+  searchParams: Promise<{ cat?: string; department?: string }>;
 }) {
   const sp = await searchParams;
   const [{ grouped, topCategories }, footerCats] = await Promise.all([
     getCategoriesDirectory(),
-    getFooterCategories(),
+    getCachedFooterCategories(),
   ]);
+
+  const groupedWithSlug: DirectoryGroup[] = grouped.map(
+    (g: { id: string; name: string; categories: DirectoryCategory[] }) => ({
+      ...g,
+      slug: slugifyCategoryName(g.name),
+    }),
+  );
+
   const initialNumber = sp.cat && /^\d+$/.test(sp.cat) ? Number(sp.cat) : null;
+  const initialDepartmentSlug =
+    typeof sp.department === "string" && sp.department.trim()
+      ? sp.department.trim().toLowerCase()
+      : null;
+
+  const matchedGroup = initialDepartmentSlug
+    ? groupedWithSlug.find((g) => g.slug === initialDepartmentSlug) || null
+    : null;
 
   return (
-    <Shell footer={<StorefrontFooter categories={footerCats} />}>
-      <h1 style={{ margin: "0 0 14px", fontSize: "clamp(24px, 2.5vw, 32px)" }}>
-        All Categories
-      </h1>
+    <Shell
+      activeDepartmentSlug={matchedGroup ? matchedGroup.slug : initialNumber ? null : "all"}
+      footer={<StorefrontFooter categories={footerCats} />}
+    >
       <CategoriesDirectoryClient
-        grouped={grouped}
+        grouped={groupedWithSlug}
         topCategories={topCategories}
         initialSelectedNumber={initialNumber}
+        initialDepartmentSlug={initialDepartmentSlug}
         imageBaseUrl={getImageBaseUrl()}
       />
     </Shell>

@@ -224,17 +224,22 @@ try {
       const s1 = document.querySelectorAll(".home-main-desktop .home-main-slide")[0].getBoundingClientRect();
       const s2 = document.querySelectorAll(".home-main-desktop .home-main-slide")[1].getBoundingClientRect();
       const carousel = document.querySelector(".home-main-carousel").getBoundingClientRect();
+      const featured = document.querySelector("#home-featured-heading")?.getBoundingClientRect();
       const cats = document.querySelector(".home-cats").getBoundingClientRect();
       return {
         h1: s1.height,
         h2: s2.height,
+        gapBannerToFeatured: featured ? Math.round(featured.top - carousel.bottom) : null,
         gapBelowCarousel: Math.round(cats.top - carousel.bottom),
         overflow: document.documentElement.scrollWidth > window.innerWidth,
       };
     });
     assert.equal(metrics.overflow, false, `Overflow at ${vw}px`);
     assert.ok(Math.abs(metrics.h1 - metrics.h2) <= 1, "Big banner and Pair slide heights must match");
-    assert.ok(metrics.gapBelowCarousel >= 28 && metrics.gapBelowCarousel <= 36, `Expected ~32px gap, got ${metrics.gapBelowCarousel}`);
+    assert.ok(
+      metrics.gapBannerToFeatured !== null && metrics.gapBannerToFeatured >= 8 && metrics.gapBannerToFeatured <= 12,
+      `Expected 8-12px banner-to-featured gap, got ${metrics.gapBannerToFeatured}`,
+    );
 
     // Click next arrow to show Pair slide & capture 1440px screenshot
     await page.locator(".home-main-desktop .carousel-arrow-next").click({ force: true });

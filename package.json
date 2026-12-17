@@ -7,7 +7,7 @@
     "dev": "next dev",
     "build": "next build --webpack",
     "start": "next start",
-    "lint": "eslint app lib scripts tests",
+    "lint": "eslint app lib scripts tests && node scripts/check-raw-colors.mjs",
     "typecheck": "tsc --noEmit",
     "db:local": "node scripts/local-db.mjs",
     "db:setup": "node scripts/setup.mjs",

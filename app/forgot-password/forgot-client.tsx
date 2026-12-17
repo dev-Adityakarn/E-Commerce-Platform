@@ -31,7 +31,7 @@ export function ForgotClient() {
     <div className="auth-card-wrap">
       <div className="auth-card">
         <h1 style={{ margin: "0 0 6px", fontSize: 22 }}>Reset password</h1>
-        <p style={{ margin: "0 0 16px", fontSize: 14, color: "#6e6a63" }}>
+        <p style={{ margin: "0 0 16px", fontSize: 14, color: "var(--ink-muted)" }}>
           Enter the email associated with your account to receive a password reset
           link.
         </p>

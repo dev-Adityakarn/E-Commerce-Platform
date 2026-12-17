@@ -1,7 +1,12 @@
-import {ShopHeader} from "../shop-header";
+import { ShopHeader } from "../shop-header";
 import type { ReactNode } from "react";
 import { money } from "../../lib/en";
 import { remove } from "./actions";
+import {
+  getCachedFooterCategories,
+  getCachedHomeStripItems,
+} from "../lib/storefront-nav";
+import { StorefrontFooter } from "../storefront-footer";
 export type Line = {
   id: string;
   seller: string;
@@ -12,21 +17,54 @@ export type Line = {
   price_paise: number;
   shipping_paise: number;
   available?: number;
-  unit_discount_paise?:number;
+  unit_discount_paise?: number;
   suborder?: string;
   stage?: string;
   invoice_no?: string;
-  credits?: {id:string;number:number;total:number}[];
-  invoice?: {issuer:string;issued_at:string;items:Line[];total_paise:number};
+  credits?: { id: string; number: number; total: number }[];
+  invoice?: { issuer: string; issued_at: string; items: Line[]; total_paise: number };
 };
 export const total = (lines: Line[]) =>
   lines.reduce((n, l) => n + l.units * (l.price_paise + l.shipping_paise), 0);
-export function Shell({ children,home=false,query="",footer }: { children: ReactNode; home?:boolean; query?:string; footer?:ReactNode }) {
+export async function Shell({
+  children,
+  home = false,
+  query = "",
+  footer,
+  showFooter = true,
+  activeDepartmentSlug = null,
+}: {
+  children: ReactNode;
+  home?: boolean;
+  query?: string;
+  footer?: ReactNode;
+  showFooter?: boolean;
+  activeDepartmentSlug?: string | null;
+}) {
+  const [stripItems, footerCats] = await Promise.all([
+    getCachedHomeStripItems(),
+    footer === undefined && showFooter ? getCachedFooterCategories() : Promise.resolve(null),
+  ]);
+
+  const resolvedFooter =
+    footer !== undefined
+      ? footer
+      : showFooter && footerCats
+        ? <StorefrontFooter categories={footerCats} />
+        : null;
+
   return (
     <>
-      <ShopHeader home={home} query={query}/>
-      <main className="orderpage">{children}</main>
-      {footer}
+      <ShopHeader
+        home={home}
+        query={query}
+        stripItems={stripItems}
+        activeDepartmentSlug={activeDepartmentSlug}
+      />
+      <main id="main-content" className="orderpage fs-container">
+        {children}
+      </main>
+      {resolvedFooter}
     </>
   );
 }

@@ -173,14 +173,24 @@ export function DesktopHeaderActions() {
                   Your Orders
                 </Link>
                 {account.isAdminStaff ? (
-                  <Link
-                    href="/admin"
-                    className="hdr-menu-item"
-                    role="menuitem"
-                    onClick={() => setOpen(false)}
-                  >
-                    Admin Panel
-                  </Link>
+                  <>
+                    <Link
+                      href="/admin"
+                      className="hdr-menu-item"
+                      role="menuitem"
+                      onClick={() => setOpen(false)}
+                    >
+                      Admin Panel
+                    </Link>
+                    <Link
+                      href="/design-system"
+                      className="hdr-menu-item"
+                      role="menuitem"
+                      onClick={() => setOpen(false)}
+                    >
+                      Design System
+                    </Link>
+                  </>
                 ) : null}
                 <div className="hdr-menu-divider" />
                 <button

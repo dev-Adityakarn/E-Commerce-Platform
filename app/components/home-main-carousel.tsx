@@ -224,7 +224,9 @@ export function HomeMainCarousel({ slides }: { slides: CarouselSlideItem[] }) {
               aria-label="Previous banner"
               onClick={() => goTo(activeIdx - 1, true)}
             >
-              <ChevronLeft size={20} aria-hidden="true" />
+              <span className="carousel-arrow-circle">
+                <ChevronLeft size={18} strokeWidth={1.75} aria-hidden="true" />
+              </span>
             </button>
           ) : null}
 
@@ -290,7 +292,7 @@ export function HomeMainCarousel({ slides }: { slides: CarouselSlideItem[] }) {
                     </>
                   ) : (
                     <div className="home-pair-grid">
-                      <div className="home-pair-half">
+                      <div className="home-pair-half home-pair-half-left">
                         {s.link_url ? (
                           <Link
                             href={s.link_url}
@@ -332,7 +334,7 @@ export function HomeMainCarousel({ slides }: { slides: CarouselSlideItem[] }) {
                         {s.sponsored ? <span className="banner-sponsored-badge">Sponsored</span> : null}
                       </div>
 
-                      <div className="home-pair-half">
+                      <div className="home-pair-half home-pair-half-right">
                         {s.right_link_url ? (
                           <Link
                             href={s.right_link_url}
@@ -387,36 +389,42 @@ export function HomeMainCarousel({ slides }: { slides: CarouselSlideItem[] }) {
               aria-label="Next banner"
               onClick={() => goTo(activeIdx + 1, true)}
             >
-              <ChevronRight size={20} aria-hidden="true" />
+              <span className="carousel-arrow-circle">
+                <ChevronRight size={18} strokeWidth={1.75} aria-hidden="true" />
+              </span>
             </button>
           ) : null}
-        </div>
 
-        {count > 1 ? (
-          <div className="carousel-controls">
-            <div className="carousel-dots" role="tablist" aria-label="Choose a banner">
-              {slides.map((s, idx) => (
-                <button
-                  key={s.id}
-                  type="button"
-                  role="tab"
-                  aria-selected={idx === activeIdx}
-                  aria-label={`Go to banner ${idx + 1} of ${count}`}
-                  className={`carousel-dot ${idx === activeIdx ? "is-active" : ""}`}
-                  onClick={() => goTo(idx, true)}
-                />
-              ))}
+          {count > 1 ? (
+            <div className="carousel-controls carousel-controls-overlay">
+              <div className="carousel-dots" role="tablist" aria-label="Choose a banner">
+                {slides.map((s, idx) => (
+                  <button
+                    key={s.id}
+                    type="button"
+                    role="tab"
+                    aria-selected={idx === activeIdx}
+                    aria-label={`Go to banner ${idx + 1} of ${count}`}
+                    className={`carousel-dot ${idx === activeIdx ? "is-active" : ""}`}
+                    onClick={() => goTo(idx, true)}
+                  >
+                    <span className="carousel-dot-pip" aria-hidden="true" />
+                  </button>
+                ))}
+              </div>
+              <button
+                type="button"
+                className="carousel-pause-btn"
+                aria-label={playing ? "Pause banner autoplay" : "Play banner autoplay"}
+                onClick={() => setPlaying((p) => !p)}
+              >
+                <span className="carousel-pause-circle">
+                  {playing ? <Pause size={11} strokeWidth={2} aria-hidden="true" /> : <Play size={11} strokeWidth={2} aria-hidden="true" />}
+                </span>
+              </button>
             </div>
-            <button
-              type="button"
-              className="carousel-pause-btn"
-              aria-label={playing ? "Pause banner autoplay" : "Play banner autoplay"}
-              onClick={() => setPlaying((p) => !p)}
-            >
-              {playing ? <Pause size={13} aria-hidden="true" /> : <Play size={13} aria-hidden="true" />}
-            </button>
-          </div>
-        ) : null}
+          ) : null}
+        </div>
       </div>
 
       {/* Mobile Carousel (2.5:1 flattened slides) */}
@@ -491,9 +499,9 @@ export function HomeMainCarousel({ slides }: { slides: CarouselSlideItem[] }) {
           </div>
 
           {phoneCount > 1 ? (
-            <div className="carousel-controls">
-              {phoneCount > 8 ? (
-                <span className="pdp-counter" aria-live="polite">
+            <div className="carousel-controls carousel-controls-overlay">
+              {phoneCount > 5 ? (
+                <span className="carousel-counter" aria-live="polite">
                   {mobileActiveIdx + 1} / {phoneCount}
                 </span>
               ) : (
@@ -507,7 +515,9 @@ export function HomeMainCarousel({ slides }: { slides: CarouselSlideItem[] }) {
                       aria-label={`Go to banner ${idx + 1} of ${phoneCount}`}
                       className={`carousel-dot ${idx === mobileActiveIdx ? "is-active" : ""}`}
                       onClick={() => goTo(idx, true)}
-                    />
+                    >
+                      <span className="carousel-dot-pip" aria-hidden="true" />
+                    </button>
                   ))}
                 </div>
               )}
@@ -517,7 +527,9 @@ export function HomeMainCarousel({ slides }: { slides: CarouselSlideItem[] }) {
                 aria-label={playing ? "Pause banner autoplay" : "Play banner autoplay"}
                 onClick={() => setPlaying((p) => !p)}
               >
-                {playing ? <Pause size={13} aria-hidden="true" /> : <Play size={13} aria-hidden="true" />}
+                <span className="carousel-pause-circle">
+                  {playing ? <Pause size={11} strokeWidth={2} aria-hidden="true" /> : <Play size={11} strokeWidth={2} aria-hidden="true" />}
+                </span>
               </button>
             </div>
           ) : null}

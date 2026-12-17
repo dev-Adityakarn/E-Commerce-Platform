@@ -24,7 +24,7 @@ export default async function OrdersListPage() {
       <div style={{ maxWidth: 860, margin: "0 auto" }}>
         <p className="eyebrow">Order history</p>
         <h1 style={{ marginTop: 0 }}>Your Orders</h1>
-        <p style={{ color: "#6e6a63", fontSize: 14 }}>
+        <p style={{ color: "var(--ink-muted)", fontSize: 14 }}>
           Orders placed while signed in as {viewer.account.email}.
         </p>
 
@@ -43,7 +43,7 @@ export default async function OrdersListPage() {
                   <div style={{ fontWeight: 700, fontSize: 15 }}>
                     Order #{String(ord.id).slice(0, 8)}
                   </div>
-                  <div style={{ fontSize: 13, color: "#6e6a63", marginTop: 3 }}>
+                  <div style={{ fontSize: 13, color: "var(--ink-muted)", marginTop: 3 }}>
                     Placed {new Date(ord.placed_at).toLocaleDateString("en-IN")} · {ord.total_units}{" "}
                     item{ord.total_units === 1 ? "" : "s"} · Stage: {ord.stage}
                   </div>

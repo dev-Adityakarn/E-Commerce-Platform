@@ -1,19 +1,32 @@
 "use client";
 import Link from "next/link";
-import {ShopHeader} from "../../shop-header";
+import { ShopHeader } from "../../shop-header";
 import { AddToCartForm } from "../../components/add-to-cart-button";
+import type { NavDepartmentItem } from "../../components/department-tabs";
+import type { HomeStripItem } from "../../components/home-category-strip";
 import { useState } from "react";
 import type { Listing } from "../../../lib/catalog";
 import { copy as t, money } from "../../../lib/en";
 export default function ProductView({
   name,
   description,
-  listings, origin, initialVariant, breadcrumbs = [],
+  listings,
+  origin,
+  initialVariant,
+  breadcrumbs = [],
+  stripItems = [],
+  departments = [],
+  activeDepartmentSlug = null,
 }: {
   name: string;
   description: string;
-  listings: Listing[]; origin:string; initialVariant?:string;
+  listings: Listing[];
+  origin: string;
+  initialVariant?: string;
   breadcrumbs?: { name: string; href: string }[];
+  stripItems?: HomeStripItem[];
+  departments?: NavDepartmentItem[];
+  activeDepartmentSlug?: string | null;
 }) {
   const [id, select] = useState((listings.find(o=>o.variant===initialVariant)||listings[0]).id);
   const current = listings.find((o) => o.id === id)!;
@@ -24,8 +37,12 @@ export default function ProductView({
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({"@context":"https://schema.org","@type":"Product",name,description,url:origin,offers:offers.map(o=>({"@type":"Offer",price:((o.price+o.shipping)/100).toFixed(2),priceCurrency:"INR",seller:{"@type":"Organization",name:o.seller},availability:"https://schema.org/"+(o.stock?"InStock":"OutOfStock")}))}).replace(/</g,"\\u003c")}} />
-      <ShopHeader/>
-      <main>
+      <ShopHeader
+        stripItems={stripItems}
+        departments={departments}
+        activeDepartmentSlug={activeDepartmentSlug}
+      />
+      <main id="main-content" className="orderpage fs-container">
         <nav className="crumb" aria-label="Breadcrumb">
           <Link href="/">Home</Link>
           {breadcrumbs.length > 0 ? (

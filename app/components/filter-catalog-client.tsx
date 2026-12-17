@@ -3,22 +3,11 @@
 import React, { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { ArrowUpDown, SlidersHorizontal, X } from "lucide-react";
+import { ProductCard, type ProductCardData } from "./product-card";
 
-export type CatalogProductCard = {
-  id: string;
-  name: string;
-  brand?: string | null;
-  slug: string;
-  code: string;
-  href: string;
+export type CatalogProductCard = ProductCardData & {
   description: string;
-  price_paise: number;
   mrp_paise: number | null;
-  prior_price_paise?: number | null;
-  discount_percent?: number;
-  in_stock: boolean;
-  cover: { src: string; srcSet?: string; alt: string; isPlaceholder?: boolean } | null;
-  key_specs?: { label: string; value: string }[];
 };
 
 export type FacetPayload = {
@@ -781,22 +770,11 @@ export function FilterCatalogClient({
                 <h3>Related results (relaxed search)</h3>
                 <div className="shelf marketcards">
                   {searchMeta.relaxedProducts.map((prod) => (
-                    <article key={prod.id}>
-                      <Link
-                        href={prod.href}
-                        className="product-card-link"
-                        onClick={() => handleRecordClick(prod.id)}
-                      >
-                        <div className="product-art">
-                          {prod.cover ? (
-                            <img src={prod.cover.src} srcSet={prod.cover.srcSet} alt={prod.cover.alt} loading="lazy" />
-                          ) : null}
-                        </div>
-                        <p className="eyebrow">{prod.brand || (prod.in_stock ? "In stock" : "Out of stock")}</p>
-                        <h2>{prod.name}</h2>
-                        <b>{prod.price_paise > 0 ? `${formatINR(prod.price_paise)} delivered` : "See product"}</b>
-                      </Link>
-                    </article>
+                    <ProductCard
+                      key={prod.id}
+                      product={prod}
+                      onProductClick={handleRecordClick}
+                    />
                   ))}
                 </div>
               </div>
@@ -818,50 +796,11 @@ export function FilterCatalogClient({
         ) : (
           <section className="shelf marketcards">
             {products.map((prod) => (
-              <article key={prod.id}>
-                <Link
-                  href={prod.href}
-                  className="product-card-link"
-                  onClick={() => handleRecordClick(prod.id)}
-                >
-                  <div className="product-art">
-                    {prod.cover ? (
-                      <img
-                        src={prod.cover.src}
-                        srcSet={prod.cover.srcSet}
-                        sizes="(max-width: 760px) 46vw, 22vw"
-                        alt={prod.cover.alt}
-                        loading="lazy"
-                        decoding="async"
-                      />
-                    ) : null}
-                  </div>
-                  <p className="eyebrow">
-                    {prod.brand ? `${prod.brand} · ` : ""}
-                    {prod.in_stock ? "In stock" : "Out of stock"}
-                  </p>
-                  <h2>{prod.name}</h2>
-                  {prod.key_specs && prod.key_specs.length > 0 ? (
-                    <div className="fc-card-specs">
-                      {prod.key_specs.slice(0, 3).map((ks) => (
-                        <span key={ks.label}>{ks.value}</span>
-                      ))}
-                    </div>
-                  ) : null}
-                  <div className="fc-card-price">
-                    <b>
-                      {prod.price_paise > 0
-                        ? `${formatINR(prod.price_paise)} delivered`
-                        : "See product"}
-                    </b>
-                    {prod.discount_percent && prod.discount_percent > 0 && prod.prior_price_paise ? (
-                      <small className="fc-card-prior">
-                        Prior: <s>{formatINR(prod.prior_price_paise)}</s> ({prod.discount_percent}% off)
-                      </small>
-                    ) : null}
-                  </div>
-                </Link>
-              </article>
+              <ProductCard
+                key={prod.id}
+                product={prod}
+                onProductClick={handleRecordClick}
+              />
             ))}
           </section>
         )}

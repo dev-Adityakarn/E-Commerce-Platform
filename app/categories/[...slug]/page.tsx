@@ -4,6 +4,7 @@ import {
   getCategoryPageData,
   getFooterCategories,
 } from "../../../lib/catalog-read.mjs";
+import { enrichCardsWithOfferMeta } from "../../../lib/home-catalog-read.mjs";
 import { categoryCanonicalPath } from "../../../lib/category-slugs.mjs";
 import { sanitizeRichHtml } from "../../../lib/sanitize.mjs";
 import {
@@ -18,6 +19,10 @@ import {
   type FacetPayload,
   type FilterState,
 } from "../../components/filter-catalog-client";
+import {
+  getCachedNavDepartments,
+  resolveDepartmentSlugForCategoryHref,
+} from "../../lib/storefront-nav";
 import { StorefrontFooter } from "../../storefront-footer";
 
 export const dynamic = "force-dynamic";
@@ -199,8 +204,16 @@ export default async function CategoryDetailPage({
     page: parsed.page,
   };
 
+  const activeDepartmentSlug = resolveDepartmentSlugForCategoryHref(
+    await getCachedNavDepartments(),
+    breadcrumbs[0]?.href,
+  );
+
   return (
-    <Shell footer={<StorefrontFooter categories={footerCats} />}>
+    <Shell
+      activeDepartmentSlug={activeDepartmentSlug}
+      footer={<StorefrontFooter categories={footerCats} />}
+    >
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -224,9 +237,7 @@ export default async function CategoryDetailPage({
 
       <h1 style={{ marginBottom: 8 }}>{h1Text}</h1>
       {category.short_description ? (
-        <p style={{ margin: "0 0 14px", color: "#526077", fontSize: 15 }}>
-          {category.short_description}
-        </p>
+        <p className="cat-lead-desc">{category.short_description}</p>
       ) : null}
 
       {children.length > 0 ? (
@@ -284,7 +295,7 @@ export default async function CategoryDetailPage({
           mode="category"
           basePath={canonical}
           fixedCategoryNumber={category.category_number}
-          initialProducts={products}
+          initialProducts={await enrichCardsWithOfferMeta(products)}
           initialTotal={totalCount}
           initialFacets={data.facets as FacetPayload}
           initialState={initialState}

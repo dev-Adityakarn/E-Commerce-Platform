@@ -181,7 +181,7 @@ try {
   // 3. Responsive checks across all 6 viewports
   const viewports = [360, 390, 768, 1024, 1280, 1440];
   for (const width of viewports) {
-    const isMobile = width <= 760;
+    const isMobile = width < 1024;
     const ctx = await browser.newContext({
       viewport: { width, height: isMobile ? 844 : 900 },
       hasTouch: isMobile,

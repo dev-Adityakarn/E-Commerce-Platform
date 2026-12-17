@@ -31,6 +31,14 @@ import {
 } from "../../../lib/seo";
 import { Shell } from "../../cart/order-view";
 import { AddToCartForm } from "../../components/add-to-cart-button";
+import { ProductCard } from "../../components/product-card";
+import { Rail } from "../../components/ui/rail";
+import { SectionHeader } from "../../components/ui/section-header";
+import {
+  getCachedHomeStripItems,
+  getCachedNavDepartments,
+  resolveDepartmentSlugForCategoryHref,
+} from "../../lib/storefront-nav";
 import { StorefrontFooter } from "../../storefront-footer";
 import ProductView from "../field-notes/view";
 import { ProductGallery } from "./product-gallery";
@@ -80,9 +88,11 @@ export default async function ProductDetailPage({
   const code = extractCode(slug);
   if (!code) notFound();
 
-  const [data, footerCats] = await Promise.all([
+  const [data, footerCats, departments, stripItems] = await Promise.all([
     getProductByCode(code),
     getFooterCategories(),
+    getCachedNavDepartments(),
+    getCachedHomeStripItems(),
   ]);
   if (data.status === "not_found") notFound();
   if (data.status === "redirect") redirect(data.target || "/");
@@ -90,6 +100,10 @@ export default async function ProductDetailPage({
 
   const product = data.product;
   const breadcrumbs = data.breadcrumbs || [];
+  const activeDepartmentSlug = resolveDepartmentSlugForCategoryHref(
+    departments,
+    breadcrumbs[0]?.href,
+  );
   const photos = (data.photos || []).filter((m): m is NonNullable<typeof m> => Boolean(m));
   const offers = data.offers || [];
   const relatedProducts = data.relatedProducts || data.similarProducts || [];
@@ -115,6 +129,9 @@ export default async function ProductDetailPage({
             origin={siteUrl(product.href)}
             initialVariant={variant}
             breadcrumbs={breadcrumbs}
+            stripItems={stripItems}
+            departments={departments}
+            activeDepartmentSlug={activeDepartmentSlug}
             {...nb}
           />
           <StorefrontFooter categories={footerCats} />
@@ -199,7 +216,10 @@ export default async function ProductDetailPage({
   ].filter((x) => x.show);
 
   return (
-    <Shell footer={<StorefrontFooter categories={footerCats} />}>
+    <Shell
+      activeDepartmentSlug={activeDepartmentSlug}
+      footer={<StorefrontFooter categories={footerCats} />}
+    >
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: breadcrumbJsonLd(jsonBreadcrumbs) }}
@@ -590,39 +610,43 @@ export default async function ProductDetailPage({
 
       {/* Related Products */}
       {relatedProducts.length > 0 ? (
-        <section style={{ marginTop: 36 }}>
-          <h2>Related products in {product.cat_name || "this category"}</h2>
-          <div className="shelf marketcards">
+        <section className="fs-pdp-related" aria-labelledby="pdp-related-heading">
+          <SectionHeader
+            id="pdp-related-heading"
+            title={`Related products in ${product.cat_name || "this category"}`}
+            seeAllHref={breadcrumbs[breadcrumbs.length - 1]?.href}
+            seeAllLabel="View category"
+          />
+          <Rail ariaLabel={`Related products in ${product.cat_name || "this category"}`}>
             {relatedProducts.map(
               (sim: {
                 id: string;
                 name: string;
                 brand?: string;
+                slug?: string;
+                code?: string;
                 href: string;
                 price_paise: number;
+                in_stock?: boolean;
                 cover: { src: string; srcSet?: string; alt: string } | null;
               }) => (
-                <article key={sim.id}>
-                  <Link href={sim.href} className="product-card-link">
-                    <div className="product-art">
-                      {sim.cover ? (
-                        <img
-                          src={sim.cover.src}
-                          srcSet={sim.cover.srcSet}
-                          alt={sim.cover.alt}
-                          loading="lazy"
-                          decoding="async"
-                        />
-                      ) : null}
-                    </div>
-                    {sim.brand ? <p className="eyebrow">{sim.brand}</p> : null}
-                    <h2>{sim.name}</h2>
-                    <b>{sim.price_paise > 0 ? `${money(sim.price_paise)} delivered` : "See product"}</b>
-                  </Link>
-                </article>
+                <ProductCard
+                  key={sim.id}
+                  product={{
+                    id: sim.id,
+                    name: sim.name,
+                    brand: sim.brand || "",
+                    slug: sim.slug || sim.id,
+                    code: sim.code || "",
+                    href: sim.href,
+                    price_paise: sim.price_paise,
+                    in_stock: typeof sim.in_stock === "boolean" ? sim.in_stock : true,
+                    cover: sim.cover,
+                  }}
+                />
               ),
             )}
-          </div>
+          </Rail>
         </section>
       ) : null}
     </Shell>

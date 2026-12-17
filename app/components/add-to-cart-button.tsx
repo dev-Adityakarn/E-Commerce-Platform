@@ -59,13 +59,13 @@ export function AddToCartForm({
           {busy ? "Adding..." : label}
         </button>
         {added ? (
-          <span role="status" style={{ fontSize: 13, color: "#166534", fontWeight: 600 }}>
+          <span role="status" style={{ fontSize: 13, color: "var(--color-success)", fontWeight: 600 }}>
             Added! <Link href="/cart">Go to cart</Link>
           </span>
         ) : null}
       </div>
       {error ? (
-        <p role="alert" style={{ color: "#991b1b", fontSize: 13, margin: "6px 0 0" }}>
+        <p role="alert" style={{ color: "var(--color-danger)", fontSize: 13, margin: "6px 0 0" }}>
           {error}
         </p>
       ) : null}

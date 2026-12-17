@@ -28,7 +28,7 @@ export default async function HowWeRankPage() {
 
       <article style={{ maxWidth: 820 }}>
         <h1>How we rank search results</h1>
-        <p style={{ fontSize: 16, lineHeight: 1.6, color: "#3d4c63" }}>
+        <p style={{ fontSize: 16, lineHeight: 1.6, color: "var(--ink-slate)" }}>
           On {siteName}, search results are ordered purely by relevance, stock readiness, listing
           completeness, and aggregate product interest. Sellers and brands cannot pay for a higher
           search position.
@@ -36,7 +36,7 @@ export default async function HowWeRankPage() {
 
         <div
           className="parcel"
-          style={{ marginTop: 18, marginBottom: 24, background: "#f8fafc" }}
+          style={{ marginTop: 18, marginBottom: 24, background: "var(--surface-card-soft)" }}
         >
           <strong>Zero paid search placement</strong>
           <p style={{ margin: "6px 0 0", fontSize: 14 }}>
@@ -71,8 +71,8 @@ export default async function HowWeRankPage() {
                   style={{
                     fontSize: 13,
                     fontWeight: 700,
-                    color: "#0d47a1",
-                    background: "#eef4ff",
+                    color: "var(--brand-primary)",
+                    background: "var(--surface-soft-blue)",
                     padding: "4px 10px",
                     borderRadius: 999,
                   }}
@@ -84,7 +84,7 @@ export default async function HowWeRankPage() {
                 style={{
                   height: 7,
                   borderRadius: 999,
-                  background: "#e5ecf5",
+                  background: "var(--border-subtle)",
                   overflow: "hidden",
                 }}
                 aria-hidden="true"
@@ -93,11 +93,11 @@ export default async function HowWeRankPage() {
                   style={{
                     width: `${factor.weightPercent}%`,
                     height: "100%",
-                    background: "#0d47a1",
+                    background: "var(--brand-primary)",
                   }}
                 />
               </div>
-              <p style={{ margin: 0, lineHeight: 1.55, color: "#3d4c63", fontSize: 14 }}>
+              <p style={{ margin: 0, lineHeight: 1.55, color: "var(--ink-slate)", fontSize: 14 }}>
                 {factor.plainExplanation}
               </p>
             </section>

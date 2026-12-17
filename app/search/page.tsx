@@ -3,6 +3,7 @@ import {
   getFooterCategories,
   searchStorefrontProducts,
 } from "../../lib/catalog-read.mjs";
+import { enrichCardsWithOfferMeta } from "../../lib/home-catalog-read.mjs";
 import { publicPage } from "../../lib/seo";
 import { Shell } from "../cart/order-view";
 import {
@@ -132,6 +133,11 @@ export default async function SearchPage({
     page: parsed.page,
   };
 
+  const [hydratedProducts, hydratedRelaxed] = await Promise.all([
+    enrichCardsWithOfferMeta(results.products || []),
+    enrichCardsWithOfferMeta(results.relaxedProducts || []),
+  ]);
+
   return (
     <Shell query={parsed.q} footer={<StorefrontFooter categories={footerCats} />}>
       <div className="crumb">
@@ -145,7 +151,7 @@ export default async function SearchPage({
       <FilterCatalogClient
         mode="search"
         basePath="/search"
-        initialProducts={results.products}
+        initialProducts={hydratedProducts}
         initialTotal={results.totalCount}
         initialFacets={results.facets as FacetPayload}
         initialState={initialState}
@@ -153,7 +159,7 @@ export default async function SearchPage({
           matchedCategory: results.parsedQuery?.matchedCategory || null,
           suggestedChips: results.parsedQuery?.suggestedChips || [],
           didYouMean: results.didYouMean || null,
-          relaxedProducts: results.relaxedProducts || [],
+          relaxedProducts: hydratedRelaxed,
           popularCategories: results.popularCategories || [],
           searchEventId: results.searchEventId || null,
           correctionsApplied: results.parsedQuery?.correctionsApplied || [],
